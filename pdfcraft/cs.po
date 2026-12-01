@@ -4574,10 +4574,10 @@ msgid "Flatten form fields"
 msgstr "Sloučit formulářová pole se stránkou"
 
 msgid "Flip horizontal"
-msgstr "Převrátit vodorovně"
+msgstr "Překlopit vodorovně"
 
 msgid "Flip image"
-msgstr "Převrátit obrázek"
+msgstr "Překlopit obrázek"
 
 msgid "Flip on long edge"
 msgstr "Převrátit podle delší strany"
@@ -4589,7 +4589,7 @@ msgid "Flip text up"
 msgstr ""
 
 msgid "Flip vertical"
-msgstr "Převrátit svisle"
+msgstr "Překlopit svisle"
 
 msgid "Float"
 msgstr ""
