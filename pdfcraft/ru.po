@@ -5973,7 +5973,7 @@ msgid "LOW-CONFIDENCE WORDS"
 msgstr "СЛОВА С НИЗКОЙ ДОСТОВЕРНОСТЬЮ"
 
 msgid "Lowering this forgets the oldest files. At 0 there is no list."
-msgstr "Lowering this forgets the oldest files. At 0 there is no list."
+msgstr "При уменьшении самые старые файлы удаляются из списка. При 0 список не ведётся."
 
 msgid "Make accessible"
 msgstr "Сделать доступным"
@@ -8346,7 +8346,7 @@ msgid "Recent colours"
 msgstr "Недавние цвета"
 
 msgid "Recent files to keep"
-msgstr "Recent files to keep"
+msgstr "Сколько недавних файлов хранить"
 
 msgid "Recipients"
 msgstr "Получатели"
