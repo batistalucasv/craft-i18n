@@ -6231,7 +6231,7 @@ msgid "select a text box linked to another first"
 msgstr "حدد مربع نص مرتبطًا بآخر أولًا"
 
 msgid "Select Canvas Member"
-msgstr "تحديد عضو اللوحة"
+msgstr "تحديد عنصر من اللوحة"
 
 msgid "Select Cell"
 msgstr "تحديد الخلية"
@@ -6933,7 +6933,7 @@ msgid "Straight Connector"
 msgstr "موصل مستقيم"
 
 msgid "Strict Export Report"
-msgstr "تقرير التصدير الصارم"
+msgstr "تقرير التصدير بالوضع الصارم"
 
 msgid "Stroke {n} of {total}"
 msgstr "الضربة {n} من {total}"
