@@ -40,6 +40,9 @@ msgstr "1.5 पंक्ति-अंतर"
 msgid "1/4 Em Space"
 msgstr "1/4 एम स्पेस"
 
+msgid "100%"
+msgstr ""
+
 msgid "1×2 Empty Matrix"
 msgstr "1×2 खाली मैट्रिक्स"
 
@@ -1559,8 +1562,17 @@ msgstr "रूपांतरण"
 msgid "Convert between built-up and linear form"
 msgstr "बिल्ट-अप और रैखिक रूप के बीच बदलें"
 
+msgid "Convert Indents to Spaces"
+msgstr ""
+
+msgid "Convert Line Breaks to Paragraphs"
+msgstr ""
+
 msgid "Convert Notes"
 msgstr "नोट्स बदलें"
+
+msgid "Convert Spaces to Indentation"
+msgstr ""
 
 msgid "Convert Text to Table"
 msgstr "टेक्स्ट को तालिका में बदलें"
@@ -1889,6 +1901,9 @@ msgstr "समीकरण में कैरेट के आसपास ह�
 msgid "Delete Back in Equation"
 msgstr "समीकरण में पीछे हटाएँ"
 
+msgid "Delete Blank Paragraphs"
+msgstr ""
+
 msgid "Delete Bookmark"
 msgstr "बुकमार्क हटाएँ"
 
@@ -1912,6 +1927,9 @@ msgstr "लेबल हटाएँ"
 
 msgid "Delete Next Word"
 msgstr "अगला शब्द हटाएँ"
+
+msgid "Delete Previous Sentence"
+msgstr ""
 
 msgid "Delete Previous Word"
 msgstr "पिछला शब्द हटाएँ"
@@ -2723,6 +2741,9 @@ msgstr "पहला रिकॉर्ड"
 msgid "First row of data contains column headers"
 msgstr "डेटा की पहली पंक्ति में कॉलम शीर्षक हैं"
 
+msgid "Fit One Page"
+msgstr ""
+
 msgid "Fix Position on Page"
 msgstr "पृष्ठ पर स्थिति तय करें"
 
@@ -3389,6 +3410,9 @@ msgstr "ऊपर प्रविष्ट करें"
 
 msgid "Insert Below"
 msgstr "नीचे प्रविष्ट करें"
+
+msgid "Insert Blank Paragraphs Between"
+msgstr ""
 
 msgid "Insert Caption"
 msgstr "कैप्शन प्रविष्ट करें"
@@ -5201,6 +5225,9 @@ msgstr "अनुच्छेद अंतराल"
 msgid "Paragraph style"
 msgstr "अनुच्छेद शैली"
 
+msgid "Paragraph Tools"
+msgstr ""
+
 msgid "Paragraph Up"
 msgstr "अनुच्छेद ऊपर"
 
@@ -5230,6 +5257,9 @@ msgstr "पेस्ट करें (⌘V)"
 
 msgid "Paste All"
 msgstr "सभी पेस्ट करें"
+
+msgid "Paste as Nested Table"
+msgstr ""
 
 msgid "Paste as:"
 msgstr "इस रूप में पेस्ट करें:"
@@ -5717,6 +5747,9 @@ msgstr "हर कस्टम शॉर्टकट हटाकर बिल�
 msgid "Remove every custom tab and group and show all tabs again?"
 msgstr "हर कस्टम टैब और ग्रुप हटाकर सभी टैब फिर से दिखाएँ?"
 
+msgid "Remove Extra Spaces"
+msgstr ""
+
 msgid "Remove field"
 msgstr "फ़ील्ड हटाएँ"
 
@@ -5736,6 +5769,12 @@ msgid "Remove Hyperlink"
 msgstr "हाइपरलिंक हटाएँ"
 
 msgid "Remove Language Pack"
+msgstr ""
+
+msgid "Remove Leading Spaces"
+msgstr ""
+
+msgid "Remove Line Breaks"
 msgstr ""
 
 msgid "Remove my name from comments, changes and file properties when saving"
@@ -6071,6 +6110,9 @@ msgstr "काग़ज़ के आकार के अनुसार स्�
 msgid "Scatter"
 msgstr "स्कैटर"
 
+msgid "Screen Paper Color"
+msgstr ""
+
 msgid "Script"
 msgstr "स्क्रिप्ट"
 
@@ -6277,6 +6319,9 @@ msgstr "वाक्य"
 
 msgid "Sentence case."
 msgstr "वाक्य केस।"
+
+msgid "Separate Paragraphs"
+msgstr ""
 
 msgid "Separate text at"
 msgstr "टेक्स्ट को यहाँ से अलग करें"
@@ -6886,6 +6931,9 @@ msgstr "सीधा तीर कनेक्टर"
 
 msgid "Straight Connector"
 msgstr "सीधा कनेक्टर"
+
+msgid "Strict Export Report"
+msgstr ""
 
 msgid "Stroke {n} of {total}"
 msgstr "स्ट्रोक {n} / {total}"
