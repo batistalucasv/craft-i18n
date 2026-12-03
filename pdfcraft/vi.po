@@ -296,7 +296,7 @@ msgid "A link"
 msgstr "Một liên kết"
 
 msgid "A link or special file, which isn't followed"
-msgstr "A link or special file, which isn't followed"
+msgstr "Liên kết hoặc tệp đặc biệt, sẽ bị bỏ qua"
 
 msgid "A local model is not a frontier cloud model: it can be wrong, and a long answer takes its time on CPU. Check anything critical, and mind a model's size against this machine before downloading it."
 msgstr ""
@@ -1652,7 +1652,7 @@ msgid "Certification signature (level {p})"
 msgstr "Chữ ký chứng nhận (mức {p})"
 
 msgid "Certified by {by}"
-msgstr "Được chứng nhận bởi {by}"
+msgstr "Chứng nhận bởi {by}"
 
 msgid "Certify"
 msgstr "Chứng nhận"
@@ -1820,7 +1820,7 @@ msgid "Check the scanner is on and connected, then choose Try again."
 msgstr "Kiểm tra máy quét đã bật và được kết nối, rồi chọn Thử lại."
 
 msgid "CheckBox"
-msgstr "CheckBox"
+msgstr "Hộp kiểm"
 
 msgid "Checkbox"
 msgstr "Hộp kiểm"
@@ -2242,7 +2242,7 @@ msgid "Combined {n} files"
 msgstr "Đã kết hợp {n} tệp"
 
 msgid "Combo"
-msgstr "Combo"
+msgstr "Danh sách thả xuống"
 
 msgid "Coming in milestone"
 msgstr "Sẽ có ở cột mốc"
@@ -2443,7 +2443,7 @@ msgid "Convert to PDF with PdfCraft"
 msgstr "Chuyển sang PDF bằng PdfCraft"
 
 msgid "Converted from an EPUB book."
-msgstr "Converted from an EPUB book."
+msgstr "Đã chuyển đổi từ sách EPUB."
 
 msgid "Converted from an EPUB book. Details lists how it was laid out and what was left out."
 msgstr "Đã chuyển đổi từ sách EPUB. Chi tiết cho biết sách được dàn trang thế nào và phần nào bị bỏ qua."
@@ -2572,7 +2572,7 @@ msgid "Couldn't attach the file"
 msgstr "Không thể đính kèm tệp"
 
 msgid "Couldn't be read: {reason}"
-msgstr "Couldn't be read: {reason}"
+msgstr "Không thể đọc: {reason}"
 
 msgid "Couldn't check for updates: {e}"
 msgstr ""
@@ -3245,7 +3245,7 @@ msgid "Digitally sign"
 msgstr "Ký số"
 
 msgid "Digitally signed by"
-msgstr "Được ký số bởi"
+msgstr "Ký số bởi"
 
 msgid "Disabled"
 msgstr "Đã tắt"
@@ -3846,7 +3846,7 @@ msgid "ENGINE · STRATEGY"
 msgstr ""
 
 msgid "English"
-msgstr "English"
+msgstr "Tiếng Anh"
 
 msgid "Enhance"
 msgstr ""
@@ -5674,7 +5674,7 @@ msgid "Larger text"
 msgstr "Chữ lớn hơn"
 
 msgid "Larger than 512 MiB"
-msgstr "Larger than 512 MiB"
+msgstr "Lớn hơn 512 MiB"
 
 msgid "Larger thumbnails"
 msgstr "Tăng kích thước hình thu nhỏ"
@@ -5860,7 +5860,7 @@ msgid "Listing scanners…"
 msgstr "Đang liệt kê máy quét…"
 
 msgid "Listing the folder…"
-msgstr "Listing the folder…"
+msgstr "Đang liệt kê thư mục…"
 
 msgid "Lists"
 msgstr "Danh sách"
@@ -5878,10 +5878,10 @@ msgid "Load sheets in the feeder, then choose Try again."
 msgstr "Nạp giấy vào khay nạp, rồi chọn Thử lại."
 
 msgid "Load to edit"
-msgstr "Load to edit"
+msgstr "Nạp để chỉnh sửa"
 
 msgid "Loading {name}…"
-msgstr "Loading {name}…"
+msgstr "Đang nạp {name}…"
 
 msgid "Loading…"
 msgstr "Đang tải…"
@@ -5965,7 +5965,7 @@ msgid "LOW-CONFIDENCE WORDS"
 msgstr ""
 
 msgid "Lowering this forgets the oldest files. At 0 there is no list."
-msgstr "Lowering this forgets the oldest files. At 0 there is no list."
+msgstr "Giảm giá trị này sẽ bỏ bớt các tệp cũ nhất. Đặt bằng 0 để tắt danh sách."
 
 msgid "Make accessible"
 msgstr "Cải thiện khả năng tiếp cận"
@@ -6107,7 +6107,7 @@ msgid "Matches what was signed"
 msgstr "Khớp với nội dung được ký"
 
 msgid "Matches: {matches}. Files with matches: {files}. PDFs read to the end: {searched} of {found}."
-msgstr "Matches: {matches}. Files with matches: {files}. PDFs read to the end: {searched} of {found}."
+msgstr "Kết quả khớp: {matches}. Tệp có kết quả: {files}. Tệp PDF đã đọc hết: {searched}/{found}."
 
 msgid "maximum"
 msgstr "tối đa"
@@ -6902,7 +6902,7 @@ msgid "Not replaced: {why}"
 msgstr "Không thay thế: {why}"
 
 msgid "Not searched: {n}"
-msgstr "Not searched: {n}"
+msgstr "Chưa tìm: {n}"
 
 msgid "not the first child of its list"
 msgstr "không phải là phần tử con đầu tiên của danh sách"
@@ -7587,7 +7587,7 @@ msgid "Pages that are only pictures of text can't be read aloud or searched. Rec
 msgstr "Các trang chỉ là hình chụp của văn bản không thể được đọc to hoặc tìm kiếm. Hãy nhận dạng văn bản (OCR) để thêm lớp văn bản."
 
 msgid "Pages that couldn't be read: {n}"
-msgstr "Pages that couldn't be read: {n}"
+msgstr "Số trang không thể đọc: {n}"
 
 msgid "Pages that use Type 3 fonts print as images, because Windows can close PdfCraft while printing them. The other pages print as usual."
 msgstr "Các trang dùng phông chữ Type 3 được in dưới dạng hình ảnh, vì Windows có thể đóng PdfCraft khi in các trang này. Các trang khác được in như bình thường."
@@ -8185,7 +8185,7 @@ msgid "pure black stays 100% K or gray 0 instead of a mix"
 msgstr "màu đen thuần giữ ở 100% K hoặc xám 0 thay vì màu pha trộn"
 
 msgid "PushButton"
-msgstr "PushButton"
+msgstr "Nút bấm"
 
 msgid "Quality:"
 msgstr "Chất lượng:"
@@ -8212,7 +8212,7 @@ msgid "Quit {app}"
 msgstr "Thoát {app}"
 
 msgid "Radio"
-msgstr "Radio"
+msgstr "Nút radio"
 
 msgid "Radio button"
 msgstr "Nút radio"
@@ -8284,7 +8284,7 @@ msgid "Reading colours"
 msgstr "Màu khi đọc"
 
 msgid "Reading file {n} of {total}: {name}"
-msgstr "Reading file {n} of {total}: {name}"
+msgstr "Đang đọc tệp {n}/{total}: {name}"
 
 msgid "Reading options…"
 msgstr ""
@@ -8338,7 +8338,7 @@ msgid "Recent colours"
 msgstr "Màu gần đây"
 
 msgid "Recent files to keep"
-msgstr "Recent files to keep"
+msgstr "Số tệp gần đây cần giữ"
 
 msgid "Recipients"
 msgstr "Người nhận"
@@ -8910,16 +8910,16 @@ msgid "Return to document"
 msgstr "Quay lại tài liệu"
 
 msgid "Rev. {rev}: Certified by an unknown signer"
-msgstr "Bản sửa đổi {rev}: Được chứng nhận bởi người ký không rõ"
+msgstr "Bản sửa đổi {rev}: Chứng nhận bởi người ký không rõ"
 
 msgid "Rev. {rev}: Certified by {name}"
-msgstr "Bản sửa đổi {rev}: Được chứng nhận bởi {name}"
+msgstr "Bản sửa đổi {rev}: Chứng nhận bởi {name}"
 
 msgid "Rev. {rev}: Signed by an unknown signer"
-msgstr "Bản sửa đổi {rev}: Được ký bởi người ký không rõ"
+msgstr "Bản sửa đổi {rev}: Ký bởi người ký không rõ"
 
 msgid "Rev. {rev}: Signed by {name}"
-msgstr "Bản sửa đổi {rev}: Được ký bởi {name}"
+msgstr "Bản sửa đổi {rev}: Ký bởi {name}"
 
 msgid "Reveal in File Explorer"
 msgstr "Hiện trong File Explorer"
@@ -9517,10 +9517,10 @@ msgid "Scroll the page"
 msgstr "Cuộn trang"
 
 msgid "Search a folder"
-msgstr "Search a folder"
+msgstr "Tìm trong thư mục"
 
 msgid "Search a folder…"
-msgstr "Search a folder…"
+msgstr "Tìm trong thư mục…"
 
 msgid "Search all tools…"
 msgstr ""
@@ -9556,7 +9556,7 @@ msgid "Searchable Image (Exact)"
 msgstr "Ảnh có thể tìm kiếm (Chính xác)"
 
 msgid "Searching a folder needs the desktop app"
-msgstr "Searching a folder needs the desktop app"
+msgstr "Tìm trong thư mục yêu cầu ứng dụng máy tính"
 
 msgid "Searching…"
 msgstr ""
@@ -9571,7 +9571,7 @@ msgid "Search…"
 msgstr "Tìm kiếm…"
 
 msgid "Secured"
-msgstr "Secured"
+msgstr "Đã bảo mật"
 
 msgid "Security handler"
 msgstr "Trình xử lý bảo mật"
@@ -10024,7 +10024,7 @@ msgid "Show the accessibility report"
 msgstr "Hiện báo cáo trợ năng"
 
 msgid "Show the current page number over the document"
-msgstr "Show the current page number over the document"
+msgstr "Hiển thị số trang hiện tại trên tài liệu"
 
 msgid "Show the Discord button in the title bar and the community card on Home"
 msgstr "Hiển thị nút Discord trên thanh tiêu đề và thẻ cộng đồng ở Trang chủ"
@@ -10465,7 +10465,7 @@ msgid "Standard (Inter)"
 msgstr "Tiêu chuẩn (Inter)"
 
 msgid "Standard Business"
-msgstr "Standard Business"
+msgstr "Doanh nghiệp tiêu chuẩn"
 
 msgid "Standard fonts; text outside Windows-1252 isn't supported yet."
 msgstr ""
@@ -10514,13 +10514,13 @@ msgid "Stop reading"
 msgstr ""
 
 msgid "Stopped at {limit} matches."
-msgstr "Stopped at {limit} matches."
+msgstr "Đã dừng ở {limit} kết quả khớp."
 
 msgid "Stopped before the end."
-msgstr "Stopped before the end."
+msgstr "Đã dừng trước khi kết thúc."
 
 msgid "Stopped: too many files took too long to read."
-msgstr "Stopped: too many files took too long to read."
+msgstr "Đã dừng: quá nhiều tệp đọc quá lâu."
 
 msgid "Store JPEG images as JPEG XL (smaller, can be undone; needs a reader that supports JPEG XL)"
 msgstr "Lưu ảnh JPEG dưới dạng JPEG XL (nhỏ hơn, có thể hoàn tác; cần trình đọc hỗ trợ JPEG XL)"
@@ -11527,7 +11527,7 @@ msgid "The resolution of an image can't be measured"
 msgstr "Không đo được độ phân giải của một ảnh"
 
 msgid "The rest are left out of this list."
-msgstr "The rest are left out of this list."
+msgstr "Phần còn lại không hiển thị trong danh sách này."
 
 msgid "The restrictions apply to recipients without “All permissions”. It's applied when you save."
 msgstr "Các hạn chế áp dụng cho người nhận không có “Mọi quyền”. Thay đổi được áp dụng khi bạn lưu."
@@ -11602,7 +11602,7 @@ msgid "The screen's own pixels per inch. Calibrate with a ruler so that Actual s
 msgstr "Số điểm ảnh thực trên mỗi inch của màn hình. Hiệu chỉnh bằng thước để Kích thước thực (100%) hiển thị trang đúng kích thước thật."
 
 msgid "The search stopped unexpectedly."
-msgstr "The search stopped unexpectedly."
+msgstr "Quá trình tìm kiếm đã dừng đột ngột."
 
 msgid "The searchable copies are written here under the source names"
 msgstr ""
@@ -12070,7 +12070,7 @@ msgid "This document is not inside a CAdES envelope"
 msgstr "Tài liệu này không nằm trong phong bì ký CAdES."
 
 msgid "This document is secured. Some changes are restricted by its security settings."
-msgstr "Tài liệu này được bảo mật. Một số thay đổi bị hạn chế bởi cài đặt bảo mật của nó."
+msgstr "Tài liệu này được bảo mật. Một số thay đổi bị giới hạn theo cài đặt bảo mật."
 
 msgid "This document is signed. A change adds a new version: the signatures stay valid for the version they signed, and viewers will show that the document was changed after signing."
 msgstr "Tài liệu này đã được ký. Mỗi thay đổi sẽ thêm một phiên bản mới: chữ ký vẫn hợp lệ cho phiên bản mà chúng đã ký, và trình xem sẽ cho thấy tài liệu đã bị thay đổi sau khi ký."
@@ -12121,7 +12121,7 @@ msgid "This file was damaged and has been repaired. Saving keeps the repaired ve
 msgstr "Tệp này bị hỏng và đã được sửa chữa. Việc lưu sẽ giữ phiên bản đã sửa."
 
 msgid "This folder is too large or too deep to search all of it."
-msgstr "This folder is too large or too deep to search all of it."
+msgstr "Thư mục này quá lớn hoặc quá sâu để tìm kiếm toàn bộ."
 
 msgid "This folder isn't available right now. It may have moved, or its drive or cloud sync is offline."
 msgstr "Thư mục này hiện không khả dụng. Nó có thể đã bị di chuyển, hoặc ổ đĩa hay đồng bộ đám mây của nó đang ngoại tuyến."
@@ -12172,7 +12172,7 @@ msgid "This key moves around the interface on its own. Add Ctrl to use it."
 msgstr "Phím này tự di chuyển trong giao diện. Thêm Ctrl để sử dụng."
 
 msgid "This large file is being read from disk to save memory, so it can't be edited, filled in or signed yet."
-msgstr "This large file is being read from disk to save memory, so it can't be edited, filled in or signed yet."
+msgstr "Tệp lớn này đang được đọc trực tiếp từ đĩa để tiết kiệm bộ nhớ, nên chưa thể chỉnh sửa, điền biểu mẫu hoặc ký."
 
 msgid "This machine: {ram} GB RAM, {disk} GB free"
 msgstr ""
@@ -12298,7 +12298,7 @@ msgid "To change locked fields, also set Locked to No."
 msgstr "Để thay đổi các trường đã khóa, hãy đặt thêm Đã khóa thành Không."
 
 msgid "To print this large file, load all of it first with Load to edit."
-msgstr "To print this large file, load all of it first with Load to edit."
+msgstr "Để in tệp lớn này, trước tiên hãy nạp toàn bộ bằng Nạp để chỉnh sửa."
 
 msgid "to {n}"
 msgstr "đến {n}"
@@ -12340,7 +12340,7 @@ msgid "Too many windows for this document"
 msgstr ""
 
 msgid "Took too long to read"
-msgstr "Took too long to read"
+msgstr "Đọc quá lâu"
 
 msgid "Toolbar size"
 msgstr ""
