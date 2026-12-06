@@ -426,7 +426,6 @@ other 14 locales are carried over unchanged from [DesignCraft `39651f6603ee2aec7
 MIT OR Apache-2.0; their AI-assistance and native-speaker review status is not recorded here, and
 original wording and contributor credits remain in the upstream DesignCraft history.
 
-pt-br/deckcraft-part1
 ## DeckCraft: `pt-br` interface catalog (part 1/4)
 
 - `locales/pt-br/deckcraft.tsv` (204 rows: `Format:` … `Dashed horizontal`, part 1/4 of the 814-string upstream DeckCraft gap).
@@ -454,4 +453,3 @@ format has no `@msgplural` context.
 - `locales/pt-br/stencilcraft.tsv` (5 rows: `Despeckle`, `Edit Points`, `Gap`, `Grid Options…`, `Perpendicular`).
 
 Written by Lucas Batista (@batistalucasv) with AI assistance from the plain meaning of the English text and existing `pt-br` catalog terminology (`photocraft.tsv`, `vectorcraft.tsv`, `cadcraft.tsv`), reviewed by the contributor (a native speaker). No third-party product's localisation was consulted.
-main
