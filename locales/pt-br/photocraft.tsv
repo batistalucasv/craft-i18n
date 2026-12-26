@@ -142,7 +142,7 @@
 	Add artboard	Adicionar prancheta
 	Add beauty precomp from the AOVs	Adicionar a pré-composição da beleza a partir dos AOVs
 	Add disk	Adicionar disco
-	Add Frame to Layer	Adicionar quadro à camada
+	Add Frame to Layer	Adicionar moldura à camada
 	Add from device	Adicionar do dispositivo
 	Add image	Adicionar imagem
 	Add Layer Above to Selection	Adicionar camada acima à seleção
@@ -319,7 +319,7 @@ cameraRaw	Amount	Quantidade
 	Anti-alias brush application	Suavizar serrilhado na aplicação do pincel
 	Anti-aliased	Suavizado
 	Anti-aliasing method	Método de suavização de serrilhado
-	Any bleed leaves no image inside the trim at this print size. Enter 0 {unit} for no bleed.	Qualquer sangria não deixa nenhuma imagem dentro da área de corte neste tamanho de impressão. Digite 0 {unit} para não usar sangria.
+	Any bleed leaves no image inside the trim at this print size. Enter 0 {unit} for no bleed.	Com este tamanho de impressão, qualquer sangria deixa a área de corte sem imagem. Digite 0 {unit} para não usar sangria.
 	Aperture	Abertura
 shape	Appearance	Aparência
 	Appearance (Layer Style)	Aparência (estilo de camada)
@@ -328,7 +328,7 @@ shape	Appearance	Aparência
 	Append adds them after the current tool presets.	Anexar as adiciona depois das predefinições de ferramentas atuais.
 	Append Default Gradients	Anexar degradês padrão
 	Append Default Gradients…	Anexar degradês padrão…
-	Append Default Patterns…	Anexar padrões padrão…
+	Append Default Patterns…	Anexar padrões predefinidos…
 	Apple RGB	Apple RGB
 	Apple Watch 45mm	Apple Watch 45mm
 	Application Menu Command	Comando de menu do aplicativo
@@ -361,7 +361,7 @@ shape	Appearance	Aparência
 	Aqua	Aqua
 cameraRaw	Aqua	Aqua
 	Arabic	Árabe
-	Arabic-Indic	Indo-arábicos
+	Arabic-Indic	Arábico-índicos
 	Arbitrary	Arbitrário
 	Arbitrary…	Arbitrário…
 	Arc Lower	Arco inferior
@@ -555,7 +555,7 @@ cameraRaw	Blue	Azul
 	Blur Gallery	Galeria de desfoque
 	Blur Layer	Camada de desfoque
 	Blur More	Desfocar mais
-	Blur More Layer	Camada de desfocar mais
+	Blur More Layer	Camada Desfocar mais
 	Blur Pins	Alfinetes de desfoque
 	Blur Tool	Ferramenta Desfoque
 	blur tool	a ferramenta Desfoque
@@ -658,7 +658,7 @@ fontWeight	Bold	Negrito
 	Calculations	Cálculos
 	Calculations…	Cálculos…
 	Calibration	Calibração
-	Calligraphy Flat	Caligrafia chata
+	Calligraphy Flat	Caligrafia com ponta chata
 	Camera Calibration	Calibração da câmera
 	Camera Data	Dados da câmera
 	Camera Make	Fabricante da câmera
@@ -711,7 +711,7 @@ cameraRaw	Canceled {label}	{label} cancelado
 	Ccw	Anti-horário
 	Cell Size	Tamanho da célula
 	Center Columns	Centralizar colunas
-	Center Content in Frame	Centralizar conteúdo no quadro
+	Center Content in Frame	Centralizar conteúdo na moldura
 	Center Crop Marks	Marcas de corte centrais
 	Center text	Centralizar texto
 	Center the gradient (offset 0, 0)	Centralizar o degradê (deslocamento 0, 0)
@@ -797,7 +797,7 @@ smartSvg	Choose the application used to edit this SVG:	Escolha o aplicativo usad
 	Choose the folder containing source images	Escolha a pasta que contém as imagens de origem
 	Choose the layer you're defining this variable for.	Escolha a camada para a qual você está definindo esta variável.
 	Choose the pattern to heal with	Escolha o padrão a ser usado na recuperação
-	Choose two or more files from a set of exposures to merge and create a High Dynamic Range image.	Escolha dois ou mais arquivos de um conjunto de exposições para combinar e criar uma imagem High Dynamic Range.
+	Choose two or more files from a set of exposures to merge and create a High Dynamic Range image.	Escolha dois ou mais arquivos de um conjunto de exposições para combinar e criar uma imagem de alto alcance dinâmico (HDR).
 	Choose two or more files to compute the statistics operation on.	Escolha dois ou mais arquivos para calcular a operação estatística.
 	Choose two or more files to load into an image stack.	Escolha dois ou mais arquivos para carregar em uma pilha de imagens.
 	Choose two or more files to merge	Escolha dois ou mais arquivos para combinar
@@ -1242,12 +1242,12 @@ cameraRaw	Contrast	Contraste
 	Create a new count group	Criar um novo grupo de contagem
 	Create a new custom frame	Criar nova moldura personalizada
 	Create a new document or open an existing file.	Crie um novo documento ou abra um arquivo existente.
-	Create a new elliptical frame	Criar um quadro elíptico
+	Create a new elliptical frame	Criar nova moldura elíptica
 	Create a new group	Criar um novo grupo
 	Create a new layer	Criar uma nova camada
 	Create a new layer  (⇧⌘N)	Criar uma nova camada  (⇧⌘N)
 	Create a new polygonal frame	Criar nova moldura poligonal
-	Create a new rectangular frame	Criar um quadro retangular
+	Create a new rectangular frame	Criar nova moldura retangular
 	Create a new set based on the current set of menus	Criar um novo conjunto baseado no conjunto de menus atual
 	Create a new triangular frame	Criar nova moldura triangular
 	Create a single history state	Criar um único estado de histórico
@@ -1416,7 +1416,7 @@ cameraData	Date Taken	Data de captura
 	DDS Options	Opções de DDS
 	De-Interlace	Desentrelaçamento
 	De-Interlace…	Desentrelaçar…
-	Decide how the frame and its content fit in relation to each other	Defina como o quadro e seu conteúdo se ajustam um ao outro
+	Decide how the frame and its content fit in relation to each other	Defina como a moldura e seu conteúdo se ajustam entre si
 	Decontaminate	Descontaminar
 	Decontaminate Colors	Descontaminar cores
 	Decorative	Decorativa
@@ -1692,7 +1692,7 @@ cameraRaw	Developing {name}	Revelando {name}
 	Draw with the Pen tool (P) or make a work path from a selection.	Desenhe com a ferramenta Caneta (P) ou crie um demarcador de trabalho a partir de uma seleção.
 	Drawn on the CPU: {reason}. Click for System Info.	Desenhado na CPU: {reason}. Clique para ver Informações do sistema.
 	Draws a crosshair at the center of the brush outline.	Desenha uma mira no centro do contorno do pincel.
-	Draws a frame that holds and masks an image.	Desenha um quadro que contém e mascara uma imagem.
+	Draws a frame that holds and masks an image.	Desenha uma moldura que contém e mascara uma imagem.
 	Draws a path that follows the pointer.	Desenha um demarcador que segue o ponteiro.
 	Draws a shape from the shape library.	Desenha uma forma da biblioteca de formas.
 	Draws ellipses and circles.	Desenha elipses e círculos.
@@ -2130,12 +2130,12 @@ cameraData	Focal Length (35 mm)	Distância focal (35 mm)
 	Fragment	Fragmento
 	Frame coordinates must be finite and within 600000 pixels	As coordenadas da moldura devem ser finitas e estar dentro de 600000 pixels
 	Frame Duration	Duração do quadro
-	Frame from Layers	Quadro a partir de camadas
-	Frame from Layers…	Quadro a partir de camadas…
+	Frame from Layers	Moldura a partir de camadas
+	Frame from Layers…	Moldura a partir de camadas…
 	Frame Rate	Taxa de quadros
 	Frame Sync	Sincronização de quadros
-	Frame Tool	Ferramenta Quadro
-	Frame tool	Ferramenta Quadro
+	Frame Tool	Ferramenta Moldura
+	Frame tool	Ferramenta Moldura
 	Frame {current} / {total}	Quadro {current} / {total}
 	Free Transform	Transformação livre
 	Free Transform a Copy	Transformação livre de uma cópia
@@ -2215,7 +2215,7 @@ cameraRaw	Global	Global
 	Go to Layer	Ir para a camada
 	Golden Ratio	Proporção áurea
 	Golden Spiral	Espiral áurea
-	Gouache Flat	Guache chato
+	Gouache Flat	Guache com ponta chata
 	GPS	GPS
 	GPS Data	Dados de GPS
 	GPU	GPU
@@ -2362,7 +2362,7 @@ cameraRaw	Green	Verde
 	Heal On	Recuperação ativada
 	Healing	Recuperação
 	Healing Brush	Pincel de recuperação
-	healing brush	Pincel de recuperação
+	healing brush	o Pincel de recuperação
 	Healing Brush Tool	Ferramenta Pincel de recuperação
 	Healing Brush tool	Ferramenta Pincel de recuperação
 	Hearts	Corações
@@ -2949,7 +2949,7 @@ cameraRaw	Magenta	Magenta
 layerLabel	Magenta	Magenta
 	Magenta  ·  Green	Magenta  ·  Verde
 	Magentas	Magentas
-	magic eraser	borracha mágica
+	magic eraser	a Borracha mágica
 	Magic Eraser Tool	Ferramenta Borracha mágica
 	Magic Eraser tool	Ferramenta Borracha mágica
 	Magic Wand Tool	Ferramenta Varinha mágica
@@ -3550,7 +3550,7 @@ smartSvg	Other application	Outro aplicativo
 	Overscroll	Rolagem além dos limites
 	Package	Empacotar
 	Page Setup…	Configurar página…
-	paint bucket	balde de tinta
+	paint bucket	a ferramenta Lata de tinta
 	Paint Bucket Tool	Ferramenta Lata de tinta
 	Paint Bucket tool	Ferramenta Lata de tinta
 	Paint Daubs	Manchas de tinta
@@ -3575,7 +3575,7 @@ cameraRaw	Paint Overlay	Sobreposição de pintura
 	Paints from the History panel's source state	Pinta a partir do estado de origem do painel Histórico
 	Paints hard-edged strokes with no smoothing.	Pinta traçados de bordas rígidas, sem suavização.
 	Paints out spots and blemishes from the area around them.	Remove manchas e imperfeições usando a área ao redor delas.
-	Paints over an object to remove it and fill in what was behind.	Pinte sobre um objeto para removê-lo e preencher o que estava atrás.
+	Paints over an object to remove it and fill in what was behind.	Pinta sobre um objeto para removê-lo e preencher o que estava atrás.
 	Paints strokes in the foreground color with the current brush.	Pinta traçados na cor do primeiro plano com o pincel atual.
 	Paints with a pattern.	Pinta com um padrão.
 	Paints with wet color that blends with the image.	Pinta com cor úmida que se mistura à imagem.
@@ -3643,7 +3643,7 @@ cameraRaw	Paint Overlay	Sobreposição de pintura
 	Pattern Size	Tamanho do padrão
 	Pattern spacing	Espaçamento do padrão
 	Pattern Stamp	Carimbo de padrão
-	pattern stamp	Carimbo de padrão
+	pattern stamp	o Carimbo de padrão
 	Pattern Stamp Tool	Ferramenta Carimbo de padrão
 	Pattern Stamp tool	Ferramenta Carimbo de padrão
 	Pattern translation along height	Translação do padrão na altura
@@ -4538,8 +4538,8 @@ fontWeight	SemiBold	Seminegrito
 	Set exposure for stroke	Definir a exposição do traçado
 	Set flow rate for stroke	Definir a taxa de fluxo do traçado
 	Set foreground color	Definir cor de primeiro plano
-	Set Frame stroke type	Definir o tipo de traçado do quadro
-	Set Frame stroke width	Definir a largura do traçado do quadro
+	Set Frame stroke type	Definir o tipo de traçado da moldura
+	Set Frame stroke width	Definir a largura do traçado da moldura
 	Set GPU Memory in Preferences › Performance to what your graphics card can hold, at most 3/8 of its memory. Automatic follows Memory Usage, within a quarter of this computer's memory and 3/8 of the card's, and doesn't count the document against a card whose memory is known. The status bar shows GPU Memory Full while they don't fit.	Ajuste Memória da GPU em Preferências › Desempenho para o que sua placa de vídeo comporta, no máximo 3/8 da memória dela. Automático segue Uso de memória, dentro de um quarto da memória deste computador e 3/8 da memória da placa, e não desconta o documento de uma placa cuja memória é conhecida. Enquanto não couberem, a barra de status mostra Memória da GPU cheia.
 	Set horizontal skew	Definir inclinação horizontal
 	set in Print Settings…	definido nas configurações de impressão…
@@ -4656,7 +4656,7 @@ cameraRaw	Sharpening	Nitidez
 	Show Cropped Area	Mostrar área cortada
 	Show crosshair in brush tip	Mostrar mira na ponta do pincel
 	Show Crosshair in Brush Tip	Mostrar mira na ponta do pincel
-	Show Current Tool Presets	Mostrar atuais
+	Show Current Tool Presets	Mostrar predefinições da ferramenta atual
 	Show dialog during playback	Mostrar a caixa de diálogo durante a reprodução
 	Show Edge	Mostrar borda
 	Show extension panels	Mostrar painéis de extensão
@@ -4879,7 +4879,7 @@ curves	Smooth	Suavizar
 	Spot Color	Cor especial
 	Spot Healing	Recuperação para manchas
 	Spot Healing Brush	Pincel de recuperação para manchas
-	spot healing brush	pincel de recuperação para manchas
+	spot healing brush	o Pincel de recuperação para manchas
 	Spot Healing Brush Tool	Ferramenta Pincel de recuperação para manchas
 	Spot Healing Brush tool	Ferramenta Pincel de recuperação para manchas
 	Spot:	Especial:
@@ -5594,7 +5594,7 @@ cameraRaw	Vignetting	Vinheta
 	Whether to show inactive Artboard guides	Se as guias de pranchetas inativas serão exibidas
 	Which graphics card draws the window and the canvas on a computer with more than one. Applies at next launch.	Qual placa gráfica desenha a janela e a tela de pintura em um computador com mais de uma. Aplicado na próxima inicialização.
 	While smoothing makes the stroke trail behind the pointer, a line joins the stroke to the pointer.	Enquanto a suavização faz o traçado ficar atrás do ponteiro, uma linha liga o traçado ao ponteiro.
-	white	Branco
+	white	branco
 	White balance	Balanço de branco
 	White Balance: As Shot	Equilíbrio de branco: como fotografado
 	White Clip	Recorte de branco
@@ -5608,7 +5608,7 @@ cameraRaw	Whites	Brancos
 	Wide Blurry	Largo e desfocado
 	Wide Gamut RGB	Wide Gamut RGB
 	Wide Sharp	Largo e nítido
-	width	Largura
+	width	largura
 	Width (pixels)	Largura (pixels)
 	Width and Height	Largura e altura
 	Wind	Vento

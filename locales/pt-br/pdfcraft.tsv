@@ -567,7 +567,7 @@ certificate	Basic constraints	Restrições básicas
 	Button Style:	Estilo do botão:
 	Buttons with the same name and value are selected in unison	Botões com o mesmo nome e valor são selecionados em conjunto
 	by	por
-	By name at time, date	Por nome, hora e data
+	By name at time, date	Por [nome] às [hora], [data]
 	By the standard device formulas; profiles are not applied.	Pelas fórmulas padrão de dispositivo; perfis não são aplicados.
 	Bytes	Bytes
 	CAdES signature (.p7m, .p7s)	Assinatura CAdES (.p7m, .p7s)

@@ -323,7 +323,7 @@
 	Diffuse	Difuso
 	Diffuse roughness	Rugosidade difusa
 	Directional blur	Desfoque direcional
-	Directional warp	Deformar direcional
+	Directional warp	Deformação direcional
 	Disable selection	Desativar seleção
 	Disc	Disco
 	Disconnect a port	Desconectar uma porta
@@ -697,7 +697,7 @@
 	Matte color	Cor de fundo
 	Matte level	Nível de fundo
 	Max	Máx.
-	Max (Lighten)	Máx (Clarear)
+	Max (Lighten)	Máx. (Clarear)
 	Maximize panel	Maximizar painel
 	Maximum distance	Distância máxima
 	Maximum iterations	Máximo de iterações
@@ -728,9 +728,9 @@
 	Metallic Roughness - SSS	Rugosidade metálica - SSS
 	Metalness	Metalicidade
 	Meters per scene unit	Metros por unidade de cena
-	Min	Mín
-	Min (Darken)	Mín (Escurecer)
-	Min must not exceed Max.	Mín não pode ser maior que Máx.
+	Min	Mín.
+	Min (Darken)	Mín. (Escurecer)
+	Min must not exceed Max.	Mín. não pode ser maior que Máx.
 	Mipmap level	Nível de mipmap
 	Mipmap mode	Modo de mipmap
 	Mirror horizontally	Espelhar horizontalmente
@@ -1027,7 +1027,7 @@
 	Sample Color	Colher cor
 	Sample color	Colher cor
 	Sample count	Número de amostras
-	Sample gray	Amostrar cinza
+	Sample gray	Colher cinza
 	Samplers	Amostradores
 	Samples	Amostras
 	Samples per pixel	Amostras por pixel

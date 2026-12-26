@@ -145,7 +145,7 @@
 	Added a guide. Drag it with the Selection tool to move it, or back onto a ruler to delete it. {undo} to undo.	Guia adicionada. Arraste-a com a ferramenta Seleção para movê-la, ou de volta para uma régua para excluí-la. {undo} para desfazer.
 	Added a point to the motion path. {undo} to undo.	Ponto adicionado à trajetória de movimento. {undo} para desfazer.
 	Added a point. {undo} to undo.	Ponto adicionado. {undo} para desfazer.
-	Added after scaling. The result is the property: pixels, percent, degrees or a frame counted from 0	Somado após o dimensionamento. O resultado é a propriedade: pixels, porcentagem, graus ou um quadro contado a partir de 0
+	Added after scaling. The result is the property: pixels, percent, degrees or a frame counted from 0	Somado depois de aplicar a escala. O resultado é a propriedade: pixels, porcentagem, graus ou um quadro contado a partir de 0
 	Added shape hint {letter}: drag it onto an edge here, then onto the matching edge on the tween's last keyframe.	Dica de forma {letter} adicionada: arraste-a para uma borda aqui e, em seguida, para a borda correspondente no último quadro-chave da interpolação.
 	Added the graphic symbol “{name}” to the Library. Drag it to the stage to place it.	Símbolo gráfico “{name}” adicionado à biblioteca. Arraste-o para o palco para posicioná-lo.
 	Added “{name}” to your commands	“{name}” adicionado aos seus comandos
@@ -996,7 +996,7 @@ button state	Down	Pressionado
 	Fit stage in window	Ajustar palco à janela
 	Fits smooth curves to the stroke, keeping sharp corners.	Ajusta curvas suaves ao traçado, mantendo cantos agudos.
 	Flat Calligraphy	Caligrafia chata
-	Flip on Reverse	Virar no reverso
+	Flip on Reverse	Espelhar ao reverter
 	Float	Flutuar
 	Float in a Window	Flutuar em uma janela
 	Focal point	Ponto focal
@@ -1060,8 +1060,8 @@ button state	Down	Pressionado
 	Frames in the document	Quadros no documento
 	Frames in the span	Quadros no intervalo
 	Frames of {name}	Quadros de {name}
-	Frames quieter than this share of the loudest frame are silence: the mouth rests, or closes for a short stop	Os quadros abaixo desta fração do volume do quadro mais alto são silêncio: a boca descansa, ou se fecha em uma pausa curta
-	Frames quieter than this share of the loudest frame count as silence: raise it to ignore background noise	Os quadros abaixo desta fração do volume do quadro mais alto contam como silêncio: aumente para ignorar o ruído de fundo
+	Frames quieter than this share of the loudest frame are silence: the mouth rests, or closes for a short stop	Os quadros com volume abaixo desta fração do quadro de volume mais alto são silêncio: a boca descansa, ou se fecha em uma pausa curta
+	Frames quieter than this share of the loudest frame count as silence: raise it to ignore background noise	Os quadros com volume abaixo desta fração do quadro de volume mais alto contam como silêncio: aumente para ignorar o ruído de fundo
 	Frames read	Quadros lidos
 	Frames shown each second	Quadros exibidos por segundo
 	Frames that repeat the one before are stored once, shown longer.	Quadros que repetem o anterior são armazenados uma vez e exibidos por mais tempo.
@@ -2092,7 +2092,7 @@ button state	Down	Pressionado
 	Resize the dock above the stage	Redimensionar o encaixe acima do palco
 	Resize the dock below the stage	Redimensionar o encaixe abaixo do palco
 	Resize the layer names and the frames	Redimensionar os nomes das camadas e os quadros
-	Resize the left dock	Redimensionar o painel acoplado esquerdo
+	Resize the left dock	Redimensionar o encaixe esquerdo
 	Resize the right-hand panels	Redimensionar os painéis à direita
 	Resize the timeline	Redimensionar a linha do tempo
 	Resize {first} and {second}	Redimensionar {first} e {second}
@@ -2132,7 +2132,7 @@ button state	Down	Pressionado
 	Run Command…	Executar comando…
 	Run Plug-in	Executar plug-in
 	Run a saved command (a .json file)	Executa um comando salvo (um arquivo .json)
-	Run it on the selection (one undo step)	Executar na seleção (um único passo de desfazer)
+	Run it on the selection (one undo step)	Executar na seleção (uma única etapa de desfazer)
 	Run the text along the path the other way, on its other side	Percorre o caminho no sentido contrário, do outro lado
 	Run “{name}”	Executar “{name}”
 	Runs each time the viewer changes the field's text, on the timeline the field is on. Scripts hear the same event with addEventListener(Event.CHANGE, …).	É executado cada vez que o espectador altera o texto do campo, na linha do tempo em que o campo está. Os scripts recebem o mesmo evento com addEventListener(Event.CHANGE, …).
@@ -2314,11 +2314,11 @@ button state	Down	Pressionado
 	Smooths the corners at least this sharp: a corner's angle is the one between the two lines meeting there, 180° where the outline runs straight through.	Suaviza os cantos com pelo menos esta agudeza: o ângulo de um canto é o formado pelas duas linhas que se encontram nele, 180° onde o contorno segue reto.
 	Snap Point	Ponto de ajuste
 	Snap accuracy	Precisão do ajuste
-	Snap to Guides	Alinhar às guias
+	Snap to Guides	Ajustar às guias
 	Snap to Objects	Ajustar a objetos
 	Snap to Pixels	Ajustar aos pixels
 	Snap to grid	Ajustar à grade
-	Snap to guides	Alinhar às guias
+	Snap to guides	Ajustar às guias
 	Snap to objects	Ajustar a objetos
 	Snapping	Ajuste automático
 	Social	Redes sociais
@@ -2601,7 +2601,7 @@ button state	Down	Pressionado
 	The pointer moves onto it	O cursor se move para cima dele
 	The previous AniCraft Nightly session did not finish normally. The start-up log in Preferences › About says what it did last; no report has been sent.	A sessão anterior do AniCraft Nightly não terminou normalmente. O log de inicialização em Preferências › Sobre informa o que ela fez por último; nenhum relatório foi enviado.
 	The property's curve in the motion tween on the span (one is made for a lone object): the span stays whole, and the Motion Editor shows the curve	A curva da propriedade na interpolação de movimento do intervalo (uma é criada para um objeto isolado): o intervalo permanece inteiro, e o Editor de movimento mostra a curva
-	The property's value on the sound's loudest frame	O valor da propriedade no quadro mais alto do som
+	The property's value on the sound's loudest frame	O valor da propriedade no quadro de volume mais alto do som
 	The property's value where nothing sounds (or the sound is under the threshold)	O valor da propriedade onde nada soa (ou o som está abaixo do limiar)
 	The reference renderer: slower on large stages. Exports always use it.	O renderizador de referência: mais lento em palcos grandes. Exportações sempre o utilizam.
 	The reference video can't be shown: {why}	Não é possível mostrar o vídeo de referência: {why}
@@ -2784,7 +2784,7 @@ button state	Up	Normal
 	User guide	Guia do usuário
 	Uses	Usos
 	Uses source settings	Usa as configurações de origem
-	Value at the loudest frame	Valor no quadro mais alto
+	Value at the loudest frame	Valor no quadro de volume mais alto
 	Value in silence	Valor no silêncio
 	Variable	Variável
 	Version {version} · {stage}	Versão {version} · {stage}
@@ -3225,7 +3225,7 @@ right channel	R	D
 @plural	{n} shape was too complex to cut along the selection, so all of it is selected.|{n} shapes were too complex to cut along the selection, so all of each is selected.	{n} forma era complexa demais para ser cortada ao longo da seleção, então ela está inteira selecionada.|{n} formas eram complexas demais para serem cortadas ao longo da seleção, então cada uma está inteira selecionada.
 @plural	{n} silenced this session|{n} silenced this session	{n} silenciado nesta sessão|{n} silenciados nesta sessão
 @plural	{n} step picked|{n} steps picked	{n} etapa escolhida|{n} etapas escolhidas
-@plural	{n} step, run in order as one undo step:|{n} steps, run in order as one undo step:	{n} etapa, executada em ordem como um único passo de desfazer:|{n} etapas, executadas em ordem como um único passo de desfazer:
+@plural	{n} step, run in order as one undo step:|{n} steps, run in order as one undo step:	{n} etapa, executada em ordem como uma única etapa de desfazer:|{n} etapas, executadas em ordem como uma única etapa de desfazer:
 @plural	{n} theme read from the themes folder|{n} themes read from the themes folder	{n} tema lido da pasta de temas|{n} temas lidos da pasta de temas
 @plural	{n} theme read; {refused} refused (see Preferences › Theme)|{n} themes read; {refused} refused (see Preferences › Theme)	{n} tema lido; {refused} recusado(s) (veja Preferências › Tema)|{n} temas lidos; {refused} recusado(s) (veja Preferências › Tema)
 @plural	{n} unused item selected|{n} unused items selected	{n} item não usado selecionado|{n} itens não usados selecionados

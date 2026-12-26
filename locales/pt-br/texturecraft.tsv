@@ -676,7 +676,7 @@
 	direction	direção
 	Directional Distance	Distância direcional
 	Directions	Direções
-	DirectX normal map	Mapa normal DirectX
+	DirectX normal map	Mapa de normais DirectX
 	Dirt	Sujeira
 	Dirt Coverage	Cobertura da sujeira
 	Dirt Definition	Definição da sujeira
@@ -745,7 +745,7 @@
 	Duplicate output {number}	Duplicar saída {number}
 	Duplicate the selected template	Duplicar o modelo selecionado
 	dynamic	dinâmico
-	Each material keeps its UV tiles in one texture set, and strokes paint across tiles	Cada material mantém seus tiles UV em um único conjunto de texturas, e os traços pintam através dos blocos
+	Each material keeps its UV tiles in one texture set, and strokes paint across tiles	Cada material mantém seus tiles UV em um único conjunto de texturas, e os traços pintam através dos tiles
 	Each UV tile becomes a texture set of its own	Cada tile UV se torna um conjunto de texturas próprio
 	ease	suavização
 	Eases the values between a minimum and a maximum from black to white.	Suaviza a transição dos valores entre um mínimo e um máximo, do preto ao branco.
@@ -908,7 +908,7 @@
 	Flip mode	Modo de inversão
 	Flip the copy's image	Virar a imagem da cópia
 	Flips the green component of a normal map.	Inverte o componente verde de um mapa de normais.
-	Flips the image's green channel, for normal maps made with Y pointing down	Inverte o canal verde da imagem, para mapas normais feitos com Y apontando para baixo
+	Flips the image's green channel, for normal maps made with Y pointing down	Inverte o canal verde da imagem, para mapas de normais feitos com Y apontando para baixo
 	Flips, scales and raises heights around mid gray.	Inverte, dimensiona e eleva alturas em torno do cinza médio.
 	Floating point images	Imagens de ponto flutuante
 	Flow	Fluxo
@@ -926,7 +926,7 @@
 	Follow path	Seguir caminho
 	Follow Path	Seguir caminho
 	For assets with parameters: an update whose parameters were renamed or removed would change your texturing, so it is skipped. TextureCraft doesn't update assets with parameters from their files yet, so there is nothing to skip.	Para recursos com parâmetros: uma atualização com parâmetros renomeados ou removidos mudaria sua texturização, por isso é ignorada. O TextureCraft ainda não atualiza recursos com parâmetros a partir dos arquivos, então não há nada para ignorar.
-	For the whole project: how normal map images set as mesh maps are read (set them again after a change), and the default for export	Para todo o projeto: como as imagens de mapa normal usadas como mapas de malha são lidas (atribua-as de novo após uma mudança), e o padrão para exportação
+	For the whole project: how normal map images set as mesh maps are read (set them again after a change), and the default for export	Para todo o projeto: como as imagens de mapa de normais usadas como mapas de malha são lidas (atribua-as de novo após uma mudança), e o padrão para exportação
 	Four maps with opacity in color	Quatro mapas com opacidade na cor
 	Frame texture set	Enquadrar o conjunto de texturas
 	Free and open source (MIT OR Apache-2.0), written in Rust.	Livre e de código aberto (MIT OR Apache-2.0), escrito em Rust.
@@ -944,7 +944,7 @@
 	General Export Parameters	Parâmetros gerais de exportação
 	General properties	Propriedades gerais
 	General Properties	Propriedades gerais
-	Generate a fresh UV layout even when the mesh already has UVs. Meshes without UVs are always unwrapped.	Gera um novo layout UV mesmo quando a malha já tem UVs. Malhas sem UVs são sempre abertas.
+	Generate a fresh UV layout even when the mesh already has UVs. Meshes without UVs are always unwrapped.	Gera um novo layout UV mesmo quando a malha já tem UVs. Malhas sem UVs sempre passam pela abertura UV.
 	Generate from Mesh	Gerar a partir da malha
 	Generate from Normal Map	Gerar a partir do mapa de normais
 	Generate UVs for meshes that have none	Gerar UVs para malhas que não têm
@@ -1013,7 +1013,7 @@
 	green	verde
 	Green channel	Canal verde
 	green channel	canal verde
-	Green channel convention of normal maps: OpenGL (Y+) or DirectX (Y-). Imported and exported normal maps follow it.	Convenção do canal verde dos mapas normais: OpenGL (Y+) ou DirectX (Y-). Os mapas normais importados e exportados a seguem.
+	Green channel convention of normal maps: OpenGL (Y+) or DirectX (Y-). Imported and exported normal maps follow it.	Convenção do canal verde dos mapas de normais: OpenGL (Y+) ou DirectX (Y-). Os mapas de normais importados e exportados a seguem.
 	Grid steps	Passos da grade
 	Grime in cavities.	Sujeira acumulada nas cavidades.
 	Ground Color	Cor do solo
@@ -1113,7 +1113,7 @@
 	Import images to use them in fills and masks	Importe imagens para usá-las em preenchimentos e máscaras
 	Import material...	Importar material...
 	Import MaterialX material...	Importar material MaterialX...
-	Import mesh normal maps and baked maps for all materials.	Importa mapas normais de malha e mapas com bake para todos os materiais.
+	Import mesh normal maps and baked maps for all materials.	Importa mapas de normais da malha e mapas com bake para todos os materiais.
 	Import PBR Textures	Importar texturas PBR
 	Import Resources	Importar recursos
 	Import resources...	Importar recursos...
@@ -1242,7 +1242,7 @@
 	Lighten (Max)	Clarear (Máx)
 	lighting	iluminação
 	Lightness	Claridade
-	lightness	luminosidade
+	lightness	claridade
 	Lights the base color with the viewport environment.	Ilumina a cor base com o ambiente da viewport.
 	limit	limite
 	Linear burn	Superexposição linear
@@ -1485,11 +1485,11 @@
 	Normal from height	Normal a partir da altura
 	Normal Intensity	Intensidade da normal
 	Normal Invert	Inverter normal
-	Normal map combine	Combinação de mapa normal
-	Normal map detail	Detalhe de mapa normal
-	Normal map filename: <texture set>_normal	Nome do arquivo do mapa normal: <texture set>_normal
-	Normal map format	Formato do mapa normal
-	Normal map inverse detail	Detalhe inverso de mapa normal
+	Normal map combine	Combinação de mapa de normais
+	Normal map detail	Detalhe de mapa de normais
+	Normal map filename: <texture set>_normal	Nome do arquivo do mapa de normais: <texture set>_normal
+	Normal map format	Formato do mapa de normais
+	Normal map inverse detail	Detalhe inverso de mapa de normais
 	Normal mixing	Mistura de normais
 	Normal OpenGL	Normal OpenGL
 	Normal: painting uses the flat normal	Normal: a pintura usa a normal plana
@@ -2002,7 +2002,7 @@
 	Select a layer	Selecione uma camada
 	Select a layer to paint on	Selecione uma camada para pintar
 	Select a paint layer or a layer's mask to fill	Selecione uma camada de pintura ou uma máscara de camada para preencher
-	Select a preview shader	Selecione um shader de pré-visualização
+	Select a preview shader	Selecione um shader de prévia
 	Select a UI layout file.	Selecione um arquivo de layout da interface.
 	Select all visible layer rows	Selecionar todas as linhas de camadas visíveis
 	Select an output template	Selecione um modelo de saída
@@ -2023,7 +2023,7 @@
 	Separate coat, sheen and scattering maps	Separar os mapas de verniz, lustro e dispersão
 	Separate R, G and B	Separar R, G e B
 	Set clone source	Definir origem da clonagem
-	Set custom preview...	Definir pré-visualização personalizada...
+	Set custom preview...	Definir prévia personalizada...
 	Set layer color tag	Definir etiqueta de cor da camada
 	Set the size of one unit yourself	Definir você mesmo o tamanho de uma unidade
 	Set {setting} to {value} to pair parts by name.	Defina {setting} como {value} para emparelhar as partes pelo nome.
@@ -2059,7 +2059,7 @@
 	Shifts the hue and changes the saturation and lightness of the colors.	Desloca o matiz e altera a saturação e a claridade das cores.
 	Shortcuts List	Lista de atalhos
 	Shortcuts list...	Lista de atalhos...
-	Show a quick preview after opening or resizing until the detailed CPU tiles or the first GPU composite are ready. Turn off to see the finished result as it arrives.	Mostra uma pré-visualização rápida depois de abrir ou redimensionar, até que os blocos detalhados da CPU ou a primeira composição da GPU estejam prontos. Desative para ver o resultado final conforme ele chega.
+	Show a quick preview after opening or resizing until the detailed CPU tiles or the first GPU composite are ready. Turn off to see the finished result as it arrives.	Mostra uma prévia rápida depois de abrir ou redimensionar, até que os blocos detalhados da CPU ou a primeira composição da GPU estejam prontos. Desative para ver o resultado final conforme ele chega.
 	Show all	Mostrar tudo
 	Show All Descriptions	Mostrar todas as descrições
 	Show at startup	Mostrar ao iniciar
@@ -2209,7 +2209,7 @@
 	sss radius	raio sss
 	Stamp depth	Profundidade do carimbo
 	Stamp Overlap	Sobreposição de carimbos
-	Stamp preview	Pré-visualização do carimbo
+	Stamp preview	Prévia do carimbo
 	Standard sRGB color space	Espaço de cores sRGB padrão
 	Start From Black	Começar do preto
 	Start window	Janela inicial
@@ -2287,7 +2287,7 @@
 	Template	Modelo
 	Template actions	Ações do modelo
 	Template name	Nome do modelo
-	Templates set the starting channels, resolution, normal map format and shader settings.	Os modelos definem os canais, a resolução, o formato do mapa normal e as configurações de shader iniciais.
+	Templates set the starting channels, resolution, normal map format and shader settings.	Os modelos definem os canais, a resolução, o formato do mapa de normais e as configurações de shader iniciais.
 	Temporal anti-aliasing (refines the 3D view while it is still)	Antisserrilhamento temporal (refina a vista 3D enquanto está parada)
 	Tensor Smoothness	Suavidade do tensor
 	Tessellation	Tesselação
@@ -2364,7 +2364,7 @@
 	The image's alpha cuts the decal's shape; faces turned away and surfaces beyond its depth stay clear.	O alpha da imagem recorta a forma do decalque; faces voltadas para trás e superfícies além da sua profundidade ficam intactas.
 	The keyboard helper and selected-material view preferences are saved for future use.	As preferências do assistente de teclado e da vista do material selecionado são salvas para uso futuro.
 	The last edit of the template "{name}" is not saved: {error}. Switching away drops it.	A última edição do modelo "{name}" não foi salva: {error}. Ao trocar de modelo, ela será descartada.
-	The map preview worker stopped	O processo de pré-visualização de mapas parou
+	The map preview worker stopped	O processo de prévia de mapas parou
 	The mesh changed after this bake.	A malha mudou depois deste bake.
 	The mesh file the project is built on. Hover the path to see it in full.	O arquivo de malha em que o projeto se baseia. Passe o mouse sobre o caminho para vê-lo por inteiro.
 	The mesh file the project is built on. Select... chooses another one, read when you press OK.	O arquivo de malha no qual o projeto se baseia. Selecionar... escolhe outro, que é lido quando você clica em OK.
@@ -2393,8 +2393,8 @@
 	The texture size of every texture set. It can be changed later.	O tamanho de textura de todos os conjuntos de texturas. Pode ser alterado depois.
 	The UV tiles (UDIMs) of each texture set, shown for reference. Change them in Texture Set Settings.	Os tiles UV (UDIM) de cada conjunto de texturas, apenas para consulta. Altere-os em Configurações do conjunto de texturas.
 	The viewport and background GPU devices belong to different graphics instances.	Os dispositivos de GPU da viewport e de segundo plano pertencem a instâncias gráficas diferentes.
-	The {map} preview can't bake: {error}	Não é possível fazer o bake da pré-visualização de {map}: {error}
-	The {map} preview failed: {error}	A pré-visualização de {map} falhou: {error}
+	The {map} preview can't bake: {error}	Não é possível fazer o bake da prévia de {map}: {error}
+	The {map} preview failed: {error}	A prévia de {map} falhou: {error}
 	There is no mesh file to read again. Select one.	Não há nenhum arquivo de malha para ler novamente. Selecione um.
 	These are the brush's material channels, the same ones Paint writes and the Material tab shows. A channel the selected layer does not have is skipped.	Estes são os canais de material do pincel, os mesmos que Pintura grava e que a aba Material mostra. Um canal que a camada selecionada não tem é ignorado.
 	These autosave copies may hold work your saved projects lack.	Estas cópias de salvamento automático podem conter trabalho que seus projetos salvos não têm.
@@ -2424,7 +2424,7 @@
 	Tick Use UV Tile workflow first	Marque primeiro Usar fluxo de trabalho com tiles UV
 	Tile	Repetir
 	Tile Generator	Gerador de ladrilhos
-	Tile preview	Pré-visualização do ladrilho
+	Tile preview	Prévia do ladrilho
 	Tile Safe Rotation	Rotação segura para repetição
 	Tiles	Ladrilhos
 	Tiling	Repetição
@@ -2504,7 +2504,7 @@
 	USD binary, textures alongside	USD binário, texturas ao lado
 	USD text, textures alongside	USD em texto, texturas ao lado
 	USDZ with textures	USDZ com texturas
-	Use a separate texture set for each tile	Usar um conjunto de texturas separado para cada bloco
+	Use a separate texture set for each tile	Usar um conjunto de texturas separado para cada tile
 	Use an equirectangular .hdr or .exr image as the environment	Usar uma imagem equirretangular .hdr ou .exr como ambiente
 	Use as brush alpha	Usar como alpha do pincel
 	Use both on every channel	Usar ambos em todos os canais

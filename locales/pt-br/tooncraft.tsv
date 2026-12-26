@@ -73,7 +73,7 @@
 	Add {name} to favourites	Adicionar {name} aos favoritos
 	Added {n} effects	{n} efeitos adicionados
 	After	Depois
-	After, step {n}	Depois, passo {n}
+	After, step {n}	Depois, etapa {n}
 	Airbrush	Aerógrafo
 	Airbrushes	Aerógrafos
 	All visible layers	Todas as camadas visíveis
@@ -88,7 +88,7 @@
 	Animated WebP, Lossy	WebP animado, com perdas
 	Animated WebP, Lossy…	WebP animado, com perdas…
 	Animated WebP…	WebP animado…
-	Antialiased edges keep their softness; one undo step	Bordas suavizadas mantêm a suavidade; um único passo de desfazer
+	Antialiased edges keep their softness; one undo step	Bordas suavizadas mantêm a suavidade; uma única etapa de desfazer
 	Any colour	Qualquer cor
 	Apply Box	Aplicar caixa
 	Apply Distort	Aplicar distorção
@@ -102,7 +102,7 @@
 	Basics	Básico
 	becomes the current colour	torna-se a cor atual
 	Before	Antes
-	Before, step {n}	Antes, passo {n}
+	Before, step {n}	Antes, etapa {n}
 	Behind	Atrás
 	Beside {panel}	Ao lado de {panel}
 	Bicubic (sharp)	Bicúbica (nítida)
@@ -269,7 +269,7 @@
 	drawing {n}	desenho {n}
 	Drawing: a big canvas, colour and brushes on the right, the timeline below	Desenho: uma tela de pintura grande, cores e pincel à direita, a linha do tempo embaixo
 	Drawings	Desenhos
-	Drawings are moved, never resampled; paint outside the new canvas is cut (undo brings it back).	Os desenhos são movidos, nunca reamostrados; a pintura fora da nova tela é cortada (desfazer a traz de volta).
+	Drawings are moved, never resampled; paint outside the new canvas is cut (undo brings it back).	Os desenhos são movidos, nunca reamostrados; a pintura fora da nova tela de pintura é cortada (desfazer a traz de volta).
 	Drawings no frame shows	Desenhos que nenhum quadro mostra
 	Dream	Sonho
 	Drop shadow	Sombra projetada
@@ -287,9 +287,9 @@
 	Ease curve	Curva de amortecimento
 	Ease for {n} chosen keys	Amortecimento de {n} quadros-chave escolhidos
 	Ease handles: {a}, {b} and {c}, {d}	Alças de amortecimento: {a}, {b} e {c}, {d}
-	Ease in	Suavizar entrada
-	Ease in and out	Suavizar entrada e saída
-	Ease out	Suavizar saída
+	Ease in	Amortecimento na entrada
+	Ease in and out	Amortecimento na entrada e na saída
+	Ease out	Amortecimento na saída
 	Ease to next key	Amortecer até o próximo quadro-chave
 	Edit Decisions (OpenTimelineIO)…	Decisões de edição (OpenTimelineIO)…
 	Edit swatch	Editar amostra
@@ -321,7 +321,7 @@
 	Fade in	Aparecer gradualmente
 	Fade other layers	Esmaecer outras camadas
 	Fade out	Desaparecer gradualmente
-	Fade per step	Esmaecimento por passo
+	Fade per step	Esmaecimento por etapa
 	Fade to transparent	Esmaecer até a transparência
 	Favourites	Favoritos
 	Field Guide	Guia de campos
@@ -402,7 +402,7 @@
 	Glow and fringe	Brilho e franja
 	Glow colour	Cor do brilho
 	Go	Ir
-	Go back to just after this step	Voltar ao ponto logo após este passo
+	Go back to just after this step	Voltar ao ponto logo após esta etapa
 	Go To	Ir para
 	Go To Frame	Ir para o quadro
 	Gradient map	Mapa de degradê
@@ -433,7 +433,7 @@
 	Has a drawing. Arrow keys move the keyboard pen, Enter puts it down or lifts it.	Tem um desenho. As setas movem a caneta do teclado, Enter a abaixa ou levanta.
 	Held for {n} frames	Mantido por {n} quadros
 	Hide Layer	Ocultar camada
-	Hide the previous step	Ocultar o passo anterior
+	Hide the previous step	Ocultar a etapa anterior
 	Hold	Retenção
 	hold	retenção
 	Hold each for	Manter cada um por
@@ -569,7 +569,7 @@
 	Loop	Repetir
 	Loop in	Entrada da repetição
 	Loop out	Saída da repetição
-	Loop playback	Reprodução em loop
+	Loop playback	Repetir reprodução
 	Magic Wand	Varinha mágica
 	Magic wand	Varinha mágica
 	Make a new peg and hang the current layer from it	Cria um novo pino e prende a camada atual a ele
@@ -722,7 +722,7 @@
 	Only on paint	Somente sobre a pintura
 	Opacity here	Opacidade aqui
 	Opacity jitter	Variação da opacidade
-	Opacity per step	Opacidade por passo
+	Opacity per step	Opacidade por etapa
 	Open (A I)	Aberta (A I)
 	Open Drawing File…	Abrir arquivo de desenho…
 	Open Palette…	Abrir paleta…
@@ -845,7 +845,7 @@
 	Quarter size	Um quarto do tamanho
 	Quit	Sair
 	Radial, mirrored	Radial, espelhada
-	Re-time Between Keys	Retemporizar entre chaves
+	Re-time Between Keys	Retemporizar entre quadros-chave
 	Re-time Layer	Retemporizar camada
 	Re-time the selected frames (or the whole layer)	Retemporiza os quadros selecionados (ou a camada inteira)
 	Re-timed on {n}s; no drawing was deleted	Retemporizado em {n}s; nenhum desenho foi excluído
@@ -860,7 +860,7 @@
 	Recover unsaved work	Recuperar trabalho não salvo
 	Recovered; save to keep it	Recuperado; salve para mantê-lo
 	Rectangle select	Seleção retangular
-	Redid {action}	{action} refeita
+	Redid {action}	Refeito: {action}
 	Redo step	Refazer etapa
 	Redo up to here	Refazer até aqui
 	Redo {action}	Refazer {action}
@@ -871,12 +871,12 @@
 	Remove All Rulers	Remover todas as réguas
 	Remove Area	Remover área
 	Remove clip {n}	Remover clipe {n}
-	Remove clip {n} volume key	Remover chave de volume do clipe {n}
+	Remove clip {n} volume key	Remover quadro-chave de volume do clipe {n}
 	Remove from Library	Remover da biblioteca
-	Remove Key	Remover chave
+	Remove Key	Remover quadro-chave
 	Remove Marker	Remover marcador
 	Remove Marker Here	Remover marcador aqui
-	Remove opacity key	Remover chave de opacidade
+	Remove opacity key	Remover quadro-chave de opacidade
 	Remove point	Remover ponto
 	Remove Sound	Remover som
 	Remove this ruler	Remover esta régua
@@ -884,7 +884,7 @@
 	Remove Unused Drawings	Remover desenhos não usados
 	Remove {name}	Remover {name}
 	Remove {name} from favourites	Remover {name} dos favoritos
-	Remove {name} key	Remover chave de {name}
+	Remove {name} key	Remover quadro-chave de {name}
 	Removed {count} unused drawings	{count} desenhos não usados removidos
 	Rename Brush…	Renomear pincel…
 	Rename Item	Renomear item
@@ -967,11 +967,11 @@
 	Select tool, select all	Ferramenta de seleção, selecionar tudo
 	Selected frames	Quadros selecionados
 	Selected {n} pixels	{n} pixels selecionados
-	Set a key at the current frame with the peg's values there	Cria uma chave no quadro atual com os valores que o pino tem nele
+	Set a key at the current frame with the peg's values there	Cria um quadro-chave no quadro atual com os valores que o pino tem nele
 	Set In	Definir entrada
-	Set Key	Definir chave
-	Set Loop In Here	Definir início do loop aqui
-	Set Loop Out Here	Definir fim do loop aqui
+	Set Key	Definir quadro-chave
+	Set Loop In Here	Definir início da repetição aqui
+	Set Loop Out Here	Definir fim da repetição aqui
 	Set Name	Definir nome
 	Set Out	Definir saída
 	Shadow colour	Cor da sombra
@@ -1024,7 +1024,7 @@
 	Smooth lines	Suavizar linhas
 	Smoothing	Suavização
 	Smoothing for new brushes	Suavização para novos pincéis
-	Smudge	Borrar
+	Smudge	Esfumar
 	Smudges	Esfumados
 	Snap strokes to grid lines	Ajustar traçados às linhas da grade
 	Snap to grid	Ajustar à grade
@@ -1034,7 +1034,7 @@
 	Soft light	Luz suave
 	Soft mask	Máscara suave
 	Soft pencil	Lápis macio
-	Soft smudge	Borrão suave
+	Soft smudge	Esfumado suave
 	Solo {track}	Solo em {track}
 	Sound	Som
 	Sound {file} added	Som {file} adicionado
@@ -1087,7 +1087,7 @@
 	TGA Sequence…	Sequência TGA…
 	That brush is not in the library	Esse pincel não está na biblioteca
 	The basic palette cannot be changed; add the colour to a palette of the shot	A paleta básica não pode ser alterada; adicione a cor a uma paleta da tomada
-	The canvas stays in its place	A tela permanece no lugar
+	The canvas stays in its place	A tela de pintura permanece no lugar
 	The current layer, from this frame	A camada atual, a partir deste quadro
 	The current tool is not a brush of this kind	A ferramenta atual não é um pincel deste tipo
 	The drawings' own colours	As cores dos próprios desenhos
@@ -1103,7 +1103,7 @@
 	The selection is too detailed to keep; nothing changed	A seleção é detalhada demais para ser mantida; nada mudou
 	The shot has as many palettes as it can hold	A tomada já tem o máximo de paletas que comporta
 	The shot has no sound	A tomada não tem som
-	The size changes around the centre; Canvas Size… keeps another part in place. Each change is one undo step.	O tamanho muda em torno do centro; Tamanho da tela… mantém outra parte no lugar. Cada alteração é uma etapa de desfazer.
+	The size changes around the centre; Canvas Size… keeps another part in place. Each change is one undo step.	O tamanho muda em torno do centro; Tamanho da tela de pintura… mantém outra parte no lugar. Cada alteração é uma etapa de desfazer.
 	The tool has no brush	A ferramenta não tem pincel
 	There is no layer above	Não há camada acima
 	There is no layer below	Não há camada abaixo
@@ -1150,7 +1150,7 @@
 	Turbulence	Turbulência
 	Type a frame number to go there	Digite um número de quadro para ir até ele
 	Type the text; Ctrl+Enter places it, Escape drops it	Digite o texto; Ctrl+Enter o insere, Escape o descarta
-	Undid {action}	{action} desfeita
+	Undid {action}	Desfeito: {action}
 	Undo / redo	Desfazer / refazer
 	Undo everything still remembered	Desfazer tudo o que ainda está na memória
 	Undo History	Histórico de desfazer
@@ -1208,7 +1208,7 @@
 	{name} ({n} frames)	{name} ({n} quadros)
 	{name} and {n} more	{name} e mais {n}
 	{name} bar	Barra {name}
-	{name} curve: {count} keys	Curva de {name}: {count} chaves
+	{name} curve: {count} keys	Curva de {name}: {count} quadros-chave
 	{name} is a favourite	{name} é um favorito
 	{name} is no longer a favourite	{name} não é mais um favorito
 	{name}, {category}, favourite	{name}, {category}, favorito
@@ -1216,10 +1216,10 @@
 	{n} frames	{n} quadros
 	{n} frames at {w}×{h}	{n} quadros em {w}×{h}
 	{n} images, from frame {frame}	{n} imagens, a partir do quadro {frame}
-	{n} keys	{n} chaves
+	{n} keys	{n} quadros-chave
 	{panel} is back in its place	{panel} voltou ao seu lugar
 	{panel} panel menu	Menu do painel {panel}
-	{tool} selected	{tool} selecionada
+	{tool} selected	Ferramenta selecionada: {tool}
 	{tool} settings reset	Ajustes de {tool} redefinidos
 	{tool}; hold or right-click for the other {group} tools	{tool}; segure ou clique com o botão direito para ver as outras ferramentas de {group}
 	{workspace} back to its first layout	{workspace} de volta ao layout inicial

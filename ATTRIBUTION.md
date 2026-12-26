@@ -1051,6 +1051,14 @@ against `materialcraft@90845e4b` and craft-libs. They were translated with Claud
 (@batistalucasv) from the plain meaning of the English (clean-room), AI-assisted. No native-speaker review of
 these rows is recorded. 460 are listed in `drafts/pt-br/`.
 
+## Brazilian Portuguese wording after review (2026-12-26)
+
+107 rows of the `pt-br` catalogs reworded after the review of craft-i18n#1031 to #1052 by @benandez:
+MaterialCraft (6), GridCraft (4), AniCraft (11), CADCraft (2), WordCraft (2), ToonCraft (30), TextureCraft (23),
+PdfCraft (1), PhotoCraft (28). Rewritten with Claude Code for Lucas Batista (@batistalucasv) from the plain
+meaning of the English (clean-room), AI-assisted. No native-speaker review of the new wording is recorded. 13
+rows that were not listed as Drafts before are now listed in `drafts/pt-br/`.
+
 ## VectorCraft: Brazilian Portuguese rows, part 9 of 48 (2026-12-24)
 
 139 rows of `locales/pt-br/vectorcraft.tsv`, from `a style name must be at most {MAX_STYLE_NAME} characters` to

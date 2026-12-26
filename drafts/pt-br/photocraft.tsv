@@ -404,6 +404,8 @@ cameraRaw	Color Priority
 	Count markers
 	Count tool
 	Counter clockwise
+	Create a new elliptical frame
+	Create a new rectangular frame
 	Create a new set based on the current set of menus
 	Create mask from selection
 	Create new layer with results
@@ -649,8 +651,11 @@ cameraRaw	Developing {name}
 	Flow:
 	Foliage
 	Fractional Widths
+	Frame from Layers
+	Frame from Layers…
 	Frame Rate
 	Frame tool
+	Frame Tool
 	Free Transform is open; apply or cancel it before closing this view.
 	Free Transform is unavailable for an artboard. Select a layer inside it to transform its contents.
 	Free Transform Points

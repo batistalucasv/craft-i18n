@@ -402,6 +402,7 @@
 	direction
 	Directional Distance
 	Directions
+	DirectX normal map
 	Dirt Coverage
 	Dirt Definition
 	Disc
@@ -536,6 +537,7 @@
 	Flip copy
 	Flip mode
 	Flips the green component of a normal map.
+	Flips the image's green channel, for normal maps made with Y pointing down
 	Flips, scales and raises heights around mid gray.
 	Floating point images
 	flow
@@ -544,6 +546,7 @@
 	Folder contents
 	Follow Path
 	For assets with parameters: an update whose parameters were renamed or removed would change your texturing, so it is skipped. TextureCraft doesn't update assets with parameters from their files yet, so there is nothing to skip.
+	For the whole project: how normal map images set as mesh maps are read (set them again after a change), and the default for export
 	Four maps with opacity in color
 	Free rotation
 	frequency
@@ -597,6 +600,7 @@
 	green
 	Green channel
 	green channel
+	Green channel convention of normal maps: OpenGL (Y+) or DirectX (Y-). Imported and exported normal maps follow it.
 	Grid steps
 	Grime in cavities.
 	Ground Color
@@ -881,7 +885,11 @@
 	Normal Details Type
 	Normal format
 	Normal Intensity
+	Normal map combine
+	Normal map detail
 	Normal map filename: <texture set>_normal
+	Normal map format
+	Normal map inverse detail
 	Normal mixing
 	Normalized
 	Not available with Fill (Match per UV Tile)

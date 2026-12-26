@@ -372,7 +372,7 @@ functionDescription	Counts the items in a cube set (no cube connections; #N/A).	
 functionDescription	Counts the non-empty values.	Conta os valores não vazios.
 functionDescription	Counts the numbers.	Conta os números.
 functionDescription	Counts the rows in an array or range.	Conta as linhas de uma matriz ou intervalo.
-functionDescription	Counts whole years, months or days between two dates. unit: Y, M, D, MD, YM or YD.	Conta os anos, meses ou dias completos entre duas datas. unit: Y, M, D, MD, YM ou YD.
+functionDescription	Counts whole years, months or days between two dates. unit: Y, M, D, MD, YM or YD.	Conta os anos, meses ou dias completos entre duas datas. unidade: Y, M, D, MD, YM ou YD.
 functionDescription	Counts working days (Monday to Friday) between two dates, excluding holidays.	Conta os dias úteis (de segunda a sexta) entre duas datas, excluindo feriados.
 functionDescription	Counts working days between two dates with a custom weekend, excluding holidays.	Conta os dias úteis entre duas datas com um fim de semana personalizado, excluindo feriados.
 functionArgument	coupon	cupom
@@ -504,7 +504,7 @@ functionDescription	e raised to the given power.	Eleva e à potência informada.
 Options	Editing	Edição
 functionArgument	effect_rate	taxa_efetiva
 functionDescription	Effective annual rate from a nominal rate and compounding periods.	Retorna a taxa anual efetiva a partir de uma taxa nominal e dos períodos de capitalização.
-	Enable AutoComplete for cell values	Ativar o Preenchimento Automático para valores de célula
+	Enable AutoComplete for cell values	Ativar a conclusão automática para valores de célula
 	Enable iterative calculation	Ativar cálculo iterativo
 functionArgument	end_date	data_final
 functionArgument	end_period	período_final
@@ -1588,11 +1588,11 @@ functionArgument	timeline	linha_do_tempo
 	Title:	Título:
 	To value:	Até o valor:
 	To:	Até:
-functionArgument	to_unit	para_unidade
+functionArgument	to_unit	unidade_de_destino
 	Today	Hoje
 	Tomorrow	Amanhã
 	Too many expansions: infinite loop or need to increase maxExpand setting	Expansões demais: loop infinito ou é preciso aumentar a configuração maxExpand
-	Too many math in a row: expected {expected}, but got {got}	Matemática demais em uma linha: esperado {expected}, mas foram obtidos {got}
+	Too many math in a row: expected {expected}, but got {got}	Expressões matemáticas demais em uma linha: esperado {expected}, mas foi obtido {got}
 	Too many tab characters: &	Caracteres de tabulação demais: &
 functionArgument	top	superior
 	Top Align	Alinhar em cima

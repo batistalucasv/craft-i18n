@@ -2383,8 +2383,8 @@ kerningThreshold	Points and above	pontos ou mais
 	Recipients	Destinatários
 	Recipients: {count}	Destinatários: {count}
 	Reclaim	Liberar espaço
-	Reclaim temporary save backups	Liberar backups temporários de salvamento
-	Reclaim temporary save backups?	Liberar backups temporários de salvamento?
+	Reclaim temporary save backups	Liberar espaço dos backups temporários de salvamento
+	Reclaim temporary save backups?	Liberar espaço dos backups temporários de salvamento?
 	Recolor a one-color picture, such as an icon	Mudar a cor de uma imagem de uma só cor, como um ícone
 	Recolor Selected Ink	Mudar a cor da tinta selecionada
 	Record	Registro
