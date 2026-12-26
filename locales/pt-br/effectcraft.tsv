@@ -469,16 +469,16 @@ view.res.custom	Custom...	Personalizado...
 	EXR Compression: {} (lossy)	Compressão EXR: {} (com perdas)
 	EXR Compression: {} (uncompressed at float)	Compressão EXR: {} (sem compressão em flutuante)
 	EXtractoR	EXtractoR
-	Easy Ease	Atenuação suave
+	Easy Ease	Suavizar entrada e saída
 	Easy Ease (F9)	Suavizar entrada e saída (F9)
-	Easy Ease In	Atenuação suave na entrada
+	Easy Ease In	Suavizar entrada
 	Easy Ease In (Shift+F9)	Suavizar entrada (Shift+F9)
-	Easy Ease Out	Atenuação suave na saída
+	Easy Ease Out	Suavizar saída
 	Easy Ease Out (Ctrl+Shift+F9)	Suavizar saída (Ctrl+Shift+F9)
 	Echo	Eco
 	Edge Blend	Mesclagem de bordas
 	Edge Tile Repeat	Repetir blocos nas bordas
-	Edit Gradient…	Editar degradê…
+	Edit Gradient…	Editar gradiente…
 	Edit Label Colors...	Editar cores de rótulo...
 	Edit Original...	Editar original...
 	Edit Speed Graph	Editar gráfico de velocidade
@@ -486,7 +486,7 @@ view.res.custom	Custom...	Personalizado...
 	Edit Value Graph	Editar gráfico de valores
 	Edit Value…	Editar valor…
 	Edit Workspaces	Editar espaços de trabalho
-	Edit Workspaces...	Editar áreas de trabalho...
+	Edit Workspaces...	Editar espaços de trabalho...
 	Effect Controls	Controles de efeito
 	Effect Reference...	Referência de efeitos...
 	EffectCraft Help...	Ajuda do EffectCraft...
@@ -645,8 +645,8 @@ window.panel	Effects & Presets	Efeitos e predefinições
 	Go to Time	Ir para o tempo
 	Go to Time...	Ir para o tempo...
 	Grab bag	Diversos
-	Gradient Editor	Editor de degradê
-	Gradient Overlay	Sobreposição de degradê
+	Gradient Editor	Editor de gradiente
+	Gradient Overlay	Sobreposição de gradiente
 	Gradient Ramp	Rampa de gradiente
 	Gradient Wipe	Cortina com gradiente
 	Grid Wipe	Cortina em grade
@@ -751,7 +751,7 @@ window.panel	Effects & Presets	Efeitos e predefinições
 	Layer Style Options...	Opções de estilo de camada...
 	Layer Styles	Estilos de camada
 	Layer Transform	Transformação da camada
-	Layer controls	Controles da camada
+	Layer controls	Controles de camada
 	Layer:	Camada:
 	Layer: {}	Camada: {}
 	Layers Premiere can't show (text, shapes, effects…)	Camadas que o Premiere não consegue mostrar (texto, formas, efeitos…)
