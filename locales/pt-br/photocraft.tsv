@@ -132,7 +132,6 @@
 	Adaptive Wide Angle	Grande angular adaptável
 	Adaptive Wide Angle isn't open	Grande angular adaptável não está aberto
 	Adaptive Wide Angle…	Grande angular adaptável…
-cameraRaw	Add	Adicionar
 	Add  (hold {key} to subtract)	Adicionar  (mantenha {key} pressionada para subtrair)
 	Add a layer style	Adicionar um estilo de camada
 	Add a mask  (from the selection; {key} inverts)	Adicionar uma máscara  (a partir da seleção; {key} inverte)
@@ -473,7 +472,6 @@ cameraRaw	Aspect	Proporção
 	B&W Mixer	Misturador P&B
 	Back	Voltar
 	Backend: {backend} ({type})	Backend: {backend} ({type})
-cameraRaw	Background	Plano de fundo
 	Background (Default)	Plano de fundo (padrão)
 	Background (default)	Plano de fundo (padrão)
 	Background (default):	Plano de fundo (padrão):
@@ -604,7 +602,6 @@ fontWeight	Bold	Negrito
 	browser preset storage timed out	o armazenamento de predefinições do navegador excedeu o tempo limite
 	Browser storage is unavailable; brushes are session-only. Keep this tab open to retain them.	O armazenamento do navegador não está disponível; os pincéis valem apenas para esta sessão. Mantenha esta aba aberta para mantê-los.
 	Brush	Pincel
-cameraRaw	Brush	Pincel
 	Brush Detail	Detalhe do pincel
 	Brush group deleted.	Grupo de pincéis excluído.
 	Brush Leash	Linha de ligação do pincel
@@ -692,7 +689,6 @@ cameraRaw	Canceled {label}	{label} cancelado
 	Cancelled opening {name}	Abertura de {name} cancelada
 	Cancelled placing {name}	Inserção de {name} cancelada
 	Cancelled {label}	{label} cancelado
-cameraRaw	Cancelled {label}	{label} cancelado
 	Candle Light	Luz de vela
 	Cannot erase to history because the source history state has no matching layer.	Não é possível apagar para o histórico porque o estado do histórico de origem não tem uma camada correspondente.
 	Canvas	Tela de pintura
@@ -1013,7 +1009,6 @@ cameraRaw	Color Priority	Prioridade de cor
 	Color Profile	Perfil de cores
 	Color randomness	Aleatoriedade da cor
 	Color Range	Intervalo de cores
-cameraRaw	Color Range	Intervalo de cores
 	Color Range preview	Visualização do intervalo de cores
 	Color Range…	Intervalo de cores…
 	Color Replacement	Substituição de cor
@@ -1467,7 +1462,6 @@ cameraData	Date Taken	Data de captura
 	Define…	Definir…
 	Definition	Definição
 	Defringe	Remover halos
-cameraRaw	Defringe	Remover halos
 	Defringe…	Remover franja…
 	Degrees	Graus
 	Dehaze	Remover névoa
@@ -1536,7 +1530,6 @@ cameraRaw	Delete mask	Excluir máscara
 	Delete {count} layers? {names}	Excluir {count} camadas? {names}
 	Demosaic	Demosaico
 	Density	Densidade
-cameraRaw	Density	Densidade
 	Density:	Densidade:
 	Depth Jitter	Variação da profundidade
 	Depth Map	Mapa de profundidade
@@ -2182,7 +2175,6 @@ cameraData	Focal Length (35 mm)	Distância focal (35 mm)
 	From:	De:
 	Front Image	Imagem frontal
 	Fuchsia	Fúcsia
-cameraRaw	Full	Completa
 	Full Document	Documento inteiro
 	Full Screen Mode	Modo de tela cheia
 	Full Screen Mode With Menu Bar	Modo de tela cheia com barra de menus
@@ -2628,7 +2620,6 @@ cameraRaw	Hue	Matiz
 	Interpolation:	Interpolação:
 	Interpret Footage	Interpretar gravação
 	Interpret Footage…	Interpretar filmagem…
-cameraRaw	Intersect	Interseção
 	Intersect Mask with Selection	Fazer interseção da máscara com a seleção
 	Intersect Mask With Selection	Fazer interseção da máscara com a seleção
 	Intersect Path with Selection	Fazer interseção do demarcador com a seleção
@@ -2816,7 +2807,7 @@ cameraData	Lens	Lente
 	Lens Info	Informações da lente
 	Let Agents Connect	Permitir a conexão de agentes
 	Letter Spacing	Espaçamento entre letras
-cameraRaw	Level	Nível
+cameraRaw	Level	Nivelar
 	Level Based	Baseado em níveis
 	Level:	Nível:
 	Ligature	Ligadura
@@ -3023,7 +3014,6 @@ cameraData	Make	Fabricante
 	Margin	Margem
 	Marker Size	Tamanho do marcador
 	Marquee	Letreiro
-cameraRaw	Mask	Máscara
 	Mask All	Mascarar tudo
 	Mask All Objects	Mascarar todos os objetos
 	Mask Channel	Canal de máscara
@@ -3038,7 +3028,6 @@ cameraRaw	Mask	Máscara
 	Masked Areas	Áreas mascaradas
 	Masking	Mascaramento
 cameraRaw	Masking	Mascaramento
-cameraRaw	Masks	Máscaras
 	Mask…	Máscara…
 	Master	Principal
 	Match All	Corresponder tudo
@@ -3184,7 +3173,6 @@ cameraData	Model	Modelo
 	Move bar	Mover barra
 	Move Down	Mover para baixo
 	Move down	Mover para baixo
-cameraRaw	Move down	Mover para baixo
 	Move effect down	Mover efeito para baixo
 	Move effect layer down	Mover camada de efeito para baixo
 	Move effect layer up	Mover camada de efeito para cima
@@ -3204,7 +3192,6 @@ cameraRaw	Move down	Mover para baixo
 	Move Toolbar to the Right	Mover a barra de ferramentas para a direita
 	Move Up	Mover para cima
 	Move up	Mover para cima
-cameraRaw	Move up	Mover para cima
 	Moved {files} to the trash	{files} movido(s) para a lixeira
 	Moves a selection and fills the hole it leaves.	Move uma seleção e preenche o buraco que ela deixa.
 	Movie Prime	Filme Prime
@@ -3390,7 +3377,6 @@ layerLabel	No Color	Sem cor
 	No type styles were loaded: there are no saved default type styles	Nenhum estilo de texto foi carregado: não há estilos de texto padrão salvos
 	No Vector Mask	Sem máscara vetorial
 	No WIA-compatible device was found.	Nenhum dispositivo compatível com WIA foi encontrado.
-cameraRaw	Noise	Ruído
 	Noise Color	Cor do ruído
 	Noise Color Detail	Detalhe da cor do ruído
 	Noise Luminance	Luminância do ruído
@@ -3456,7 +3442,6 @@ cameraRaw	Objects	Objetos
 	Ocean Ripple	Ondulação do oceano
 	Odd Fields	Campos ímpares
 	Odia	Oriá
-cameraRaw	Off	Desativado
 	off	desativado
 	Off: the speed of the pointer sets the spacing	Desativado: a velocidade do ponteiro define o espaçamento
 	Offset between rows	Deslocamento entre linhas
@@ -3988,7 +3973,6 @@ cameraRaw	Purple	Roxo
 	R g b	RGB
 	Radial Blur…	Desfoque radial…
 	Radial Gradient	Degradê radial
-cameraRaw	Radial Gradient	Degradê radial
 	Radial Symmetry	Simetria radial
 cameraRaw	Radius	Raio
 	Radius X	Raio X
@@ -4020,10 +4004,8 @@ liquify	Rate	Taxa
 	Raw Defaults…	Padrões de Raw…
 	RAW Develop	Revelação RAW
 	RAW Develop ({name})	Revelação RAW ({name})
-cameraRaw	RAW Develop ({name})	Revelação RAW ({name})
 	RAW Develop Filter	Filtro do Revelação RAW
 	RAW Develop Filter ({layer})	Filtro Revelação RAW ({layer})
-cameraRaw	RAW Develop Filter ({layer})	Filtro Revelação RAW ({layer})
 	RAW Develop Filter…	Filtro Revelação RAW…
 	RAW Develop is already open	O Revelação RAW já está aberto
 	RAW Develop isn't open	Revelação RAW não está aberto
@@ -4069,7 +4051,6 @@ layerLabel	Red	Vermelho
 	Reduce Color Noise	Reduzir ruído de cor
 	Reduce Noise…	Reduzir ruído…
 	Reference point location	Posição do ponto de referência
-cameraRaw	Refine	Refinar
 	Refine Edge	Refinar borda
 	Refine Edge Brush (R)	Pincel de refinamento de borda (R)
 	Refine Edge Brush Tool	Ferramenta Pincel de refinamento de borda
@@ -4201,7 +4182,7 @@ fontWeight	Regular	Normal
 	Reset the crop box, image rotation, and aspect ratio settings	Redefinir a moldura de corte, a rotação da imagem e a proporção
 	Reset to Default	Restaurar padrão
 	Reset to defaults	Redefinir para os padrões
-	Reset to Open	Restaurar ao abrir
+	Reset to Open	Restaurar estado de abertura
 	Reset Tool	Redefinir ferramenta
 	Reset Tool Presets…	Redefinir predefinições de ferramentas…
 	Reset Transform	Redefinir transformação
@@ -4671,7 +4652,6 @@ cameraRaw	Shadows	Sombras
 	sharpen tool	a ferramenta Nitidez
 	Sharpening	Nitidez
 cameraRaw	Sharpening	Nitidez
-cameraRaw	Sharpness	Nitidez
 	Shear	Inclinar
 	Shear…	Cisalhamento…
 	Shell Lower	Concha inferior
@@ -4741,7 +4721,6 @@ cameraRaw	Show Lab Color Readouts	Mostrar leituras de cor Lab
 	Show or hide this adjustment layer.	Mostrar ou ocultar esta camada de ajuste.
 	Show Original	Mostrar original
 	Show Overlay	Mostrar sobreposição
-cameraRaw	Show Overlay	Mostrar sobreposição
 	Show overlay	Mostrar sobreposição
 	Show previously dismissed warning dialogs again?	Mostrar novamente as caixas de diálogo de aviso dispensadas antes?
 	Show Red at 3 o'clock	Mostrar vermelho na posição de 3 horas
@@ -4794,7 +4773,6 @@ cameraRaw	Size	Tamanho
 	Skip symbol rotation	Ignorar rotação dos símbolos
 	Skip transform when placing	Ignorar transformação ao inserir
 	Sky	Céu
-cameraRaw	Sky	Céu
 	Slab Serif	Serifa egípcia
 	Slant	Inclinação
 	Slice color	Cor das fatias
@@ -4828,7 +4806,6 @@ curves	Smooth	Suavizar
 	Smooth the curve values	Suavizar os valores da curva
 	Smoothes edge transition	Suaviza a transição das bordas
 	Smoothing	Suavização
-cameraRaw	Smoothness	Suavidade
 	Smooth…	Suavizar…
 	SMPTE C	SMPTE C
 	Smudge	Borrar
@@ -5037,9 +5014,7 @@ smartSvg	Stop syncing this Smart Object	Parar sincronização deste objeto intel
 	Stylize	Estilização
 	Stylized dabs from a history state	Toques estilizados a partir de um estado do histórico
 	Stylus Wheel	Roda da caneta
-cameraRaw	Subject	Assunto
 	Subject Distance	Distância do assunto
-cameraRaw	Subtract	Subtrair
 	Subtract  (hold {key} to add)	Subtrair  (mantenha {key} pressionada para adicionar)
 	Subtract from	Subtrair de
 	Subtract from brushed area	Subtrair da área pincelada
@@ -5652,7 +5627,7 @@ cameraRaw	Vignetting	Vinheta
 	Which graphics card draws the window and the canvas on a computer with more than one. Applies at next launch.	Qual placa gráfica desenha a janela e a tela de pintura em um computador com mais de uma. Aplicado na próxima inicialização.
 	While smoothing makes the stroke trail behind the pointer, a line joins the stroke to the pointer.	Enquanto a suavização faz o traçado ficar atrás do ponteiro, uma linha liga o traçado ao ponteiro.
 	white	Branco
-	White Balance	Equilíbrio de branco
+	White Balance	Balanço de branco
 	White balance	Balanço de branco
 	White Balance: As Shot	Equilíbrio de branco: como fotografado
 	White Clip	Recorte de branco

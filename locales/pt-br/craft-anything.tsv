@@ -22,7 +22,7 @@
 	A free reverse-engineering tool from the NSA. Deep mode uses it for extra detail; Clean room mode never does.	Uma ferramenta gratuita de engenharia reversa da NSA. O modo Profundo a utiliza para obter mais detalhes; o modo Sala limpa nunca a utiliza.
 	A newer version of Ghidra is available.	Há uma versão mais nova do Ghidra disponível.
 	A rule of thumb. Usually right, sometimes wrong, so we label the result as a best guess.	Uma regra prática que costuma funcionar, mas pode falhar. Por isso, o resultado é identificado como hipótese provável.
-	A sign-in is saved for this site, and studies of it use it.	Há um login salvo para este site, e as análises dele o utilizam.
+	A sign-in is saved for this site, and studies of it use it.	Há um login salvo para este site, e os estudos dele o utilizam.
 	a standard install folder	uma pasta de instalação padrão
 	About 60 GB, an Epic Games account, and Visual Studio's C++ tools.	Cerca de 60 GB, uma conta Epic Games e as ferramentas C++ do Visual Studio.
 	Accessibility floor	Mínimo de acessibilidade
@@ -35,7 +35,7 @@
 	Added {n} picture(s). The builder uses them from your next change.	Imagens adicionadas: {n}. O agente vai usá-las a partir da próxima alteração que você pedir.
 	Adds a Raw tab to the Advanced console: everything each AI is sent and sends back, as it happens, with secrets hidden. It's kept in memory on this computer and never sent anywhere.	Adiciona uma aba Raw ao console Avançado: tudo o que é enviado a cada IA e o que ela devolve, em tempo real, com os segredos ocultos. Fica guardado na memória deste computador e nunca é enviado a lugar nenhum.
 	Adds its decompiler to Deep mode. Craft Anything can download and set it up for you.	Adiciona seu descompilador ao modo Profundo. O Craft Anything pode baixá-lo e configurá-lo para você.
-	After the study, this AI takes the game's own files out for the builder. For everything you make, like Extracts in Settings → AI.	Após a análise, esta IA extrai os arquivos do próprio jogo para o construtor. Vale para tudo o que você criar, como em Extrações em Configurações → IA.
+	After the study, this AI takes the game's own files out for the builder. For everything you make, like Extracts in Settings → AI.	Após o estudo, esta IA extrai os arquivos do próprio jogo para o agente. Vale para tudo o que você criar, como em Extrações em Configurações → IA.
 	Agent	Agente
 	AI	IA
 	AI cost	Custo de IA
@@ -134,7 +134,6 @@
 	Drag to change the height	Arraste para mudar a altura
 	Each answer says how sure we are: Seen it, Worked it out or Best guess.	Cada resposta informa o grau de certeza: Observado, Deduzido ou Hipótese provável.
 	Each request is billed to the key's account.	Cada solicitação é cobrada na conta da chave.
-	Engines	Motores
 	Engines and settings	Engines e configurações
 	Enter a whole number, or 0 for no limit.	Digite um número inteiro, ou 0 para não ter limite.
 	Every build of this project.	Todas as criações deste projeto.
@@ -279,7 +278,7 @@
 	Stopped the sign-in.	O login foi interrompido.
 	Stopped waiting for the sign-in window. What it had saved is kept.	A espera pela janela de login foi interrompida. O que já havia sido salvo foi mantido.
 	streaming	recebendo em tempo real
-	Studies of this site start signed out again.	As análises deste site começarão desconectadas novamente.
+	Studies of this site start signed out again.	Os estudos deste site voltam a começar sem login.
 	Subscription sign-in	Login por assinatura
 	succeeded	concluído
 	Switch Clean room / Deep	Alternar entre Sala limpa e Profundo
@@ -295,7 +294,7 @@
 	The builder gets videos as files, not as pictures of their frames.	O agente recebe os vídeos como arquivos, não como imagens dos quadros.
 	The builder makes the game's 3D models and textures from descriptions of original designs, paid from your fal.ai account. Models are low-poly so the game runs fast. A textured model costs {model} and a picture {picture}. Each project has a {budget} budget, and you're asked before it goes over. The key is kept in your system keychain.	O agente gera modelos 3D e texturas do jogo a partir de descrições de designs originais, com cobrança na sua conta fal.ai. Os modelos usam poucos polígonos para manter o jogo rápido. Um modelo com textura custa {model}, e uma imagem custa {picture}. Cada projeto tem orçamento de {budget}, e você é consultado antes de ultrapassá-lo. A chave fica no cofre de credenciais do sistema.
 	The builder reads them (code, notes, pictures) and builds the app in a new app folder beside them. Your files stay as they are.	O agente lê esses arquivos (código, anotações e imagens) e cria o aplicativo em uma nova pasta app, ao lado deles. Seus arquivos originais são preservados.
-	The builder takes what it needs itself.	O construtor obtém o que precisa por conta própria.
+	The builder takes what it needs itself.	O agente obtém o que precisa por conta própria.
 	The builder will decide its questions and tell you what it chose.	O agente vai tomar as decisões e informar o que escolheu.
 	The builder works on these files directly and keeps what works. Craft Anything adds a few records of its own beside them.	O agente trabalha diretamente nestes arquivos e preserva o que funciona. O Craft Anything adiciona alguns registros próprios ao lado deles.
 	The builder's questions	Perguntas do agente

@@ -30,11 +30,11 @@
 	Info overlay	Sobreposição de informações
 	Matching	Correspondência
 	Select all	Selecionar tudo
-	{added} added	{added} adicionadas
-	{added} added to the library.	{added} adicionadas à biblioteca.
+	{added} added	{added} adicionada(s)
+	{added} added to the library.	{added} adicionada(s) à biblioteca.
 	{already} already in the library	{already} já na biblioteca
 	{in_trash} in Recently Deleted	{in_trash} em Excluídos recentemente
-	{incomplete} incomplete	{incomplete} incompletas
+	{incomplete} incomplete	{incomplete} incompleta(s)
 	{message}; index warning: {warning}	{message}; aviso do índice: {warning}
 	{not_supported} not supported	{not_supported} não compatíveis
 	{used} of {total} photos included	{used} de {total} fotos incluídas

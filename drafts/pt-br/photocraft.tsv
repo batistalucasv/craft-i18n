@@ -36,7 +36,6 @@
 	Active Layers
 	Actual Size uses Screen Resolution because the display's physical size is unavailable
 	Actual Size uses the display's physical resolution
-cameraRaw	Add
 	Add Anchor Point
 	Add Anchor Point tool
 	Add artboard
@@ -147,7 +146,6 @@ cameraRaw	Aspect
 	Average the colors of all visible layers, not just this one
 	B&W
 	B&W Mixer
-cameraRaw	Background
 	Background Eraser tool
 	Batch completed with errors. See the error log for details.
 	Batch finished, but the error log could not be saved.
@@ -174,7 +172,6 @@ cameraRaw	Background
 	Bright Highlights
 	Brightness randomness
 	browser preset storage timed out
-cameraRaw	Brush
 	Brush group deleted.
 	Brush Leash
 	Brush Leash Color
@@ -208,7 +205,6 @@ cameraRaw	Cancel
 cameraRaw	Canceled opening {name}
 cameraRaw	Canceled {label}
 	Cancelled placing {name}
-cameraRaw	Cancelled {label}
 	Cannot erase to history because the source history state has no matching layer.
 	Canvas Color
 	Canvas Extension
@@ -324,7 +320,6 @@ cameraRaw	Color Overlay
 	Color Picker (Satin Color)
 cameraRaw	Color Priority
 	Color randomness
-cameraRaw	Color Range
 	Color Replacement tool
 	Color Sampler tool
 	Color samplers
@@ -461,7 +456,6 @@ cameraRaw	copy
 	Decide how the frame and its content fit in relation to each other
 	Deep Shadows
 	Default / Photos
-cameraRaw	Defringe
 	Delete Anchor Point
 	Delete Anchor Point tool
 	Delete Crop Preset
@@ -479,7 +473,6 @@ cameraRaw	Delete mask
 	Delete the tool preset "{name}"?
 	Delete this adjustment layer.
 	Delete this note?
-cameraRaw	Density
 	Describe "{name}": ({bytes} bytes)
 	Despeckle Layer
 	Destination does not exist.
@@ -679,7 +672,6 @@ cameraRaw	Face
 	Freeform Pen tool
 	Freehand
 	French (Canada)
-cameraRaw	Full
 	Full Size Brush Tip
 	Gaussian Blur Layer…
 	Generative AI mode
@@ -801,7 +793,6 @@ cameraRaw	Highlight Priority
 	Insert Stop
 	Interface Options…
 	Interleaved
-cameraRaw	Intersect
 	Intersect Mask With Selection
 	Intersect Path with Selection
 	Intersect Selection
@@ -911,12 +902,10 @@ cameraRaw	Luminance Range
 	Manual Refresh
 	Manually Set EV
 	Marathi
-cameraRaw	Mask
 	Mask Color
 	Mask mode
 	Mask properties
 	Mask view
-cameraRaw	Masks
 	Mask…
 	Match Best Profile
 	Match Case
@@ -957,13 +946,11 @@ cameraRaw	Masks
 	Mosaic Layer…
 	Motion Blur Layer…
 	Move down
-cameraRaw	Move down
 	Move Layer Mask
 	Move selected Scratch Disk down
 	Move selected Scratch Disk up
 	Move tool
 	Move up
-cameraRaw	Move up
 	Moved {files} to the trash
 	Moves a selection and fills the hole it leaves.
 	Multi-Page Document
@@ -1030,7 +1017,6 @@ cameraRaw	Move up
 	No type styles were loaded: there are no saved default type styles
 	No Vector Mask
 	No WIA-compatible device was found.
-cameraRaw	Noise
 cameraRaw	Noise Reduction
 	None found, no replacements made.
 	Normal Brush Tip
@@ -1059,7 +1045,6 @@ cameraRaw	Noise Reduction
 	Object Subtract
 cameraRaw	Objects
 	Odia
-cameraRaw	Off
 	Offset between rows
 cameraRaw	Offset X
 cameraRaw	Offset Y
@@ -1231,7 +1216,6 @@ cameraRaw	People
 	Quick Mask Options
 	Quick Mask requires channels, and Bitmap documents have none.
 	Quick Selection tool
-cameraRaw	Radial Gradient
 	Radial Symmetry
 	Rake
 	Random Fill
@@ -1240,8 +1224,6 @@ cameraRaw	Radial Gradient
 liquify	Rate
 	RAW color profile unavailable
 	RAW Defaults is set to ignore sidecars. Choose Open to apply your edits.
-cameraRaw	RAW Develop ({name})
-cameraRaw	RAW Develop Filter ({layer})
 	RAW Develop is already open
 cameraRaw	RAW Develop isn't open
 	Raw Options
@@ -1251,7 +1233,6 @@ cameraRaw	RAW Develop isn't open
 	red eye removal tool
 	Red Eye tool
 	Red Filter
-cameraRaw	Refine
 	Release Notes
 	Relinked Smart Object
 	Remember to disable the printer's color management in the print settings dialog box.
@@ -1469,7 +1450,6 @@ cameraRaw	Shadow Clipping Warning (U)
 	Sharpen tool
 	sharpen tool
 cameraRaw	Sharpening
-cameraRaw	Sharpness
 	Shift adds to the selection; with the button up it constrains a straight segment.
 	Shift and Alt change the move options.
 	Shift and Option change the move options.
@@ -1492,7 +1472,6 @@ cameraRaw	Show Lab Color Readouts
 	Show Only Crosshair While Painting
 	Show or hide the painted mask areas
 	Show or hide this adjustment layer.
-cameraRaw	Show Overlay
 	Show overlay
 	Show previously dismissed warning dialogs again?
 cameraRaw	Show Red at 3 o'clock
@@ -1507,7 +1486,6 @@ cameraRaw	Show Vectorscope
 	Size (pt)
 	Skip All
 	Skip symbol rotation
-cameraRaw	Sky
 	Slice Select tool
 	Slice tool
 	Slovak
@@ -1516,7 +1494,6 @@ cameraRaw	Sky
 	Small Thumbnail
 	Smart Sharpen Layer…
 	Smoothes edge transition
-cameraRaw	Smoothness
 	smudge tool
 	Smudge tool
 	Snapped to 45°
@@ -1578,8 +1555,6 @@ cameraRaw	Smoothness
 	Studio Light
 	Style Library
 	Stylistic Sets
-cameraRaw	Subject
-cameraRaw	Subtract
 	Subtract from brushed area
 	Subtract from mask
 	Subtract from mask areas to remove adjustment from areas of the image

@@ -10171,7 +10171,7 @@ file-filter	Swatch libraries	Bibliotecas de amostras
 	Switch Units	Trocar unidades
 	Switch workspace	Trocar espaço de trabalho
 	Switch x/y	Alternar x/y
-@msg	Switch x/y is for scatter graphs	Inverter X/Y é exclusivo para gráficos de dispersão
+@msg	Switch x/y is for scatter graphs	Alternar x/y é exclusivo para gráficos de dispersão
 	Sword	Espada
 	Symbol Instance	Instância de símbolo
 	Symbol Instance Appearance	Aparência da instância de símbolo
@@ -10597,7 +10597,7 @@ file-filter	Templates	Modelos
 @msg	the file isn't valid SVG: {e}	o arquivo não é um SVG válido: {e}
 @msg	the file names no device to simulate	o arquivo não informa nenhum dispositivo para simular
 @msg	the file names no plate	o arquivo não indica nenhuma placa
-@msg	the file names no rendering intent	o arquivo não informa nenhuma finalidade de renderização
+@msg	the file names no rendering intent	o arquivo não informa nenhuma intenção de renderização
 @msg	the file stopped being read (please report this bug)	a leitura do arquivo foi interrompida (informe este erro)
 @msg	the file was read up to an error ({why}): what follows it was left out	o arquivo foi lido até um erro ({why}): o que vem depois foi omitido
 @msg	the file was saved by a newer version of VectorCraft (version {v})	o arquivo foi salvo por uma versão mais recente do VectorCraft (versão {v})
@@ -11723,7 +11723,7 @@ diagnostics	ui	interface
 	UI Brightness	Brilho da interface
 	UI Frames	Molduras da interface
 	UI Scaling	Escala da interface
-	Ult	Últ.
+	Ult	Suprema
 	Unavailable	Indisponível
 @msg	ui.character.set needs value	ui.character.set precisa de value
 @msg	ui.character.{action} needs {name}	ui.character.{action} precisa de {name}
