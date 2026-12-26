@@ -51,8 +51,8 @@
 	Action-safe	Área segura de ação
 	Active Camera	Câmera ativa
 	Active Camera ({})	Câmera ativa ({})
-	Adapt Feature	Adaptar recurso
-	Adapt Feature On Every Frame	Adaptar recurso a cada quadro
+	Adapt Feature	Adaptar característica
+	Adapt Feature On Every Frame	Adaptar característica a cada quadro
 	Adaptive Resolution	Resolução adaptativa
 	Adaptive Resolution Limit	Limite de resolução adaptativa
 	Adaptive Sample Limit	Limite adaptativo de amostras
@@ -601,10 +601,10 @@ window.panel	Effects & Presets	Efeitos e predefinições
 	Flowchart	Fluxograma
 	Flowchart: {}	Fluxograma: {}
 	Foam	Espuma
-	Focus Distance	Distância focal
+	Focus Distance	Distância de foco
 	Fog 3D	Neblina 3D
 	Folders or drives, separated by ;	Pastas ou unidades, separadas por ;
-	Follow Feature Rotation and Scale	Seguir rotação e escala do recurso
+	Follow Feature Rotation and Scale	Seguir rotação e escala da característica
 	Footage	Material
 	Footage: {}	Material: {}
 	Force alphabetical order	Forçar ordem alfabética
@@ -785,8 +785,8 @@ window.panel	Effects & Presets	Efeitos e predefinições
 	Linear Dodge	Subexposição linear
 	Linear Wipe	Cortina linear
 	Linearize working space	Linearizar espaço de trabalho
-	Link Focus Distance to Layer	Vincular distância focal à camada
-	Link Focus Distance to Point of Interest	Vincular distância focal ao ponto de interesse
+	Link Focus Distance to Layer	Vincular distância de foco à camada
+	Link Focus Distance to Point of Interest	Vincular distância de foco ao ponto de interesse
 	Link Selected Property	Vincular propriedade selecionada
 	Liquid Particles	Partículas líquidas
 	Liquify	Liquefazer
@@ -1302,7 +1302,7 @@ window.panel	Render Queue	Fila de renderização
 	Serrated Wipe	Cortina serrilhada
 	Set Channels	Definir canais
 	Set First Vertex	Definir primeiro vértice
-	Set Focus Distance to Layer	Definir distância focal para a camada
+	Set Focus Distance to Layer	Definir distância de foco para a camada
 	Set Ground Plane and Origin	Definir plano do solo e origem
 	Set Matte	Definir máscara
 	Set Paint Colors to Black and White (D)	Definir cores de pintura como preto e branco (D)
