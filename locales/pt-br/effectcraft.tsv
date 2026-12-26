@@ -456,23 +456,23 @@ view.res.custom	Custom...	Personalizado...
 	Duration (seconds)	Duração (segundos)
 	Duration:	Duração:
 	Dust & Scratches	Poeira e riscos
-	Easy Ease	Atenuação suave
+	Easy Ease	Suavizar entrada e saída
 	Easy Ease (F9)	Suavizar entrada e saída (F9)
-	Easy Ease In	Atenuação suave na entrada
+	Easy Ease In	Suavizar entrada
 	Easy Ease In (Shift+F9)	Suavizar entrada (Shift+F9)
-	Easy Ease Out	Atenuação suave na saída
+	Easy Ease Out	Suavizar saída
 	Easy Ease Out (Ctrl+Shift+F9)	Suavizar saída (Ctrl+Shift+F9)
 	Echo	Eco
 	Edge Blend	Mesclagem de bordas
 	Edge Tile Repeat	Repetir blocos nas bordas
-	Edit Gradient…	Editar degradê…
+	Edit Gradient…	Editar gradiente…
 	Edit Original...	Editar original...
 	Edit Speed Graph	Editar gráfico de velocidade
 	Edit Target: {}	Editar destino: {}
 	Edit Value Graph	Editar gráfico de valores
 	Edit Value…	Editar valor…
 	Edit Workspaces	Editar espaços de trabalho
-	Edit Workspaces...	Editar áreas de trabalho...
+	Edit Workspaces...	Editar espaços de trabalho...
 	Effect Controls	Controles de efeito
 	EffectCraft always uses its own colour picker (the same on every platform and the web).	O EffectCraft sempre usa o próprio seletor de cores (o mesmo em todas as plataformas e na web).
 	EffectCraft didn't quit normally last time.	O EffectCraft não foi encerrado normalmente da última vez.
@@ -627,8 +627,8 @@ window.panel	Effects & Presets	Efeitos e predefinições
 	Glass Wipe	Cortina de vidro
 	Go to Time	Ir para o tempo
 	Grab bag	Diversos
-	Gradient Editor	Editor de degradê
-	Gradient Overlay	Sobreposição de degradê
+	Gradient Editor	Editor de gradiente
+	Gradient Overlay	Sobreposição de gradiente
 	Gradient Ramp	Rampa de gradiente
 	Gradient Wipe	Cortina com gradiente
 	Grid Wipe	Cortina em grade
@@ -722,7 +722,7 @@ window.panel	Effects & Presets	Efeitos e predefinições
 	Lavender	Lavanda
 	Layer Control	Controle de camada
 	Layer Controls	Controles de camada
-	Layer controls	Controles da camada
+	Layer controls	Controles de camada
 	Layer Name	Nome da camada
 	Layer Settings...	Configurações da camada...
 	Layer Settings…	Configurações da camada…

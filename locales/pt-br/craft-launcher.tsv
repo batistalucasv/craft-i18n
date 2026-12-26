@@ -88,7 +88,7 @@ month	Aug	ago.
 column	Author	Autor
 	Automatically download and install updates	Baixar e instalar atualizações automaticamente
 soundcraft	Automation	Automação
-	Available in Developer Builds	Disponível em Developer Builds
+	Available in Developer Builds	Disponível nas compilações de desenvolvedor
 	Available to install	Disponível para instalar
 	Available Version	Versão disponível
 	Available: {version}	Disponível: {version}
@@ -171,7 +171,7 @@ month	Dec	dez.
 	Density	Densidade
 	Developer Build	Compilação de desenvolvedor
 	Developer Builds	Compilações de desenvolvedor
-	Developer builds aren't available on this platform yet.	As builds de desenvolvedor ainda não estão disponíveis nesta plataforma.
+	Developer builds aren't available on this platform yet.	As compilações de desenvolvedor ainda não estão disponíveis nesta plataforma.
 	Diagnostics & backup	Diagnóstico e backup
 	Diagnostics copied.	Diagnóstico copiado.
 	Discard download	Descartar download
@@ -201,9 +201,9 @@ deckcraft	Draw	Desenhar
 	Drive {name}	Unidade {name}
 soundcraft	Editing	Edição
 	Empty uses the default server. Installs try it first.	Vazio usa o servidor padrão. As instalações tentam usá-lo primeiro.
-	Enable automatic installs in Settings to follow new nightly builds.	Ative as instalações automáticas nas Configurações para receber as novas versões noturnas.
-	Enable Nightly builds first. Stays off by default even when Nightly builds are enabled.	Ative primeiro as compilações nightly. Permanece desativado por padrão mesmo quando as compilações nightly estão ativadas.
-	Enable Nightly builds…	Ativar compilações nightly…
+	Enable automatic installs in Settings to follow new nightly builds.	Ative as instalações automáticas nas Configurações para receber as novas compilações Nightly.
+	Enable Nightly builds first. Stays off by default even when Nightly builds are enabled.	Ative primeiro as compilações Nightly. Permanece desativado por padrão mesmo quando as compilações Nightly estão ativadas.
+	Enable Nightly builds…	Ativar compilações Nightly…
 	Enlarge picture	Ampliar imagem
 	Every Craft app	Todos os aplicativos Craft
 	Every Craft app reads its fonts from this folder.	Todos os aplicativos Craft leem suas fontes desta pasta.
@@ -314,7 +314,7 @@ column	Latest	Última
 	Launch options	Opções de inicialização
 	Launch options…	Opções de inicialização…
 	Launcher	Launcher
-	Launcher version	Versão do inicializador
+	Launcher version	Versão do launcher
 @id	launcher.dismiss	Dispensar
 @id	launcher.download	Baixar
 @id	launcher.notes	Novidades
@@ -359,14 +359,14 @@ effectcraft	Motion graphics and visual effects	Motion graphics e efeitos visuais
 	Next check at {time}	Próxima verificação às {time}
 	Next GitHub check at {time}	Próxima verificação do GitHub às {time}
 	Next picture (→)	Próxima imagem (→)
-	Nightly	Versão noturna
-	Nightly (none published yet)	Versão noturna (ainda não publicada)
+	Nightly	Versão Nightly
+	Nightly (none published yet)	Versão Nightly (ainda não publicada)
 	Nightly apps don't take MCP connections yet.	Aplicativos Nightly ainda não aceitam conexões MCP.
-	Nightly builds	Compilações nightly
-	Nightly builds are off	As compilações nightly estão desativadas
-	Nightly builds are on	As compilações nightly estão ativadas
-	Nightly builds use a separate install and settings. Stable updates stay unchanged.	As compilações nightly usam uma instalação e configurações separadas. As atualizações estáveis permanecem inalteradas.
-	Nightly only	Somente noturna
+	Nightly builds	Compilações Nightly
+	Nightly builds are off	As compilações Nightly estão desativadas
+	Nightly builds are on	As compilações Nightly estão ativadas
+	Nightly builds use a separate install and settings. Stable updates stay unchanged.	As compilações Nightly usam uma instalação e configurações separadas. As atualizações estáveis permanecem inalteradas.
+	Nightly only	Somente Nightly
 	No AI connection is saved yet.	Nenhuma conexão de IA foi salva ainda.
 	No announcements	Nenhum aviso
 	No app has chosen a connection of its own.	Nenhum aplicativo escolheu uma conexão própria.
@@ -392,7 +392,7 @@ month	Nov	nov.
 month	Oct	out.
 	Off: installing also copies fonts to your system's fonts folder, for all apps. Fonts already installed keep their own setting.	Desativado: instalar também copia as fontes para a pasta de fontes do sistema, para todos os aplicativos. As fontes já instaladas mantêm sua própria configuração.
 	Official	Oficial
-	Older launcher versions require a manual reinstall.	Versões antigas do inicializador exigem reinstalação manual.
+	Older launcher versions require a manual reinstall.	Versões antigas do launcher exigem reinstalação manual.
 	On Linux, custom folders use AppImage format.	No Linux, pastas personalizadas usam o formato AppImage.
 	On this computer	Neste computador
 	One prompt covers every app when you update them all.	Um único aviso cobre todos os aplicativos quando você atualiza todos.
@@ -539,7 +539,7 @@ gridcraft	Spreadsheets and data	Planilhas e dados
 	The app will be moved to the Trash. Your documents and settings stay.	O aplicativo será movido para a Lixeira. Seus documentos e configurações serão mantidos.
 	The app will be removed. Your documents and settings stay.	O aplicativo será removido. Seus documentos e configurações serão mantidos.
 	The configuration shows here while the Craft gateway is installed.	A configuração aparece aqui enquanto o gateway Craft estiver instalado.
-	The Craft gateway (craft-ai-mcp) is not installed beside the launcher.	O gateway Craft (craft-ai-mcp) não está instalado ao lado do inicializador.
+	The Craft gateway (craft-ai-mcp) is not installed beside the launcher.	O gateway Craft (craft-ai-mcp) não está instalado ao lado do launcher.
 	The download is still here. It's checked again, then installed.	O arquivo baixado ainda está aqui. Ele será verificado novamente e instalado.
 	The font is no longer installed, so it was not shared	A fonte não está mais instalada, então não foi compartilhada
 	The index at this address isn't the one first downloaded from it. Check the source before installing from it.	O índice neste endereço não é o mesmo que foi baixado dele pela primeira vez. Verifique a origem antes de instalar a partir dela.
@@ -549,7 +549,7 @@ gridcraft	Spreadsheets and data	Planilhas e dados
 	The source couldn't be removed: {error}	Não foi possível remover a origem: {error}
 	The system manages install locations here.	O sistema gerencia os locais de instalação neste ambiente.
 	These notes weren't fetched (GitHub's request limit was reached). They're on the release page.	Estas notas não foram carregadas (o limite de requisições do GitHub foi atingido). Elas estão na página de lançamentos.
-	This build can’t be installed.	Esta build não pode ser instalada.
+	This build can’t be installed.	Esta compilação não pode ser instalada.
 	This cannot be undone.	Isto não pode ser desfeito.
 	This computer has no shared font folder.	Este computador não tem uma pasta de fontes compartilhada.
 	This page shows only while the flag is on.	Esta página aparece somente enquanto o sinalizador estiver ativado.
@@ -559,7 +559,7 @@ gridcraft	Spreadsheets and data	Planilhas e dados
 @id	tray.close_to_tray	Continuar na bandeja do sistema ao fechar a janela
 @id	tray.login_item	Iniciar o ArtCraft Launcher ao fazer login
 @id	tray.show_on_current_desktop	Mostrar a janela na área de trabalho atual
-	Turn off Nightly builds	Desativar compilações nightly
+	Turn off Nightly builds	Desativar compilações Nightly
 	Turning this off keeps installed Nightly copies and their data.	Desativar isto mantém as cópias Nightly instaladas e seus dados.
 	UI engine	Mecanismo da interface
 	Unhide App	Mostrar aplicativo
