@@ -46,7 +46,7 @@
 	Accent4	Ênfase4
 	Accent5	Ênfase5
 	Accent6	Ênfase6
-	Add Step	Adicionar Etapa
+	Add Step	Adicionar Passo
 	Add Watch (active cell)	Adicionar Inspeção (célula ativa)
 	Agents and other programs that run the macro get an error instead of the question.	Agentes e outros programas que executam a macro recebem um erro em vez da pergunta.
 	All Borders	Todas as Bordas
@@ -79,7 +79,7 @@
 	Bottom row	Linha inferior
 	Box & Whisker	Diagrama de caixa e bigodes
 	Breakpoint	Ponto de interrupção
-	Breakpoint: the debugger stops before this step	Ponto de interrupção: o depurador para antes desta etapa
+	Breakpoint: the debugger stops before this step	Ponto de interrupção: o depurador para antes deste passo
 	Bubble	Bolhas
 	By changing cell:	Alterando a célula:
 	Calculate Now	Calcular Agora
@@ -94,7 +94,7 @@
 	Check Cell	Célula de Verificação
 	Check for Updates…	Verificar atualizações…
 	Check for\nUpdates…	Verificar\natualizações…
-	Check shows on the grid what the macro reads and writes. Click a step's gutter to set a breakpoint.	A opção Verificar mostra na grade o que a macro lê e grava. Clique na margem de uma etapa para definir um ponto de interrupção.
+	Check shows on the grid what the macro reads and writes. Click a step's gutter to set a breakpoint.	A opção Verificar mostra na grade o que a macro lê e grava. Clique na margem de um passo para definir um ponto de interrupção.
 	Choose fields to add to report:	Escolha os campos para adicionar ao relatório:
 	Click to copy	Clique para copiar
 	Colors & Layout	Cores e Layout
@@ -108,8 +108,8 @@
 	Convergence:	Convergência:
 	Copy to:	Copiar para:
 	Criteria range (optional):	Intervalo de critérios (opcional):
-	CSV (Comma delimited)	CSV (texto delimitado)
-	CSV UTF-8 (Comma delimited) (*.csv)	CSV UTF-8 (*.csv)
+	CSV (Comma delimited)	CSV (separado por vírgulas)
+	CSV UTF-8 (Comma delimited) (*.csv)	CSV UTF-8 (separado por vírgulas) (*.csv)
 	Currency [0]	Moeda [0]
 	Dark Mode	Modo Escuro
 	Data and Model	Dados e Modelo
@@ -195,7 +195,7 @@
 	Keep the changes the macro has made so far? They are one undo step either way.	Manter as alterações feitas pela macro até agora? Em qualquer caso, elas formam uma única ação no histórico.
 	Labels in first row and first column	Rótulos na primeira linha e na primeira coluna
 	Last Column	Última coluna
-	Leave it empty when no step uses Output. A token such as Input.right keeps it beside the data.	Deixe o campo em branco se nenhuma etapa usar Output. Um token como Input.right posiciona a saída ao lado dos dados.
+	Leave it empty when no step uses Output. A token such as Input.right keeps it beside the data.	Deixe o campo em branco se nenhum passo usar Output. Um token como Input.right posiciona a saída ao lado dos dados.
 	Left Border	Borda Esquerda
 	Left column	Coluna esquerda
 	Legend	Legenda
@@ -206,8 +206,8 @@
 	List range:	Intervalo da lista:
 	Load	Carregar
 	Load/Save	Carregar/Salvar
-	Location Range:	Intervalo de destino
-	Locking cells or hiding formulas has no effect until you protect the worksheet (Review › Protect Sheet).	Bloquear células ou ocultar fórmulas não tem efeito até você proteger a planilha (Revisão › Proteger Planilha).
+	Location Range:	Intervalo de destino:
+	Locking cells or hiding formulas has no effect until you protect the worksheet (Review › Protect Sheet).	Bloquear células ou ocultar fórmulas não tem efeito até você proteger a planilha (Revisão › Proteger planilha).
 	Macro name:	Nome da macro:
 	Macros preserved (not executed)	Macros preservadas (não executadas)
 	Manage Rules…	Gerenciar Regras…
@@ -235,7 +235,7 @@
 	New\nWindow	Nova\njanela
 	No Border	Sem Borda
 	No command matches.	Nenhum comando corresponde.
-	No comments on this sheet yet. Select a cell and choose New Comment.	Ainda não há comentários nesta planilha. Selecione uma célula e escolha Novo Comentário.
+	No comments on this sheet yet. Select a cell and choose New Comment.	Ainda não há comentários nesta planilha. Selecione uma célula e escolha Novo comentário.
 	No contributor data was built into this copy.	Esta cópia não inclui dados sobre os colaboradores.
 	No Fill	Sem Preenchimento
 	No functions match.	Nenhuma função corresponde.
@@ -243,7 +243,7 @@
 	No macros in this workbook	Nenhuma macro nesta pasta de trabalho
 	No model credits were built into this copy.	Esta cópia não inclui os créditos dos modelos.
 	No printers found. Configure a system printer or export a PDF.	Nenhuma impressora encontrada. Configure uma impressora no sistema ou exporte um PDF.
-	No steps yet. Add Step picks a command, or record one with Automate › Record Macro.	Ainda não há etapas. Use Adicionar Etapa para escolher um comando ou grave uma etapa em Automatizar › Gravar Macro.
+	No steps yet. Add Step picks a command, or record one with Automate › Record Macro.	Ainda não há passos. Use Adicionar Passo para escolher um comando ou grave um passo em Automatizar › Gravar macro.
 	Note	Nota
 	Number Format	Formato de Número
 	Number of Random Numbers:	Número de valores aleatórios:
@@ -252,8 +252,8 @@
 	Number of Variables:	Número de variáveis:
 	of:	de:
 	One-sided	Somente um lado
-	Open the macro in the step editor	Abrir a macro no editor de etapas
-	Open the macro in the step editor and stop before its first step	Abrir a macro no editor de etapas e parar antes da primeira etapa
+	Open the macro in the step editor	Abrir a macro no editor de passos
+	Open the macro in the step editor and stop before its first step	Abrir a macro no editor de passos e parar antes do primeiro passo
 	Options|Editing	Edição
 	Or select a category:	Ou selecione uma categoria:
 	Other separator:	Outro separador:
@@ -261,7 +261,7 @@
 	Output anchor (what the Output token stands for):	Âncora de saída (o que o token Output representa):
 	Output to (optional):	Saída para (opcional):
 	Outside Borders	Bordas Externas
-	p Value:	Probabilidade p:
+	p Value:	Valor-p:
 	Page Break Preview	Visualização de Quebras de Página
 	Parameters (JSON):	Parâmetros (JSON):
 	Paste at:	Colar em:
@@ -314,21 +314,21 @@
 	Run a command	Executar um comando
 	Run a macro	Executar uma macro
 	Run it on:	Executar em:
-	Run this step (a disabled step is skipped)	Executar esta etapa (uma etapa desativada é ignorada)
+	Run this step (a disabled step is skipped)	Executar este passo (um passo desativado é ignorado)
 	Run to Here	Executar até aqui
 	Runs with:	Executa com:
 	Sampling Method:	Método de amostragem:
 	Save a copy as .{format}	Salvar uma cópia como .{format}
 	Save a Copy as Excel Workbook (.xlsx)…	Salvar uma Cópia como Pasta de Trabalho do Excel (.xlsx)…
 	Save Changes?	Salvar Alterações?
-	Save the active sheet as comma-separated text.	Salvar a planilha ativa como texto delimitado.
+	Save the active sheet as comma-separated text.	Salvar a planilha ativa como texto separado por vírgulas.
 	Scope (Workbook or sheet name):	Escopo (Workbook para a pasta de trabalho ou nome da planilha):
 	Scripts in this workbook came from a file and are disabled.	Os scripts desta pasta de trabalho vieram de um arquivo e estão desativados.
 	Search commands	Pesquisar comandos
 	Seasonality (auto, 0 for none, or a season length):	Sazonalidade (auto para detectar, 0 para desativar ou duração do ciclo):
 	Select a chart to format it.	Selecione um gráfico para formatá-lo.
 	Select a printer	Selecione uma impressora
-	Select a step to see its settings.	Selecione uma etapa para ver suas configurações.
+	Select a step to see its settings.	Selecione um passo para ver suas configurações.
 	Select locked cells	Selecionar células bloqueadas
 	Select unlocked cells	Selecionar células desbloqueadas
 	Send	Enviar
@@ -352,7 +352,7 @@
 	Standard Colors	Cores padrão
 	Standard deviation:	Desvio padrão:
 	Step	Avançar
-	Step Into	Depurar
+	Step Into	Entrar no passo
 	Stock	Ações
 	Stop debugging	Parar a depuração
 	Stop recording and save the macro	Parar a gravação e salvar a macro
