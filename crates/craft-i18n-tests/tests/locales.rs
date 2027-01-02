@@ -18,6 +18,42 @@ fn repository_catalogs_pass() {
     );
 }
 
+/// VectorCraft's graph tools sit side by side in one toolbar group, so each needs a name of its own
+/// in every language. A tool without a translation shows its English name.
+#[test]
+fn vectorcraft_graph_tools_have_different_names() {
+    const TOOLS: [&str; 9] = [
+        "Column Graph Tool",
+        "Stacked Column Graph Tool",
+        "Bar Graph Tool",
+        "Stacked Bar Graph Tool",
+        "Line Graph Tool",
+        "Area Graph Tool",
+        "Scatter Graph Tool",
+        "Pie Graph Tool",
+        "Radar Graph Tool",
+    ];
+    let mut translated = 0;
+    for entry in std::fs::read_dir(craft_i18n_tests::repo_root().join("locales")).unwrap() {
+        let path = entry.unwrap().path().join("vectorcraft.tsv");
+        if !path.exists() {
+            continue;
+        }
+        let text = std::fs::read_to_string(&path).unwrap();
+        let mut names = std::collections::BTreeMap::new();
+        for tool in TOOLS {
+            let row = format!("\t{tool}\t");
+            let translation = text.lines().find_map(|line| line.strip_prefix(&row));
+            translated += usize::from(translation.is_some());
+            let name = translation.unwrap_or(tool);
+            if let Some(other) = names.insert(name, tool) {
+                panic!("{}: {other} and {tool} are both {name}", path.display());
+            }
+        }
+    }
+    assert!(translated > 0, "no catalog translates a graph tool");
+}
+
 /// Prints the coverage report (`cargo test coverage_report -- --nocapture`); never fails.
 #[test]
 fn coverage_report() {
