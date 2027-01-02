@@ -709,3 +709,42 @@ template	Studio handbook
 	…and {n} more
 @plural	…and {n} more|…and {n} more
 	−LOC
+	An export is still in progress. Try again when it finishes.
+	Applies to new and opened documents. Saved document zoom takes priority unless you override it.
+	Built-in language data: {languages}
+	Choose a paper size from the selected printer.
+	Comment on: {text}
+	Copied the document path
+	Copy path
+	Could not open printer properties: {error}
+	Couldn't copy the document path.
+	Couldn't copy to the clipboard. Try again; after a Cut, undo it first.
+	Default document zoom:
+	Defaults were kept. Choose a date format to save new defaults.
+	Edit Chart Title
+	Edit Title…
+	File not found
+	Glow opacity
+	Glow size
+	Invalid date format. Default was not changed.
+	No system fonts were found.
+	No system fonts were loaded; some failed or were skipped.
+	Only you can change these settings: a click or key an automation client sends doesn't count.
+	Override zoom saved in documents
+	Printer Properties…
+	Quit WordCraft
+	Shadow angle
+	Shadow blur
+	Shadow distance
+	Shadow opacity
+	Skip blank paragraphs
+	Sort Paragraphs
+	Text Width
+	The document changed while the file dialog was open.
+	The document is no longer on the recent list.
+	The driver did not return settings for the selected printer.
+	The selection changed while this dialog was open. Cancel, select the paragraphs and sort again.
+	The selection changed while this dialog was open. Cancel, then choose Edit Title again.
+	Update ready. Choose Restart to Update on the status bar.
+	Use document zoom
+@plural	{n} missing font can be downloaded|{n} missing fonts can be downloaded

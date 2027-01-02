@@ -2505,3 +2505,12 @@ which a draft list cannot name.
 
 36 rows in `locales/ko/texturecraft.tsv`, written from the plain meaning of
 the English by Claude Code (Opus 5.6). AI-written, not reviewed by a native speaker; the rows are listed as Drafts.
+
+## WordCraft: 39 missing `pt-br` rows (2027-01-02)
+
+- 39 rows added to `locales/pt-br/wordcraft.tsv` (38 plain + 1 `@plural`), part of #1197.
+- Three rows reuse existing `pt-br` translations from other app catalogs (`Copy path`, `File not found`,
+  `Shadow opacity`). The remaining 36 rows were written from the plain meaning of the English in ordinary
+  computing vocabulary (AI-assisted by batistalucasv with Antigravity). None of the 39 rows have been reviewed
+  by a native speaker. Separately, all 39 are listed as Drafts in `drafts/pt-br/wordcraft.tsv` awaiting
+  reviewer acceptance.

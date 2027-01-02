@@ -209,6 +209,7 @@
 	Alt:	Alt.:
 	Alt\nText	Texto\nalternativo
 	an agent	um agente
+	An export is still in progress. Try again when it finishes.	Ainda há uma exportação em andamento. Tente novamente quando ela terminar.
 	An installed Language pack is used after this folder.	Um pacote de idioma instalado é usado depois desta pasta.
 	An integer between {low} and {high} is required. Closest value inserted.	É necessário um número inteiro entre {low} e {high}. O valor mais próximo foi inserido.
 	An opening brace needs a closing brace	Uma chave de abertura precisa de uma chave de fechamento
@@ -237,6 +238,7 @@
 	Anyone who opens the document will need this password.	Quem abrir o documento precisará desta senha.
 	APA	APA
 	Applies the next time WordCraft starts.	Aplica-se na próxima vez que o WordCraft for iniciado.
+	Applies to new and opened documents. Saved document zoom takes priority unless you override it.	Aplica-se a documentos novos e abertos. O zoom salvo no documento tem prioridade, a menos que você o substitua.
 	Apply as you type	Aplicar ao digitar
 	Apply Asian line-breaking rules (kinsoku)	Aplicar as regras asiáticas de quebra de linha (kinsoku)
 	Apply Character Style	Aplicar estilo de caractere
@@ -409,6 +411,7 @@ numerals	Arabic	Arábicos
 	Built in	Integrado
 	Built-In	Internas
 	Built-in Heading styles	Estilos internos de título
+	Built-in language data: {languages}	Dados de idioma integrados: {languages}
 	Built-in style	Estilo integrado
 	Built-in styles can't be deleted.	Estilos integrados não podem ser excluídos.
 	Bulgarian	Búlgaro
@@ -546,6 +549,7 @@ numerals	Arabic	Arábicos
 	Chinese (Simplified)	Chinês (simplificado)
 	Chinese (Traditional)	Chinês (tradicional)
 	Choose a command	Escolha um comando
+	Choose a paper size from the selected printer.	Escolha um tamanho de papel da impressora selecionada.
 	Choose a shortcut	Escolha um atalho
 	Choose a workspace	Escolher um espaço de trabalho
 	Choose an app to open the file with.	Escolha um app para abrir o arquivo.
@@ -623,6 +627,7 @@ numerals	Arabic	Arábicos
 	Commands	Comandos
 	Commas	Vírgulas
 	Comment edits paused. Reopen the comment with the draft.	Edições do comentário pausadas. Reabra o comentário com o rascunho.
+	Comment on: {text}	Comentário sobre: {text}
 	Comments beside each page and tracked changes in PDFs, prints and images; a comment list at the end of web pages, Markdown and text.	Comentários ao lado de cada página e alterações controladas em PDFs, impressões e imagens; uma lista de comentários no final de páginas da web, Markdown e texto.
 	Comments Pane	Painel de comentários
 	Comments {n}	Comentários {n}
@@ -683,12 +688,14 @@ numerals	Context	Contexto
 	Convert Text to Table…	Converter texto em tabela…
 	Convert to Shapes	Converter em formas
 	Convert to Text	Converter em texto
+	Copied the document path	Caminho do documento copiado
 	Coproduct	Coproduto
 	Coproduct with Limits	Coproduto com limites
 	Coproduct with Lower Limit	Coproduto com limite inferior
 	Coproduct with Subscript-Superscript Limits	Coproduto com limites em subscrito e sobrescrito
 	Copy Formatting	Copiar formatação
 	Copy of the text a bookmark marks	O texto de um indicador
+	Copy path	Copiar caminho
 	Copy Styles	Copiar estilos
 	Copy text	Copiar texto
 	Copy to	Copiar para
@@ -703,7 +710,10 @@ numerals	Context	Contexto
 	Costa Rica	Costa Rica
 	Cotangent Function	Função cotangente
 	Could not check for updates:\n{error}	Não foi possível verificar se há atualizações:\n{error}
+	Could not open printer properties: {error}	Não foi possível abrir as propriedades da impressora: {error}
 	Could not save the preferences: {error}	Não foi possível salvar as preferências: {error}
+	Couldn't copy the document path.	Não foi possível copiar o caminho do documento.
+	Couldn't copy to the clipboard. Try again; after a Cut, undo it first.	Não foi possível copiar para a área de transferência. Tente novamente; após recortar, desfaça a ação primeiro.
 	Couldn't download {name}: {error}	Não foi possível baixar {name}: {error}
 	Couldn't get the list of languages: {error}	Não foi possível obter a lista de idiomas: {error}
 	Couldn't install: {error}	Não foi possível instalar: {error}
@@ -795,12 +805,14 @@ numerals	Context	Contexto
 	Decrease Indent	Diminuir recuo
 	Deep	Profundo
 	Default (field language)	Padrão (idioma do campo)
+	Default document zoom:	Zoom padrão do documento:
 	Default font	Fonte padrão
 	Default format saved.	Formato padrão salvo.
 	Default formatting	Formatação padrão
 	Default local file location:	Local padrão dos arquivos locais:
 	Default Paragraph Font	Fonte padrão do parágrafo
 	Default tab stops:	Tabulações padrão:
+	Defaults were kept. Choose a date format to save new defaults.	Os padrões foram mantidos. Escolha um formato de data para salvar novos padrões.
 	Define New Bullet	Definir novo marcador
 	Define New Bullet…	Definir novo marcador…
 	Define New Multilevel List	Definir nova lista de vários níveis
@@ -975,6 +987,7 @@ numerals	Context	Contexto
 	East Asian theme font	Fonte do tema para o Leste Asiático
 	East Asian typography	Tipografia do Leste Asiático
 	Ecuador	Equador
+	Edit Chart Title	Editar título do gráfico
 	Edit Comment	Editar comentário
 	Edit Data	Editar dados
 	Edit Document	Editar documento
@@ -988,6 +1001,7 @@ numerals	Context	Contexto
 	Edit Items	Editar itens
 	Edit Recipient List	Editar lista de destinatários
 	Edit Source	Editar fonte
+	Edit Title…	Editar título…
 	Edit\nData	Editar\ndados
 	Edit\nRecipient List	Editar lista\nde destinatários
 	Edited	Editado
@@ -1127,6 +1141,7 @@ numerals	Context	Contexto
 	Figures	Algarismos
 	File locations	Locais de arquivos
 	File name:	Nome do arquivo:
+	File not found	Arquivo não encontrado
 	File type	Tipo de arquivo
 	File type: {type}	Tipo de arquivo: {type}
 	File › New lists the .dotx and .dotm templates here under Personal; Save as Word Template starts here.	Arquivo › Novo lista os modelos .dotx e .dotm daqui em Pessoal; Salvar como modelo do Word começa aqui.
@@ -1258,6 +1273,8 @@ numerals	Context	Contexto
 	Getting the list of languages…	Obtendo a lista de idiomas…
 	GitHub's request limit was reached. Try again later.	O limite de solicitações do GitHub foi atingido. Tente novamente mais tarde.
 	Glow Colors	Cores do brilho
+	Glow opacity	Opacidade do brilho
+	Glow size	Tamanho do brilho
 	Go Back	Voltar
 	Go To	Ir para
 	Go to	Ir para
@@ -1520,6 +1537,7 @@ numerals	Hindi	Hindi
 	Intersection with Limits	Interseção com limites
 	Intersection with Lower Limit	Interseção com limite inferior
 	Intersection with Subscript-Superscript Limits	Interseção com limites em subscrito e sobrescrito
+	Invalid date format. Default was not changed.	Formato de data inválido. O padrão não foi alterado.
 	Invalid numeric entry. A number between {low} and {high} is required. Previous value inserted.	Entrada numérica inválida. É necessário um número entre {low} e {high}. O valor anterior foi inserido.
 	Invalid numeric entry. A value between {low} and {high} is required. Previous value inserted.	Entrada numérica inválida. É necessário um valor entre {low} e {high}. O valor anterior foi inserido.
 	Invalid numeric entry. An integer between {low} and {high} is required. Previous value inserted.	Entrada numérica inválida. É necessário um número inteiro entre {low} e {high}. O valor anterior foi inserido.
@@ -1973,6 +1991,8 @@ template	Letter	Carta
 	No sources yet.	Ainda não há fontes.
 	No Spacing	Sem espaçamento
 	No spelling dictionary for {language} is installed, so it isn't checked. WordCraft looks for the Hunspell dictionary {name} in the WORDCRAFT_DICTIONARIES folder and in the usual system locations.	Não há dicionário ortográfico instalado para {language}, então o texto não é verificado. O WordCraft procura o dicionário Hunspell {name} na pasta WORDCRAFT_DICTIONARIES e nos locais habituais do sistema.
+	No system fonts were found.	Nenhuma fonte do sistema foi encontrada.
+	No system fonts were loaded; some failed or were skipped.	Nenhuma fonte do sistema foi carregada; algumas falharam ou foram ignoradas.
 	No templates match your search.	Nenhum modelo corresponde à pesquisa.
 	No Transform	Sem transformação
 	No watermark	Sem marca-d'água
@@ -2090,6 +2110,7 @@ template	Letter	Carta
 	Only text properties can be changed.	Apenas propriedades de texto podem ser alteradas.
 	Only the allowed styles can be applied.	Somente os estilos permitidos podem ser aplicados.
 	Only web (http, https) and email (mailto) links can be followed	Só é possível seguir links da web (http, https) e de e-mail (mailto)
+	Only you can change these settings: a click or key an automation client sends doesn't count.	Somente você pode alterar estas configurações: um clique ou tecla enviada por um cliente de automação não conta.
 	Only you can turn on downloading: click the button yourself. Agents can install once it is on.	Somente você pode ativar o download: Clique no botão você mesmo. Os agentes poderão instalar assim que estiver ativado.
 	opacity, transparency	opacidade, transparência
 spacing	Open	Aberto
@@ -2141,6 +2162,7 @@ spacing	Open	Aberto
 	Overbar	Barra superior
 	Overbars and Underbars	Barras superiores e inferiores
 	Overbrace	Chave superior
+	Override zoom saved in documents	Substituir o zoom salvo nos documentos
 	Overtype	Sobrescrever
 	Overtype (typing replaces the characters after the caret)	Sobrescrever (o que você digita substitui os caracteres após o cursor)
 	Own name and code	Nome nativo e código
@@ -2318,6 +2340,7 @@ kerningThreshold	Points and above	pontos ou mais
 	Print\nLayout	Layout de\nimpressão
 	Printer default	Padrão da impressora
 	Printer discovery failed.	Falha ao localizar impressoras.
+	Printer Properties…	Propriedades da impressora…
 	Printing cancelled. Nothing was sent to the printer.	Impressão cancelada. Nada foi enviado para a impressora.
 	Privacy for this document	Privacidade deste documento
 	Privacy Options	Opções de privacidade
@@ -2350,6 +2373,7 @@ kerningThreshold	Points and above	pontos ou mais
 	Quick Access Toolbar	Barra de acesso rápido
 	Quick Parts	Partes rápidas
 	Quick Tables	Tabelas rápidas
+	Quit WordCraft	Sair do WordCraft
 	Quote	Citação
 	Radical	Radical
 	Radical with Degree	Radical com índice
@@ -2699,6 +2723,10 @@ kerningThreshold	Points and above	pontos ou mais
 	Set {row} as History Brush Source	Definir {row} como origem do pincel de histórico
 	Setting:	Tipo:
 	Shading	Sombreamento
+	Shadow angle	Ângulo da sombra
+	Shadow blur	Desfoque da sombra
+	Shadow distance	Distância da sombra
+	Shadow opacity	Opacidade da sombra
 	Shadow, glow and soft edges	Sombra, brilho e bordas suaves
 	Shape color	Cor da forma
 	Shape Effects	Efeitos de forma
@@ -2813,6 +2841,7 @@ kerningThreshold	Points and above	pontos ou mais
 	Size and Crop…	Tamanho e corte…
 	Sketchbook	Caderno de esboços
 	Skewed Fraction	Fração chanfrada
+	Skip blank paragraphs	Ignorar parágrafos em branco
 	Skip citations & bibliography	Ignorar citações e bibliografia
 	Skip Citations and Bibliography	Ignorar citações e bibliografia
 	Skip Record If	Ignorar registro se
@@ -2847,6 +2876,7 @@ kerningThreshold	Points and above	pontos ou mais
 	Sort by:	Classificar por:
 	Sort by: {sort}	Classificar por: {sort}
 	Sort order:	Ordem:
+	Sort Paragraphs	Classificar parágrafos
 	Sort Recipients	Classificar destinatários
 	Source code: github.com/storytold/wordcraft	Código-fonte: github.com/storytold/wordcraft
 	Source Manager	Gerenciador de fontes
@@ -3055,6 +3085,7 @@ numerals	System	Sistema
 	Text snaps to characters	O texto se ajusta aos caracteres
 	Text to display:	Texto a ser exibido:
 	Text watermark	Marca-d'água de texto
+	Text Width	Largura do texto
 	Text Wrapping	Quebra de texto
 	Text wrapping	Quebra de texto
 	text, type	texto, digitar
@@ -3073,13 +3104,16 @@ numerals	System	Sistema
 	The comment was removed. Its draft could not be saved.	O comentário foi removido. Não foi possível salvar o rascunho dele.
 	the cursor isn't in a table	o cursor não está em uma tabela
 	The date it is today	A data de hoje
+	The document changed while the file dialog was open.	O documento foi alterado enquanto a caixa de diálogo de arquivo estava aberta.
 	The document changed. Choose Export again to confirm the current document.	O documento mudou. Escolha Exportar novamente para confirmar o documento atual.
 	The document has no bookmarks yet.	O documento ainda não tem indicadores.
+	The document is no longer on the recent list.	O documento não está mais na lista de recentes.
 	the document is protected	o documento está protegido
 	The document is read only, except for regions marked editable.	O documento é somente leitura, exceto nas regiões marcadas como editáveis.
 	The document or selection changed. Check again to continue.	O documento ou a seleção mudou. Verifique novamente para continuar.
 	The document will be saved with a password. Save it to protect it.	O documento será salvo com senha. Salve-o para protegê-lo.
 	The document you are editing keeps the names and dates; only the saved file leaves them out.	O documento que você está editando mantém os nomes e as datas; só o arquivo salvo os omite.
+	The driver did not return settings for the selected printer.	O driver não retornou configurações para a impressora selecionada.
 	The expression is too big	A expressão é grande demais
 	The file is missing	O arquivo está ausente
 	The Find what text is longer than {max} characters	O texto de Localizar tem mais de {max} caracteres
@@ -3105,6 +3139,8 @@ numerals	System	Sistema
 	The printer, two-sided printing and pages per sheet are chosen in that dialog.	A impressora, a impressão frente e verso e as páginas por folha são escolhidas nessa caixa de diálogo.
 	The recipient-list field that fills each part of an address block and greeting line.	O campo da lista de destinatários que preenche cada parte do bloco de endereço e da linha de saudação.
 	The selection changed before the embedded file could be saved. Select the object and try again.	A seleção mudou antes que o arquivo incorporado pudesse ser salvo. Selecione o objeto e tente novamente.
+	The selection changed while this dialog was open. Cancel, select the paragraphs and sort again.	A seleção foi alterada enquanto esta caixa de diálogo estava aberta. Cancele, selecione os parágrafos e classifique novamente.
+	The selection changed while this dialog was open. Cancel, then choose Edit Title again.	A seleção foi alterada enquanto esta caixa de diálogo estava aberta. Cancele e escolha Editar título novamente.
 	The spelling and grammar check is complete.	A verificação ortográfica e gramatical está concluída.
 	The spelling and hyphenation data WordCraft uses, and their licences.	Os dados de ortografia e hifenização usados pelo WordCraft e suas licenças.
 	The spelling dictionary for {language} couldn't be read, so it isn't checked. File: {file}. Reason: {reason}	Não foi possível ler o dicionário ortográfico de {language}, portanto ele não será verificado. Arquivo: {file}. Motivo: {reason}
@@ -3289,6 +3325,7 @@ preview	Title	Título
 	Update fields before printing	Atualizar campos antes de imprimir
 	Update Generated Lists	Atualizar listas geradas
 	Update Index	Atualizar índice
+	Update ready. Choose Restart to Update on the status bar.	Atualização pronta. Escolha Reiniciar para atualizar na barra de status.
 	Update ready. Close {app} to install it.	Atualização pronta. Feche o {app} para instalá-la.
 	Update Style to Match Selection	Atualizar estilo para corresponder à seleção
 	Update Styles from Template	Atualizar estilos a partir do modelo
@@ -3305,6 +3342,7 @@ preview	Title	Título
 	US Business Card	Cartão de visita (EUA)
 	Use a key combination with Ctrl, Alt or a function key.	Use uma combinação de teclas com Ctrl, Alt ou uma tecla de função.
 	Use an Existing List…	Usar uma lista existente…
+	Use document zoom	Usar zoom do documento
 	Use system setting	Usar a configuração do sistema
 	Use the browser's full screen (F11)	Use a tela inteira do navegador (F11)
 	Use the current style set and theme for all new documents?	Usar o conjunto de estilos e o tema atuais para todos os novos documentos?
@@ -3552,3 +3590,4 @@ preview	Title	Título
 @plural	{n} day ago|{n} days ago	há {n} dia|há {n} dias
 @plural	{n} month ago|{n} months ago	há {n} mês|há {n} meses
 @plural	{n} year ago|{n} years ago	há {n} ano|há {n} anos
+@plural	{n} missing font can be downloaded|{n} missing fonts can be downloaded	{n} fonte ausente pode ser baixada|{n} fontes ausentes podem ser baixadas
