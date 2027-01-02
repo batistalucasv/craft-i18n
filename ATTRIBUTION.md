@@ -2515,5 +2515,5 @@ the English by Claude Code (Opus 5.6). AI-written, not reviewed by a native spea
 - 13 shared `Open…` rows added to `locales/<locale>/common.tsv` (`az`, `ca`, `ckb`, `dv`, `et`, `he`, `hr`, `ka`,
   `lo`, `ro`, `sq`, `sr`, `ur`). Ten reuse each locale's existing `Open…` row from an app catalog (redundant
   identical app overrides removed; `he` keeps `photocraft.tsv`'s distinct `פתח…`). The three newly written rows
-  (`et`: `Ava…`, `hr`: `Otvori…`, `sr`: `Отвори…`, AI-assisted from each locale's existing `Open` row) are listed
-  as Drafts in `drafts/<locale>/common.tsv`.
+  (`et`: `Ava…`, `hr`: `Otvori…`, `sr`: `Отвори…`, AI-assisted from each locale's existing `Open` row) have not been
+  reviewed by a native speaker and are listed as Drafts in `drafts/<locale>/common.tsv`.
