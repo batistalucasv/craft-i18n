@@ -53,6 +53,7 @@
 	A [ needs a closing ]	[ ପାଇଁ ବନ୍ଦ କରିବା ] ଆବଶ୍ୟକ
 	A \\ must be followed by a character it can escape	\\ ପରେ ଏପରି ଅକ୍ଷର ରହିବା ଆବଶ୍ୟକ, ଯାହାକୁ ଏହା ଏସ୍କେପ କରିପାରିବ
 	A custom-word dictionary file (.dic or plain text) used in conjunction with the main dictionary. Empty uses custom-dictionary.txt.	ମୁଖ୍ୟ ଅଭିଧାନ ସହ ବ୍ୟବହୃତ ହେଉଥିବା କଷ୍ଟମ ଶବ୍ଦର ଅଭିଧାନ ଫାଇଲ (.dic କିମ୍ବା ସାଦା ଟେକ୍ସଟ)। ଖାଲି ଥିଲେ custom-dictionary.txt ବ୍ୟବହୃତ ହୁଏ।
+	Couldn't open the file picker. {error}	ଫାଇଲ୍ ଚୟନକର୍ତ୍ତା ଖୋଲାଯାଇପାରିଲା ନାହିଁ। {error}
 @msg	a diagram holds at most {MAX_ITEMS} items	ଏକ ରେଖାଚିତ୍ରରେ ସର୍ବାଧିକ {MAX_ITEMS} ଟି ଆଇଟମ ରହିପାରେ
 	a drawing canvas can't be ungrouped	ଅଙ୍କନ କ୍ୟାନଭାସର ଗୋଷ୍ଠୀ ଭାଙ୍ଗାଯାଇପାରିବ ନାହିଁ
 	a drawing canvas can't go inside a text box	ଅଙ୍କନ କ୍ୟାନଭାସ ଟେକ୍ସଟ ବକ୍ସ ଭିତରେ ରଖାଯାଇପାରିବ ନାହିଁ

@@ -512,6 +512,7 @@
 	Cotangent Function	Hàm côtang
 	Couldn't download {name}: {error}	Không tải được {name}: {error}
 	Couldn't make WordCraft the default: {error}	Không thể đặt WordCraft làm ứng dụng mặc định: {error}
+	Couldn't open the file picker. {error}	Không mở được hộp thoại chọn tệp. {error}
 	Couldn't open {path}: {error}	Không mở được {path}: {error}
 	Count by:	Đếm theo:
 	Count words in text boxes and notes	Đếm từ trong cả hộp văn bản và ghi chú

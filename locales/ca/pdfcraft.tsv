@@ -2163,7 +2163,6 @@ animation effects	On	Activats
 	Opening {name}…	Obrint {name}…
 	Opens the printer driver's preferences. They are saved for every print from this computer; the copies, two-sided, grayscale and paper chosen here still apply.	Obre les preferències del controlador de la impressora. Es desen per a totes les impressions d'aquest ordinador; les còpies, la impressió a doble cara, l'escala de grisos i el paper triats aquí continuen aplicant-se.
 	OpenType font programs need PDF 1.6, newer than {} allows	Els programes de tipus de lletra OpenType necessiten PDF 1.6, més recent del que permet {}
-	Open…	Obre…
 	Optical resolution {x} × {y} dpi.	Optical resolution {x} × {y} dpi.
 	Optimization cancelled	Optimització cancel·lada
 	Optimization is already running	L'optimització ja s'està executant

@@ -564,6 +564,7 @@
 	Couldn't get the list of languages: {error}	ਭਾਸ਼ਾਵਾਂ ਦੀ ਸੂਚੀ ਨਹੀਂ ਲਈ ਜਾ ਸਕੀ: {error}
 	Couldn't install: {error}	ਇੰਸਟਾਲ ਨਹੀਂ ਕੀਤਾ ਜਾ ਸਕਿਆ: {error}
 	Couldn't make WordCraft the default: {error}	WordCraft ਨੂੰ ਮੂਲ ਐਪ ਨਹੀਂ ਬਣਾਇਆ ਜਾ ਸਕਿਆ: {error}
+	Couldn't open the file picker. {error}	ਫ਼ਾਈਲ ਚੋਣਕਾਰ ਖੋਲ੍ਹਿਆ ਨਹੀਂ ਜਾ ਸਕਿਆ। {error}
 	Couldn't open {path}: {error}	{path} ਖੋਲ੍ਹਿਆ ਨਹੀਂ ਜਾ ਸਕਿਆ: {error}
 	Couldn't remove: {error}	ਹਟਾਇਆ ਨਹੀਂ ਜਾ ਸਕਿਆ: {error}
 	Couldn't save {name}, so it is still open and nothing was lost: {error}	{name} ਸੰਭਾਲਿਆ ਨਹੀਂ ਜਾ ਸਕਿਆ, ਇਸ ਲਈ ਇਹ ਹਾਲੇ ਖੁੱਲ੍ਹਾ ਹੈ ਅਤੇ ਕੁਝ ਵੀ ਨਹੀਂ ਗੁਆਚਿਆ: {error}

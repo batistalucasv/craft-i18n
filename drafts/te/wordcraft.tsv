@@ -3238,3 +3238,4 @@ preview	Title
 	“{text}” ({row}, {series}) isn't a number.
 	…and {n} more
 	−LOC
+	Couldn't open the file picker. {error}

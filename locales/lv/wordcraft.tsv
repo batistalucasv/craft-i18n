@@ -187,6 +187,7 @@
 	Apply Style	Lietot stilu
 	Apply Styles	Lietot stilus
 	Arabic	Arābu
+	Couldn't open the file picker. {error}	Neizdevās atvērt failu atlasītāju. {error}
 numerals	Arabic	Arābu
 	Arch Down	Arka uz leju
 	Arch Up	Arka uz augšu

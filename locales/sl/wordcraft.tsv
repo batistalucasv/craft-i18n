@@ -548,6 +548,7 @@
 	Cotangent Function	Funkcija kotangensa
 	Couldn't download {name}: {error}	Prenos {name} ni uspel: {error}
 	Couldn't make WordCraft the default: {error}	WordCraft ni bilo mogoče nastaviti kot privzeti program: {error}
+	Couldn't open the file picker. {error}	Ni mogoče odpreti izbirnika datotek. {error}
 	Couldn't open {path}: {error}	Ni mogoče odpreti {path}: {error}
 	Count by:	Štej po:
 	Count words in text boxes and notes	Štej besede v poljih z besedilom in opombah

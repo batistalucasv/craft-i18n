@@ -177,6 +177,7 @@
 	Apply Style	Bruk stil
 	Apply Styles	Bruk stiler
 	Arabic	Arabisk
+	Couldn't open the file picker. {error}	Kunne ikke åpne filvelgeren. {error}
 numerals	Arabic	Arabiske
 	Arch Down	Bue ned
 	Arch Up	Bue opp

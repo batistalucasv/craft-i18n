@@ -2505,3 +2505,15 @@ which a draft list cannot name.
 
 36 rows in `locales/ko/texturecraft.tsv`, written from the plain meaning of
 the English by Claude Code (Opus 5.6). AI-written, not reviewed by a native speaker; the rows are listed as Drafts.
+
+## WordCraft: windowless file picker error and shared `Open…` (2027-01-02)
+
+- 47 new rows for `Couldn't open the file picker. {error}` across every existing `locales/<locale>/wordcraft.tsv`
+  catalog, written from the plain meaning of the English and matched to each catalog's existing
+  `Couldn't open {path}: {error}` phrasing. AI-assisted (by @batistalucasv with Antigravity), not reviewed by a
+  native speaker; all 47 rows are listed as Drafts in `drafts/<locale>/wordcraft.tsv`.
+- 13 shared `Open…` rows added to `locales/<locale>/common.tsv` (`az`, `ca`, `ckb`, `dv`, `et`, `he`, `hr`, `ka`,
+  `lo`, `ro`, `sq`, `sr`, `ur`). Ten reuse each locale's existing `Open…` row from an app catalog (redundant
+  identical app overrides removed; `he` keeps `photocraft.tsv`'s distinct `פתח…`). The three newly written rows
+  (`et`: `Ava…`, `hr`: `Otvori…`, `sr`: `Отвори…`, AI-assisted from each locale's existing `Open` row) are listed
+  as Drafts in `drafts/<locale>/common.tsv`.

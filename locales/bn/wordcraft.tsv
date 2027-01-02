@@ -55,6 +55,7 @@
 	A [ needs a closing ]	একটি [ চিহ্নের পরে সমাপ্তি ] দরকার
 	A \\ must be followed by a character it can escape	\\ চিহ্নের পরে এমন একটি অক্ষর থাকতে হবে যা সেটি এস্কেপ করতে পারে
 	A custom-word dictionary file (.dic or plain text) used in conjunction with the main dictionary. Empty uses custom-dictionary.txt.	মূল অভিধানের সঙ্গে ব্যবহৃত নিজস্ব শব্দের অভিধান ফাইল (.dic বা সাধারণ টেক্সট)। ফাঁকা রাখলে custom-dictionary.txt ব্যবহৃত হয়।
+	Couldn't open the file picker. {error}	ফাইল নির্বাচক খোলা যায়নি। {error}
 @msg	a diagram holds at most {MAX_ITEMS} items	একটি ডায়াগ্রামে সর্বোচ্চ {MAX_ITEMS}টি আইটেম রাখা যায়
 	a drawing canvas can't be ungrouped	অঙ্কন ক্যানভাস আনগ্রুপ করা যায় না
 	a drawing canvas can't go inside a text box	টেক্সট বক্সের ভেতরে অঙ্কন ক্যানভাস রাখা যায় না

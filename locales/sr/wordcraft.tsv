@@ -401,6 +401,7 @@
 	Corrections	Исправке
 	Couldn't download {name}: {error}	Преузимање {name} није успело: {error}
 	Couldn't make WordCraft the default: {error}	WordCraft није могао да постане подразумевана апликација: {error}
+	Couldn't open the file picker. {error}	Није могуће отворити бирач датотека. {error}
 	Couldn't open {path}: {error}	Није могуће отворити {path}: {error}
 	Count by:	Корак:
 	Count words in text boxes and notes	Броји речи у оквирима за текст и фуснотама

@@ -175,6 +175,7 @@
 	Apply Style	החלת סגנון
 	Apply Styles	החלת סגנונות
 	Arabic	ערבית
+	Couldn't open the file picker. {error}	לא ניתן היה לפתוח את בוחר הקבצים. {error}
 numerals	Arabic	ערביות
 	Arch Down	קשת כלפי מטה
 	Arch Up	קשת כלפי מעלה

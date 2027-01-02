@@ -188,6 +188,7 @@
 	Apply Style	பாணியைப் பயன்படுத்து
 	Apply Styles	பாணிகளைப் பயன்படுத்து
 	Arabic	அரபு
+	Couldn't open the file picker. {error}	கோப்புத் தேர்வியைத் திறக்க முடியவில்லை. {error}
 numerals	Arabic	அரபு
 	Arch Down	கீழ்நோக்கிய வில்வளைவு
 	Arch Up	மேல்நோக்கிய வில்வளைவு

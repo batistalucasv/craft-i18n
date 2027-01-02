@@ -498,6 +498,7 @@
 	Cotangent Function	Συνάρτηση συνεφαπτομένης
 	Couldn't download {name}: {error}	Δεν ήταν δυνατή η λήψη του {name}: {error}
 	Couldn't make WordCraft the default: {error}	Δεν ήταν δυνατός ο ορισμός του WordCraft ως προεπιλογή: {error}
+	Couldn't open the file picker. {error}	Δεν ήταν δυνατό το άνοιγμα του επιλογέα αρχείων. {error}
 	Couldn't open {path}: {error}	Δεν ήταν δυνατό το άνοιγμα του {path}: {error}
 	Count by:	Μέτρηση ανά:
 	Count words in text boxes and notes	Μέτρηση λέξεων σε πλαίσια κειμένου και σημειώσεις

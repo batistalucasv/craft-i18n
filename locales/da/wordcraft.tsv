@@ -535,6 +535,7 @@
 	Cotangent Function	Cotangensfunktion
 	Couldn't download {name}: {error}	Kunne ikke hente {name}: {error}
 	Couldn't make WordCraft the default: {error}	Kunne ikke gøre WordCraft til standardprogram: {error}
+	Couldn't open the file picker. {error}	Kunne ikke åbne filvælgeren. {error}
 	Couldn't open {path}: {error}	Kunne ikke åbne {path}: {error}
 	Count by:	Tæl efter:
 	Count words in text boxes and notes	Tæl ord i tekstfelter og noter

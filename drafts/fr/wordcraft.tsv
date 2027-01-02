@@ -13,3 +13,4 @@
 	Spacing after
 	Spacing before
 	{field} must be from {min} to {max}
+	Couldn't open the file picker. {error}

@@ -33,6 +33,7 @@
 	Craft apps stop using this font. Documents that use it show another font in its place.	Les aplicacions de Craft deixaran d’utilitzar aquest tipus de lletra. Els documents que l’utilitzen mostraran un altre tipus de lletra al seu lloc.
 	Download canceled.	S’ha cancel·lat la baixada.
 	Filters are narrowing the list. Clear them to search every font.	Els filtres estan limitant la llista. Esborra’ls per cercar entre tots els tipus de lletra.
+	Open…	Obre…
 @plural	Filters: {n} on|Filters: {n} on	Filtres: {n} activat|Filtres: {n} activats
 	Font list from {date}	Llista de tipus de lletra del {date}
 	Hide installed fonts	Amaga els tipus de lletra instal·lats

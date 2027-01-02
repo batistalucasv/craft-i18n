@@ -582,6 +582,7 @@
 	Cotangent Function	Funcția cotangentă
 	Couldn't download {name}: {error}	Nu s-a putut descărca {name}: {error}
 	Couldn't make WordCraft the default: {error}	Nu s-a putut seta WordCraft ca implicit: {error}
+	Couldn't open the file picker. {error}	Nu s-a putut deschide selectorul de fișiere. {error}
 	Couldn't open {path}: {error}	Nu s-a putut deschide {path}: {error}
 	Count by:	Numărare după:
 	Count words in text boxes and notes	Numără cuvintele din casetele de text și din note

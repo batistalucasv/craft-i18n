@@ -45,6 +45,7 @@
 	3×3 Identity Matrix (sparse)	Matriz identidade 3×3 (dispersa)
 	<< Less	<< Menos
 	<< Remove	<< Retirar
+	Couldn't open the file picker. {error}	Non foi posíbel abrir o selector de ficheiros. {error}
 @msg	a diagram holds at most {MAX_ITEMS} items	un diagrama contén como máximo {MAX_ITEMS} elementos
 	a drawing canvas can't be ungrouped	non é posíbel desagrupar un lenzo de debuxo
 	a drawing canvas can't go inside a text box	un lenzo de debuxo non pode ir dentro dunha caixa de texto

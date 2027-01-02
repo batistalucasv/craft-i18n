@@ -542,6 +542,7 @@
 	Could not check for updates:\n{error}	Impossibile verificare gli aggiornamenti:\n{error}
 	Couldn't download {name}: {error}	Impossibile scaricare {name}: {error}
 	Couldn't make WordCraft the default: {error}	Impossibile rendere WordCraft l'app predefinita: {error}
+	Couldn't open the file picker. {error}	Impossibile aprire la selezione file. {error}
 	Couldn't open {path}: {error}	Impossibile aprire {path}: {error}
 	Couldn't save {name}, so it is still open and nothing was lost: {error}	Impossibile salvare {name}: il documento resta aperto e non è andato perso nulla: {error}
 	Count by:	Intervallo:

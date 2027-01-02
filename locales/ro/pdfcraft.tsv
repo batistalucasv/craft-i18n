@@ -2163,7 +2163,6 @@ animation effects	On	Activate
 	Opening {name}…	Se deschide {name}…
 	Opens the printer driver's preferences. They are saved for every print from this computer; the copies, two-sided, grayscale and paper chosen here still apply.	Deschide preferințele driverului de imprimantă. Se salvează pentru toate imprimările de pe acest calculator; numărul de copii, față-verso, tonurile de gri și hârtia alese aici se aplică în continuare.
 	OpenType font programs need PDF 1.6, newer than {} allows	Programele de font OpenType necesită PDF 1.6, mai nou decât permite {}
-	Open…	Deschidere…
 	Optical resolution {x} × {y} dpi.	Optical resolution {x} × {y} dpi.
 	Optimization cancelled	Optimizare anulată
 	Optimization is already running	Optimizarea rulează deja

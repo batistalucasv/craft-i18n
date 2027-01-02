@@ -510,6 +510,7 @@
 	Cotangent Function	Kotangens
 	Couldn't download {name}: {error}	Nepodařilo se stáhnout {name}: {error}
 	Couldn't make WordCraft the default: {error}	WordCraft se nepodařilo nastavit jako výchozí: {error}
+	Couldn't open the file picker. {error}	Nepodařilo se otevřít výběr souboru. {error}
 	Couldn't open {path}: {error}	Nepodařilo se otevřít {path}: {error}
 	Couldn't save {name}, so it is still open and nothing was lost: {error}	Dokument {name} se nepodařilo uložit, proto zůstává otevřený a nic se neztratilo: {error}
 	Count by:	Číslovat po:

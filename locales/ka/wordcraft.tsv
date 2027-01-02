@@ -203,6 +203,7 @@
 	Apply Styles	სტილების გამოყენება
 	Apply to:	გამოყენება:
 	Arabic	არაბული
+	Couldn't open the file picker. {error}	ფაილის ამომრჩევი ვერ გაიხსნა. {error}
 numerals	Arabic	არაბული
 	Arch Down	თაღი ქვემოთ
 	Arch Up	თაღი ზემოთ

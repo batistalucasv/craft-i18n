@@ -2919,3 +2919,4 @@ numerals	System
 	{words} words
 	“{text}” ({row}, {series}) isn't a number.
 	…and {n} more
+	Couldn't open the file picker. {error}

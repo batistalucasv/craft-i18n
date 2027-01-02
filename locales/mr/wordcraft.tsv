@@ -53,6 +53,7 @@
 	A [ needs a closing ]	[ साठी शेवटी ] आवश्यक आहे
 	A \\ must be followed by a character it can escape	\\ नंतर एस्केप करता येणारा वर्ण असणे आवश्यक आहे
 	A custom-word dictionary file (.dic or plain text) used in conjunction with the main dictionary. Empty uses custom-dictionary.txt.	मुख्य शब्दकोशाबरोबर वापरली जाणारी सानुकूल शब्दांची शब्दकोश फाइल (.dic किंवा साधा मजकूर). रिक्त ठेवल्यास custom-dictionary.txt वापरली जाते.
+	Couldn't open the file picker. {error}	फाइल निवडक उघडता आले नाही. {error}
 @msg	a diagram holds at most {MAX_ITEMS} items	रेखाकृतीत जास्तीत जास्त {MAX_ITEMS} घटक असू शकतात
 	a drawing canvas can't be ungrouped	रेखाटन कॅनव्हासचा गट रद्द करता येत नाही
 	a drawing canvas can't go inside a text box	रेखाटन कॅनव्हास मजकूर चौकटीत ठेवता येत नाही

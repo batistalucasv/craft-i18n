@@ -55,6 +55,7 @@
 	A [ needs a closing ]	[ ఉంటే దానికి ముగింపు ] అవసరం
 	A \\ must be followed by a character it can escape	\\ తర్వాత అది ఎస్కేప్ చేయగల అక్షరం ఉండాలి
 	A custom-word dictionary file (.dic or plain text) used in conjunction with the main dictionary. Empty uses custom-dictionary.txt.	ప్రధాన నిఘంటువుతో పాటు ఉపయోగించే అనుకూల పదాల నిఘంటువు ఫైల్ (.dic లేదా సాదా టెక్స్ట్). ఖాళీగా ఉంచితే custom-dictionary.txt ఉపయోగించబడుతుంది.
+	Couldn't open the file picker. {error}	ఫైల్ ఎంపికదారును తెరవడం సాధ్యం కాలేదు. {error}
 @msg	a diagram holds at most {MAX_ITEMS} items	ఒక రేఖాచిత్రంలో గరిష్ఠంగా {MAX_ITEMS} అంశాలు ఉండవచ్చు
 	a drawing canvas can't be ungrouped	డ్రాయింగ్ కాన్వాస్ సమూహాన్ని రద్దు చేయడం సాధ్యం కాదు
 	a drawing canvas can't go inside a text box	డ్రాయింగ్ కాన్వాస్‌ను టెక్స్ట్ బాక్స్ లోపల ఉంచడం సాధ్యం కాదు

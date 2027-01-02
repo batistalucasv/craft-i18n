@@ -491,6 +491,7 @@
 	Cotangent Function	Kotanjant Fonksiyonu
 	Couldn't download {name}: {error}	{name} indirilemedi: {error}
 	Couldn't make WordCraft the default: {error}	WordCraft varsayılan yapılamadı: {error}
+	Couldn't open the file picker. {error}	Dosya seçici açılamadı. {error}
 	Couldn't open {path}: {error}	{path} açılamadı: {error}
 	Count by:	Artış:
 	Count words in text boxes and notes	Metin kutularındaki ve notlardaki sözcükleri say

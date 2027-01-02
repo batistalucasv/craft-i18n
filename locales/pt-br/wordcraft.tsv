@@ -77,6 +77,7 @@
 	AaBbYyZz	AaBbYyZz ÇçÃã
 	About WordCraft	Sobre o WordCraft
 	About {app}	Sobre o {app}
+	Couldn't open the file picker. {error}	Não foi possível abrir o seletor de arquivos. {error}
 @id	aboutDialog.title	Sobre o {app}
 	Above Chart	Acima do gráfico
 	Above the item	Acima do item

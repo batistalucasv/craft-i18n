@@ -497,6 +497,7 @@
 	Cotangent Function	Функция котангенс
 	Couldn't download {name}: {error}	Неуспешно изтегляне на {name}: {error}
 	Couldn't make WordCraft the default: {error}	WordCraft не можа да стане приложение по подразбиране: {error}
+	Couldn't open the file picker. {error}	Неуспешно отваряне на прозореца за избор на файл. {error}
 	Couldn't open {path}: {error}	Неуспешно отваряне на {path}: {error}
 	Count by:	Стъпка:
 	Count words in text boxes and notes	Броене на думите в текстови полета и бележки

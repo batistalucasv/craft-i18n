@@ -33,6 +33,7 @@
 	Craft apps stop using this font. Documents that use it show another font in its place.	ແອັບ Craft ຈະຢຸດໃຊ້ຟອນນີ້. ເອກະສານທີ່ໃຊ້ຟອນນີ້ຈະສະແດງດ້ວຍຟອນອື່ນແທນ.
 	Download canceled.	ຍົກເລີກການດາວໂຫຼດແລ້ວ.
 	Filters are narrowing the list. Clear them to search every font.	ຕົວກັ່ນຕອງກຳລັງຈຳກັດລາຍການ. ລຶບລ້າງຕົວກັ່ນຕອງເພື່ອຄົ້ນຫາທຸກຟອນ.
+	Open…	ເປີດ…
 @plural	Filters: {n} on|Filters: {n} on	ຕົວກັ່ນຕອງ: ເປີດຢູ່ {n} ອັນ
 	Font list from {date}	ລາຍການຟອນວັນທີ {date}
 	Hide installed fonts	ເຊື່ອງຟອນທີ່ຕິດຕັ້ງແລ້ວ

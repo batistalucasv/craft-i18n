@@ -402,6 +402,7 @@
 	Corrections	Parandused
 	Couldn't download {name}: {error}	Faili {name} allalaadimine ebaõnnestus: {error}
 	Couldn't make WordCraft the default: {error}	WordCrafti ei õnnestunud vaikerakenduseks määrata: {error}
+	Couldn't open the file picker. {error}	Failivalija avamine ebaõnnestus. {error}
 	Couldn't open {path}: {error}	Faili {path} avamine ebaõnnestus: {error}
 	Count by:	Samm:
 	Count words in text boxes and notes	Loenda sõnad ka tekstiväljadel ja märkustes

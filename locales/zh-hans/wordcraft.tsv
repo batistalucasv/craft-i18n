@@ -420,6 +420,7 @@
 	Corrections	更正
 	Couldn't download {name}: {error}	无法下载 {name}：{error}
 	Couldn't make WordCraft the default: {error}	无法将 WordCraft 设为默认应用：{error}
+	Couldn't open the file picker. {error}	无法打开文件选择器。{error}
 	Couldn't open {path}: {error}	无法打开 {path}：{error}
 	Count by:	行号间隔：
 	Count words in text boxes and notes	统计文本框、脚注和尾注中的字数

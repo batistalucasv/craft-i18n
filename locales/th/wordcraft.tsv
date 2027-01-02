@@ -390,6 +390,7 @@
 	Corrections	การปรับแก้
 	Couldn't download {name}: {error}	ดาวน์โหลด {name} ไม่ได้: {error}
 	Couldn't make WordCraft the default: {error}	ตั้ง WordCraft เป็นโปรแกรมเริ่มต้นไม่ได้: {error}
+	Couldn't open the file picker. {error}	เปิดตัวเลือกไฟล์ไม่ได้ {error}
 	Couldn't open {path}: {error}	เปิด {path} ไม่ได้: {error}
 	Count by:	นับทีละ:
 	Count words in text boxes and notes	นับคำในกล่องข้อความและบันทึกย่อ

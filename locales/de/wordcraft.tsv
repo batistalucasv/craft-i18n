@@ -415,6 +415,7 @@
 	Corrections	Korrekturen
 	Couldn't download {name}: {error}	{name} konnte nicht heruntergeladen werden: {error}
 	Couldn't make WordCraft the default: {error}	WordCraft konnte nicht als Standard festgelegt werden: {error}
+	Couldn't open the file picker. {error}	Die Dateiauswahl konnte nicht geöffnet werden. {error}
 	Couldn't open {path}: {error}	{path} konnte nicht geöffnet werden: {error}
 	Count by:	Zählintervall:
 	Count words in text boxes and notes	Wörter in Textfeldern und Notizen mitzählen

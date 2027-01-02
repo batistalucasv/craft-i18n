@@ -709,3 +709,4 @@ template	Studio handbook
 	…and {n} more
 @plural	…and {n} more|…and {n} more
 	−LOC
+	Couldn't open the file picker. {error}

@@ -178,6 +178,7 @@
 	Apply Style	Primijeni stil
 	Apply Styles	Primijeni stilove
 	Arabic	Arapski
+	Couldn't open the file picker. {error}	Nije moguće otvoriti birač datoteka. {error}
 numerals	Arabic	Arapski
 	Arch Down	Luk nadolje
 	Arch Up	Luk nagore

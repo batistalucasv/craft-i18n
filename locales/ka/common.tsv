@@ -33,6 +33,7 @@
 	Craft apps stop using this font. Documents that use it show another font in its place.	Craft აპლიკაციები ამ შრიფტს აღარ გამოიყენებს. დოკუმენტებში, რომლებიც მას იყენებს, მის ნაცვლად სხვა შრიფტი გამოჩნდება.
 	Download canceled.	ჩამოტვირთვა გაუქმდა.
 	Filters are narrowing the list. Clear them to search every font.	ფილტრები სიას ავიწროებს. გაასუფთავეთ ისინი, რომ ყველა შრიფტში მოძებნოთ.
+	Open…	გახსნა…
 @plural	Filters: {n} on|Filters: {n} on	ფილტრები: ჩართულია {n}|ფილტრები: ჩართულია {n}
 	Font list from {date}	შრიფტების სიის თარიღი: {date}
 	Hide installed fonts	დაინსტალირებული შრიფტების დამალვა

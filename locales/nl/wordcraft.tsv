@@ -528,6 +528,7 @@
 	Cotangent Function	Cotangentfunctie
 	Couldn't download {name}: {error}	Kan {name} niet downloaden: {error}
 	Couldn't make WordCraft the default: {error}	Kan WordCraft niet de standaardapp maken: {error}
+	Couldn't open the file picker. {error}	Kan de bestandskiezer niet openen. {error}
 	Couldn't open {path}: {error}	Kan {path} niet openen: {error}
 	Count by:	Tellen per:
 	Count words in text boxes and notes	Woorden tellen in tekstvakken en notities

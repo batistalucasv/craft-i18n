@@ -485,6 +485,7 @@
 	Content Control Properties	خصائص عنصر التحكم في المحتوى
 	Contents can't be edited	لا يمكن تحرير المحتويات
 	Context	السياق
+	Couldn't open the file picker. {error}	تعذّر فتح منتقي الملفات. {error}
 numerals	Context	حسب السياق
 	Continue from previous section	المتابعة من القسم السابق
 	Continue without restoring	المتابعة دون استعادة

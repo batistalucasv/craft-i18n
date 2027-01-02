@@ -179,6 +179,7 @@
 	Apply Style	Zastosuj styl
 	Apply Styles	Zastosuj style
 	Arabic	Arabski
+	Couldn't open the file picker. {error}	Nie udało się otworzyć okna wyboru pliku. {error}
 numerals	Arabic	Arabskie
 	Arch Down	Łuk w dół
 	Arch Up	Łuk w górę

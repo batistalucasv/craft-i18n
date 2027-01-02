@@ -546,6 +546,7 @@
 	Cotangent Function	Cotangente
 	Couldn't download {name}: {error}	Impossible de télécharger {name} : {error}
 	Couldn't make WordCraft the default: {error}	Impossible de faire de WordCraft l’application par défaut : {error}
+	Couldn't open the file picker. {error}	Impossible d’ouvrir le sélecteur de fichiers. {error}
 	Couldn't open {path}: {error}	Impossible d’ouvrir {path} : {error}
 	Count by:	Incrémenter de :
 	Count words in text boxes and notes	Compter les mots dans les zones de texte et les notes

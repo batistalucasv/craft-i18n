@@ -431,6 +431,7 @@
 	Corrections	修整
 	Couldn't download {name}: {error}	{name} をダウンロードできませんでした: {error}
 	Couldn't make WordCraft the default: {error}	WordCraft を既定のアプリにできませんでした: {error}
+	Couldn't open the file picker. {error}	ファイル選択ダイアログを開けませんでした。{error}
 	Couldn't open {path}: {error}	{path} を開けませんでした: {error}
 	Count by:	増分:
 	Count words in text boxes and notes	テキスト ボックス、脚注、文末脚注の単語も数える

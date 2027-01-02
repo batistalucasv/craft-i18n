@@ -501,6 +501,7 @@
 	Cotangent Function	Котангенс
 	Couldn't download {name}: {error}	Не удалось загрузить {name}: {error}
 	Couldn't make WordCraft the default: {error}	Не удалось сделать WordCraft приложением по умолчанию: {error}
+	Couldn't open the file picker. {error}	Не удалось открыть окно выбора файла. {error}
 	Couldn't open {path}: {error}	Не удалось открыть {path}: {error}
 	Count by:	Шаг:
 	Count words in text boxes and notes	Учитывать текстовые поля и сноски

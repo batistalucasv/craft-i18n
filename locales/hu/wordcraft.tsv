@@ -505,6 +505,7 @@
 	Cotangent Function	Kotangensfüggvény
 	Couldn't download {name}: {error}	Nem sikerült letölteni: {name} ({error})
 	Couldn't make WordCraft the default: {error}	Nem sikerült a WordCraftot alapértelmezetté tenni: {error}
+	Couldn't open the file picker. {error}	Nem sikerült megnyitni a fájlválasztót. {error}
 	Couldn't open {path}: {error}	Nem sikerült megnyitni: {path} ({error})
 	Count by:	Lépésköz:
 	Count words in text boxes and notes	A szövegdobozok és a jegyzetek szavainak beszámítása

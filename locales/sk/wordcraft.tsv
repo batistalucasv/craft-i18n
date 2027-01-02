@@ -46,6 +46,7 @@
 	<< Remove	<< Odstrániť
 	<<Selection in document>>	<<Výber v dokumente>>
 	A custom-word dictionary file (.dic or plain text) used in conjunction with the main dictionary. Empty uses custom-dictionary.txt.	Súbor vlastného slovníka (.dic alebo obyčajný text), ktorý dopĺňa hlavný slovník. Ak pole necháte prázdne, použije sa custom-dictionary.txt.
+	Couldn't open the file picker. {error}	Nepodarilo sa otvoriť výber súboru. {error}
 @msg	a diagram holds at most {MAX_ITEMS} items	diagram môže obsahovať najviac {MAX_ITEMS} položiek
 	a drawing canvas can't be ungrouped	kresliace plátno nemožno rozdeliť na samostatné objekty
 	a drawing canvas can't go inside a text box	kresliace plátno nemožno vložiť do textového poľa

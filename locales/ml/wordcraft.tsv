@@ -53,6 +53,7 @@
 	A [ needs a closing ]	[ എന്നതിന് അടയ്ക്കുന്ന ] വേണം
 	A \\ must be followed by a character it can escape	\\ എന്നതിന് ശേഷം അതിന് എസ്കേപ്പ് ചെയ്യാവുന്ന ഒരു അക്ഷരം വേണം
 	A custom-word dictionary file (.dic or plain text) used in conjunction with the main dictionary. Empty uses custom-dictionary.txt.	പ്രധാന നിഘണ്ടുവിനൊപ്പം ഉപയോഗിക്കുന്ന, ഇഷ്ടാനുസൃത വാക്കുകളുള്ള നിഘണ്ടു ഫയൽ (.dic അല്ലെങ്കിൽ വെറും എഴുത്ത്). ശൂന്യമായി വിട്ടാൽ custom-dictionary.txt ഉപയോഗിക്കും.
+	Couldn't open the file picker. {error}	ഫയൽ പിക്കർ തുറക്കാനായില്ല. {error}
 @msg	a diagram holds at most {MAX_ITEMS} items	ഒരു രേഖാചിത്രത്തിൽ പരമാവധി {MAX_ITEMS} ഇനങ്ങൾ ആകാം
 	a drawing canvas can't be ungrouped	വര ക്യാൻവാസിന്റെ ഗ്രൂപ്പ് വേർപെടുത്താനാവില്ല
 	a drawing canvas can't go inside a text box	വര ക്യാൻവാസ് എഴുത്ത് ബോക്സിനുള്ളിൽ വയ്ക്കാനാവില്ല

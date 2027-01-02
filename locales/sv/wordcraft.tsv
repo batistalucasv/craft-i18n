@@ -525,6 +525,7 @@
 	Could not check for updates:\n{error}	Det gick inte att söka efter uppdateringar:\n{error}
 	Couldn't download {name}: {error}	Det gick inte att ladda ner {name}: {error}
 	Couldn't make WordCraft the default: {error}	Det gick inte att göra WordCraft till standardprogram: {error}
+	Couldn't open the file picker. {error}	Det gick inte att öppna filväljaren. {error}
 	Couldn't open {path}: {error}	Det gick inte att öppna {path}: {error}
 	Couldn't save {name}, so it is still open and nothing was lost: {error}	Det gick inte att spara {name}, så dokumentet är fortfarande öppet och inget har gått förlorat: {error}
 	Count by:	Intervall:

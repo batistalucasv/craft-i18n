@@ -417,6 +417,7 @@
 	Corrections	Виправлення
 	Couldn't download {name}: {error}	Не вдалося завантажити {name}: {error}
 	Couldn't make WordCraft the default: {error}	Не вдалося зробити WordCraft типовою програмою: {error}
+	Couldn't open the file picker. {error}	Не вдалося відкрити вікно вибору файлу. {error}
 	Couldn't open {path}: {error}	Не вдалося відкрити {path}: {error}
 	Count by:	Крок:
 	Count words in text boxes and notes	Рахувати слова в текстових полях і виносках

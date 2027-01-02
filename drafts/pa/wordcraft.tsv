@@ -2573,3 +2573,4 @@ numerals	System
 preview	Title
 spacing	Open
 template	Letter
+	Couldn't open the file picker. {error}
