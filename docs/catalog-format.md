@@ -71,6 +71,9 @@ the apps show its plurals in English, so CI rejects them.
   really falls back: a locale whose last subtag is a region (two letters or three digits) and
   whose base language has a directory here. Script variants (`sr-latn`, `zh-hans`, `zh-hant`) never
   fall back, since `sr-latn` to `sr` would show Cyrillic, and `pt-br` falls back only if `pt/` exists.
+- VectorCraft's graph tools (`Bar Graph Tool`, `Column Graph Tool` and the seven others) need nine
+  different names in every locale. The names are compared as the app shows them, after the lookup
+  in [What an app shows](#what-an-app-shows).
 - Partial catalogs are welcome. `cargo test coverage_report -- --nocapture` prints each catalog's
   row count against the largest catalog of the same name.
 
