@@ -1,8 +1,9 @@
 //! The checker run over this repository's `locales/`, and over small fixture trees.
 
+use std::collections::BTreeMap;
 use std::path::{Path, PathBuf};
 
-use craft_i18n_tests::tree::{check_tree, coverage};
+use craft_i18n_tests::tree::{check_tree, coverage, shown_texts};
 
 const H: &str = "# Clean room: written from the plain meaning.\n";
 /// The row every locale needs for its language picker.
@@ -19,7 +20,8 @@ fn repository_catalogs_pass() {
 }
 
 /// VectorCraft's graph tools sit side by side in one toolbar group, so each needs a name of its own
-/// in every language. A tool without a translation shows its English name.
+/// in every language. The names compared are the ones the app shows, so a shared row, a row of the
+/// base language and the English fallback count too.
 #[test]
 fn vectorcraft_graph_tools_have_different_names() {
     const TOOLS: [&str; 9] = [
@@ -34,24 +36,69 @@ fn vectorcraft_graph_tools_have_different_names() {
         "Radar Graph Tool",
     ];
     let mut translated = 0;
-    for entry in std::fs::read_dir(craft_i18n_tests::repo_root().join("locales")).unwrap() {
-        let path = entry.unwrap().path().join("vectorcraft.tsv");
-        if !path.exists() {
-            continue;
-        }
-        let text = std::fs::read_to_string(&path).unwrap();
-        let mut names = std::collections::BTreeMap::new();
-        for tool in TOOLS {
-            let row = format!("\t{tool}\t");
-            let translation = text.lines().find_map(|line| line.strip_prefix(&row));
-            translated += usize::from(translation.is_some());
-            let name = translation.unwrap_or(tool);
+    let shown = shown_texts(&craft_i18n_tests::repo_root(), "vectorcraft", &TOOLS).unwrap();
+    for (locale, texts) in &shown {
+        let mut names = BTreeMap::new();
+        for (tool, name) in TOOLS.into_iter().zip(texts) {
+            // Space at either end doesn't show in the toolbar.
+            let name = name.trim();
+            translated += usize::from(name != tool);
             if let Some(other) = names.insert(name, tool) {
-                panic!("{}: {other} and {tool} are both {name}", path.display());
+                panic!("{locale}: {other} and {tool} are both {name}");
             }
         }
     }
     assert!(translated > 0, "no catalog translates a graph tool");
+}
+
+/// Each source text is found at a different step of the lookup, and a row of an earlier step wins
+/// over the later ones. Another app's row, a row with a context and, for a script, the plain
+/// language's row are never shown.
+#[test]
+fn shown_texts_follow_the_lookup_order() {
+    let pt_common = format!("{H}{NAME}\tOne\tpt 1\n\tTwo\tpt 2\n\tThree\tpt 3\n\tFour\tpt 4\n");
+    let pt_app = format!("{H}\tOne\tpt app 1\n\tTwo\tpt app 2\n\tThree\tpt app 3\n");
+    let br_common = format!("{H}{NAME_REGION}\tOne\tbr 1\n\tTwo\tbr 2\nlabel\tFive\tbr 5\n");
+    let br_app = format!("{H}\tOne\tbr app 1\n");
+    let other_app = format!("{H}\tFive\tother 5\n");
+    let sr = format!("{H}{NAME}\tOne\tsr 1\n");
+    let root = fixture(
+        "shown-texts",
+        &[
+            ("locales/pt/common.tsv", &pt_common),
+            ("locales/pt/vectorcraft.tsv", &pt_app),
+            ("locales/pt-br/common.tsv", &br_common),
+            ("locales/pt-br/vectorcraft.tsv", &br_app),
+            ("locales/pt-br/wordcraft.tsv", &other_app),
+            ("locales/sr/common.tsv", &sr),
+            ("locales/sr-latn/common.tsv", &format!("{H}{NAME}")),
+        ],
+    );
+    let sources = ["One", "Two", "Three", "Four", "Five"];
+    let expected = [
+        ("pt", ["pt app 1", "pt app 2", "pt app 3", "pt 4", "Five"]),
+        ("pt-br", ["br app 1", "br 2", "pt app 3", "pt 4", "Five"]),
+        ("sr", ["sr 1", "Two", "Three", "Four", "Five"]),
+        ("sr-latn", sources),
+    ]
+    .map(|(locale, texts)| (locale.to_owned(), texts.map(str::to_owned).to_vec()));
+    assert_eq!(
+        shown_texts(&root, "vectorcraft", &sources),
+        Ok(BTreeMap::from(expected))
+    );
+}
+
+/// A tree without `locales/` has no locales; a `locales` that can't be listed is an error.
+#[test]
+fn shown_texts_need_a_readable_locales_dir() {
+    let none = fixture("shown-texts-none", &[("README.md", "")]);
+    assert_eq!(
+        shown_texts(&none, "vectorcraft", &["One"]),
+        Ok(BTreeMap::new())
+    );
+    let file = fixture("shown-texts-file", &[("locales", "")]);
+    let error = shown_texts(&file, "vectorcraft", &["One"]).unwrap_err();
+    assert!(error.starts_with("locales: "), "{error}");
 }
 
 /// Prints the coverage report (`cargo test coverage_report -- --nocapture`); never fails.
