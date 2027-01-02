@@ -384,6 +384,37 @@ fn equal_translations_that_are_not_two_tools() {
     );
 }
 
+/// DesignCraft has no Eraser Tool, so its Erase Tool may take the name of the shared one. An app
+/// that has both tools needs two names, and so does DesignCraft once its own catalog names both.
+#[test]
+fn a_shared_tool_that_an_app_does_not_have() {
+    let common = format!("{H}{NAME}\tEraser Tool\tOutil Gomme\n");
+    let erase = format!("{H}\tErase Tool\tOutil Gomme\n");
+    assert_problems(
+        "tool-not-in-app",
+        &[
+            ("locales/fr/common.tsv", &common),
+            ("locales/fr/designcraft.tsv", &erase),
+            ("locales/fr/photocraft.tsv", &erase),
+        ],
+        &[
+            "locales/fr: \"Erase Tool\", \"Eraser Tool\" have the same name \"Outil Gomme\" in photocraft;",
+        ],
+    );
+
+    let both = format!("{H}{NAME}\tErase Tool\tGumka\n\tEraser Tool\tGumka\n");
+    assert_problems(
+        "tool-in-app-after-all",
+        &[
+            ("locales/fr/common.tsv", &common),
+            ("locales/pl/designcraft.tsv", &both),
+        ],
+        &[
+            "locales/pl: \"Erase Tool\", \"Eraser Tool\" have the same name \"Gumka\" in designcraft;",
+        ],
+    );
+}
+
 #[test]
 fn missing_language_name() {
     let named = format!("{H}{NAME}\tSave\tEnregistrer\n");

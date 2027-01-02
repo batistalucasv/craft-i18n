@@ -74,7 +74,8 @@ the apps show its plurals in English, so CI rejects them.
 - Two tools of one app with the same name in a locale are an error. A tool is a source text without
   a context that ends in ` Tool`. The names are compared as the app shows them, after the lookup in
   [What an app shows](#what-an-app-shows). The tools in `common.tsv` count as tools of every app, and
-  their shared names must also differ from each other, even where an app overrides them. Only
+  their shared names must also differ from each other, even where an app overrides them. The shared
+  `Eraser Tool` does not count for DesignCraft, which has an `Erase Tool` instead. Only
   `Select Tool` and `Selection Tool`, two English names of one tool, may share a translation.
 - VectorCraft's graph tools (`Bar Graph Tool`, `Column Graph Tool` and the seven others) need nine
   different names in every locale. The names are compared as the app shows them, after the lookup

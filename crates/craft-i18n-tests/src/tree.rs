@@ -347,6 +347,10 @@ fn redundant_regional_rows(catalogs: &BTreeMap<String, Locale>) -> Vec<String> {
 /// Two English names of the same tool, in alphabetical order. They may share one translation.
 const SAME_TOOL: [&str; 2] = ["Select Tool", "Selection Tool"];
 
+/// Shared tools that an app doesn't have, by app. They don't count as its tools unless one of its
+/// own catalogs names them. DesignCraft has an Erase Tool instead of the Eraser Tool.
+const NOT_IN_APP: [(&str, &str); 1] = [("designcraft", "Eraser Tool")];
+
 /// The English names of the tools in `rows`: the source texts without a context that end in
 /// ` Tool`.
 fn tool_sources(rows: &Rows) -> impl Iterator<Item = &str> {
@@ -357,9 +361,9 @@ fn tool_sources(rows: &Rows) -> impl Iterator<Item = &str> {
 
 /// The tools of one app that have the same name in a locale. The names compared are the ones the
 /// app shows, so a shared row, a row of the base language and the English fallback count too.
-/// An app's tools are those of the shared catalogs and of its own catalogs, in any locale. The
-/// shared catalogs are also checked on their own. All tools with one name are reported in one
-/// line, with the catalogs they occur in.
+/// An app's tools are those of the shared catalogs, without the ones in [`NOT_IN_APP`], and of its
+/// own catalogs, in any locale. The shared catalogs are also checked on their own. All tools with
+/// one name are reported in one line, with the catalogs they occur in.
 fn shared_tool_names(catalogs: &BTreeMap<String, Locale>) -> Vec<String> {
     let shared: BTreeSet<&str> = catalogs
         .values()
@@ -370,7 +374,13 @@ fn shared_tool_names(catalogs: &BTreeMap<String, Locale>) -> Vec<String> {
     for (app, rows) in catalogs.values().flat_map(|locale| &locale.apps) {
         tools
             .entry(Some(app.as_str()))
-            .or_insert_with(|| shared.clone())
+            .or_insert_with(|| {
+                shared
+                    .iter()
+                    .copied()
+                    .filter(|tool| !NOT_IN_APP.contains(&(app.as_str(), *tool)))
+                    .collect()
+            })
             .extend(tool_sources(rows));
     }
 
