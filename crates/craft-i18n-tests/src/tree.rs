@@ -1,7 +1,7 @@
 //! Checking every catalog under a checkout's `locales/`: `locales/<locale>/common.tsv` (shared
 //! strings) and `locales/<locale>/<app>.tsv` (one app's strings and overrides).
 
-use std::collections::{BTreeMap, HashMap, HashSet};
+use std::collections::{BTreeMap, BTreeSet, HashMap, HashSet};
 use std::path::Path;
 
 use crate::catalog::{Row, read_catalog, unescape};
@@ -37,6 +37,7 @@ pub fn check_tree(root: &Path) -> Vec<String> {
         }
     }
     problems.extend(redundant_regional_rows(&catalogs));
+    problems.extend(shared_tool_names(&catalogs));
     problems.extend(draft_problems(root, &catalogs));
     problems
 }
@@ -341,6 +342,72 @@ fn redundant_regional_rows(catalogs: &BTreeMap<String, Locale>) -> Vec<String> {
     }
     problems.sort();
     problems
+}
+
+/// Two English names of the same tool, in alphabetical order. They may share one translation.
+const SAME_TOOL: [&str; 2] = ["Select Tool", "Selection Tool"];
+
+/// The English names of the tools in `rows`: the source texts without a context that end in
+/// ` Tool`.
+fn tool_sources(rows: &Rows) -> impl Iterator<Item = &str> {
+    rows.keys()
+        .filter(|(context, source)| context.is_empty() && source.ends_with(" Tool"))
+        .map(|(_, source)| source.as_str())
+}
+
+/// The tools of one app that have the same name in a locale. The names compared are the ones the
+/// app shows, so a shared row, a row of the base language and the English fallback count too.
+/// An app's tools are those of the shared catalogs and of its own catalogs, in any locale. The
+/// shared catalogs are also checked on their own. All tools with one name are reported in one
+/// line, with the catalogs they occur in.
+fn shared_tool_names(catalogs: &BTreeMap<String, Locale>) -> Vec<String> {
+    let shared: BTreeSet<&str> = catalogs
+        .values()
+        .flat_map(|locale| tool_sources(&locale.common))
+        .collect();
+    let mut tools: BTreeMap<Option<&str>, BTreeSet<&str>> =
+        BTreeMap::from([(None, shared.clone())]);
+    for (app, rows) in catalogs.values().flat_map(|locale| &locale.apps) {
+        tools
+            .entry(Some(app.as_str()))
+            .or_insert_with(|| shared.clone())
+            .extend(tool_sources(rows));
+    }
+
+    let no_base = Locale::default();
+    let mut groups: BTreeMap<(&str, Vec<&str>, &str), Vec<&str>> = BTreeMap::new();
+    for (locale_name, locale) in catalogs {
+        let base = base_locale(locale_name, catalogs).unwrap_or(&no_base);
+        for (&app, sources) in &tools {
+            let mut tools_by_name: BTreeMap<&str, Vec<&str>> = BTreeMap::new();
+            for &source in sources {
+                // Space at either end doesn't show in a toolbar.
+                let name = resolve(app, &lookup_keys("", source), locale, base, None)
+                    .unwrap_or(source)
+                    .trim();
+                tools_by_name.entry(name).or_default().push(source);
+            }
+            for (name, same_name) in tools_by_name {
+                if same_name.len() > 1 && same_name != SAME_TOOL {
+                    groups
+                        .entry((locale_name.as_str(), same_name, name))
+                        .or_default()
+                        .push(app.unwrap_or(COMMON));
+                }
+            }
+        }
+    }
+    groups
+        .into_iter()
+        .map(|((locale, same_name, name), shown_in)| {
+            let same_name: Vec<String> = same_name.iter().map(|tool| format!("{tool:?}")).collect();
+            format!(
+                "locales/{locale}: {} have the same name {name:?} in {}; give each tool its own name",
+                same_name.join(", "),
+                shown_in.join(", ")
+            )
+        })
+        .collect()
 }
 
 /// One line per catalog, `<locale>/<file>: <rows>/<max>`, where `<max>` is the most rows any

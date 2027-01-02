@@ -330,6 +330,60 @@ fn script_and_baseless_locales_have_no_regional_check() {
     );
 }
 
+/// The names are compared as the app shows them: a shared row against an app row (`fr`), a row
+/// against the English text of an untranslated tool (`de`), and a regional row against a row of the
+/// base language (`es-mx`). A third tool can't take the name that two names of one tool share.
+#[test]
+fn two_tools_with_one_name() {
+    let fr_common = format!(
+        "{H}{NAME}\tZoom Tool\tOutil Échelle\n\tCrop Tool\tOutil Cadre\n\tFrame Tool\tOutil Cadre\n"
+    );
+    // The space at the end doesn't tell the tools apart.
+    let fr_app = format!("{H}\tScale Tool\tOutil Échelle \n");
+    let de_app = format!("{H}{NAME}\tScale Tool\tZoom Tool\n");
+    let es_common = format!(
+        "{H}{NAME}\tZoom Tool\tLupa\n\tSelect Tool\tSelección\n\tSelection Tool\tSelección\n"
+    );
+    let mx_app = format!("{H}{NAME_REGION}\tScale Tool\tLupa\n\tLasso Tool\tSelección\n");
+    assert_problems(
+        "tool-names",
+        &[
+            ("locales/fr/common.tsv", &fr_common),
+            ("locales/fr/vectorcraft.tsv", &fr_app),
+            ("locales/de/vectorcraft.tsv", &de_app),
+            ("locales/es/common.tsv", &es_common),
+            ("locales/es-mx/vectorcraft.tsv", &mx_app),
+        ],
+        &[
+            "locales/de: \"Scale Tool\", \"Zoom Tool\" have the same name \"Zoom Tool\" in vectorcraft;",
+            "locales/es-mx: \"Lasso Tool\", \"Select Tool\", \"Selection Tool\" have the same name \"Selección\" in vectorcraft;",
+            "locales/es-mx: \"Scale Tool\", \"Zoom Tool\" have the same name \"Lupa\" in vectorcraft;",
+            "locales/fr: \"Crop Tool\", \"Frame Tool\" have the same name \"Outil Cadre\" in common.tsv, vectorcraft;",
+            "locales/fr: \"Scale Tool\", \"Zoom Tool\" have the same name \"Outil Échelle\" in vectorcraft;",
+        ],
+    );
+}
+
+/// One tool under two English names, tools of different apps, a row with a context and texts that
+/// name no tool may have equal translations.
+#[test]
+fn equal_translations_that_are_not_two_tools() {
+    let common = format!(
+        "{H}{NAME}\tSelect Tool\tOutil Sélection\n\tSelection Tool\tOutil Sélection\n\tMove Tool\tOutil Main\nmenu\tHand Tool\tOutil Main\n\tScale\tÉchelle\n\tZoom\tÉchelle\n"
+    );
+    let vector = format!("{H}\tScale Tool\tOutil Échelle\n");
+    let pdf = format!("{H}\tZoom Tool\tOutil Échelle\n");
+    assert_problems(
+        "tool-names-allowed",
+        &[
+            ("locales/fr/common.tsv", &common),
+            ("locales/fr/vectorcraft.tsv", &vector),
+            ("locales/fr/pdfcraft.tsv", &pdf),
+        ],
+        &[],
+    );
+}
+
 #[test]
 fn missing_language_name() {
     let named = format!("{H}{NAME}\tSave\tEnregistrer\n");
