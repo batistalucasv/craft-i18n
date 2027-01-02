@@ -2334,7 +2334,6 @@ certificate	Validity ends	Gyldighed udløber
 certificate	Validity starts	Gyldighed starter
 	Value is not calculated	Værdien beregnes ikke
 	Value is the	Værdien er
-	Value:	Værdi:
 	Verify	Kontrollér
 	Verify to see what the document needs.	Verificér for at se, hvad dokumentet kræver.
 certificate	Version	Version

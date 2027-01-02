@@ -315,6 +315,7 @@
 	Dots	Tačke
 	Dotted	Tačkasta
 	Down	Nadole
+	Download	Preuzmi
 	Draft	Nacrt
 	Draw	Crtanje
 	Drop Shadow	Bačena senka
@@ -1009,6 +1010,7 @@
 	Star	Zvezda
 	Start at:	Počni od:
 	Statistics	Statistika
+	Status	Status
 	Status Bar	Statusna traka
 	Stippled	Tačkasto
 	Stop	Zaustavi
@@ -1107,6 +1109,7 @@
 	Use Default	Koristi podrazumevano
 	Username	Korisničko ime
 	Value	Vrednost
+	Value:	Vrednost:
 	Variables	Promenljive
 	Version	Verzija
 	Version {version}	Verzija {version}

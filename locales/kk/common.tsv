@@ -137,6 +137,7 @@
 	File	Файл
 	File Name	Файл атауы
 	Fill	Толтыру
+	Filter	Сүзгі
 	Find…	Іздеу…
 	First	Алғашқы
 	First commit	Алғашқы коммит
@@ -156,6 +157,7 @@
 	Graphic	Графика
 	Gray	Сұр
 	Green	Жасыл
+	Grid	Тор
 	Grid view	Тор көрінісі
 	Headings	Тақырыптар
 	Height	Биіктік
@@ -194,6 +196,7 @@
 	Layers	Қабаттар
 	Left	Сол жақ
 	Left:	Сол жақ:
+	Level	Деңгей
 	Light	Ашық
 	Light gray	Ашық сұр
 	Line	Сызық
@@ -259,6 +262,7 @@
 	Path	Контур
 	Paths	Контурлар
 	Pattern	Шаблон
+	Percent	Пайыз
 	Percentage	Пайыз
 	Perimeter	Периметр
 	Photo	Сурет
@@ -309,8 +313,10 @@
 	Rotation	Бұрылу
 	Rotation:	Бұру:
 	Rows	Жолдар
+	Rulers	Сызғыштар
 	Save	Сақтау
 	Save as PDF	PDF ретінде сақтау
+	Save As…	Басқаша сақтау…
 	Scripts	Скрипттер
 	Search	Іздеу
 	Security	Қауіпсіздік

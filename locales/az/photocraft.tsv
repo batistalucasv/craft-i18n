@@ -93,7 +93,6 @@
 	Action	Fəaliyyət
 	Action playback failed: {error}	Fəaliyyət oxutma uğursuz oldu: {error}
 	Action playback stopped	Fəaliyyətin səsləndirilməsi dayandırıldı
-	Actions	Əməliyyatlar
 	Activate Panel	Paneli aktivləşdirin
 	Active	Aktivdir
 	Actual Color	Həqiqi Rəng
@@ -1389,7 +1388,6 @@ cameraRaw	Developing {name}	{name} hazırlanır
 	Edge Simplicity	Kənar sadəliyi
 	Edge Thickness	Kənar qalınlığı
 	Edge Width	Kenar eni
-	Edit	Redaktə
 	Edit Brush…	Fırçanı redaktə et…
 	Edit Contents	Məzmunu redaktə edin
 	Edit in Quick Mask Mode	Tez Maska rejimində redaktə edin
@@ -1612,7 +1610,6 @@ layers	Fill:	Doldurma:
 	Fill…	Doldur…
 	Film & Video	Film və Video
 	Film Grain	Film Taxıl
-	Filter	Filtr
 	Filter for adjustment layers	Tənzimləmə qatlari üçün filtr
 	Filter for pixel layers	Piksel qatlari üçün filtr
 	Filter for shape layers	Forma qatlari üçün filtr
@@ -1870,7 +1867,6 @@ cameraRaw	Green	Yaşıl
 	green	yaşıl
 	Green Primary	Yaşıl İbtidai
 	Greens	Yaşıllar
-	Grid	Tor
 	Grid  (⌘')	Şəbəkə (⌘')
 	Grid color	Tor rəngi
 	Grid colors	Grid rəngləri
@@ -1929,7 +1925,6 @@ cameraRaw	Green	Yaşıl
 	Healing Brush Tool	Bərpa fırçası aləti
 	Heart	Ürək
 	Hearts	Ürəklər
-	Height	Hündürlük
 	Height:	Hündürlük:
 	Help	Kömək
 	Heptagon	Heptaqon
@@ -2290,7 +2285,6 @@ cameraData	Lens	Obyektiv
 	Less	Daha az
 	Letter	Məktub
 	Letter Spacing	Hərf Aralığı
-	Level	Səviyyə
 	Level Based	Səviyyəyə əsaslanan
 	Level:	Səviyyə:
 	Levels	Səviyyələr
@@ -2989,7 +2983,6 @@ cameraRaw	Paint Overlay	Rəngli örtük
 	Pencil Width	Qələm eni
 	Pentagon	Pentaqon
 	Per-document RAM limit (MB)	Sənəd başına RAM limiti (MB)
-	Percent	Percent
 	Percentage	Faiz
 	Percentile:	Faiz:
 	Perceptual	Qavrayışa uyğun
@@ -3511,7 +3504,6 @@ cameraRaw	Roundness	Dairəvilik
 	Ruler	Xətkeş
 	Ruler Tool	Xətkeş Aləti
 	Ruler Units	Xətkeş vahidləri
-	Rulers	Xətkeşlər
 	Rulers  (⌘R)	Xətkeşlər (⌘R)
 	Rulers & Grids	Xətkeşlər və Şəbəkələr
 	Same folder	Eyni qovluq
@@ -3548,7 +3540,6 @@ cameraRaw	Saturation	Doyma
 	Save As	Saxla
 	Save as PDF	PDF olaraq saxla
 	Save As Preset	Əvvəlcədən təyin edilmiş kimi saxla
-	Save As…	Fərqli saxla…
 	Save before closing?	Bağlamadan əvvəl yadda saxla?
 	Save cancelled	Saxlama ləğv edildi
 	Save Changes	Dəyişiklikləri Saxla
@@ -4531,7 +4522,6 @@ cameraRaw	Whites	Ağ sahələr
 	Wide Blurry	Geniş Bulanıqlıq
 	Wide Gamut RGB	Geniş Gamut RGB
 	Wide Sharp	Geniş və kəskin
-	Width	En
 	Width and Height	En və Hündürlük
 	Width:	En:
 	Wind	Külək

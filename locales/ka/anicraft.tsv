@@ -456,7 +456,6 @@
 	Fill colour: click to pick the colour and how clear it is. Each stop of a gradient has its own.	შევსების ფერი: დაწკაპეთ ფერისა და მისი გამჭვირვალობის ასარჩევად. გრადიენტის თითოეულ გადასვლის წერტილს თავისი აქვს.
 	Fill type: {kind}	შევსების ტიპი: {kind}
 	Fill: click for its colour and how clear it is, or a gradient or bitmap fill	შევსება: დაწკაპეთ მისი ფერისა და გამჭვირვალობისთვის, ან გრადიენტით ან ბიტმაპით შევსებისთვის
-	Filter	ფილტრი
 	Filter Presets	ფილტრის პრესეტები
 	Filter colour keyframe	ფილტრის ფერის საკვანძო კადრი
 	Filter options: copy, paste, enable, disable, remove	ფილტრის პარამეტრები: კოპირება, ჩასმა, ჩართვა, გამორთვა, წაშლა
@@ -504,7 +503,6 @@
 	Gradient: add a colour stop	გრადიენტი: ფერის გადასვლის წერტილის დამატება
 	Green	მწვანე
 	Greyscale	ნაცრისფერი ტონები
-	Grid	ბადე
 	Grid colour	ბადის ფერი
 	Grid registration points stay evenly spaced.	ბადის მიბმის წერტილები თანაბრად დაშორებული რჩება.
 	Group	დაჯგუფება
@@ -513,7 +511,6 @@
 	Guides in this scene	დამხმარე ხაზები ამ სცენაში
 	Handles in line (S); off: a corner	სახელურები ერთ ხაზზე (S); გამორთულისას — კუთხე
 	Hard Shadow	მკვეთრი ჩრდილი
-	Height	სიმაღლე
 	Help for This	დახმარება ამის შესახებ
 	Help for what you are pointing at	დახმარება იმის შესახებ, რაზეც კურსორი გაქვთ მიტანილი
 	Hex colour	ფერის Hex-კოდი
@@ -979,7 +976,6 @@
 	Row X Offset	სტრიქონის X წანაცვლება
 	Row Y Offset	სტრიქონის Y წანაცვლება
 	Rows	სტრიქონები
-	Rulers	სახაზავები
 	Rulers, Grid and Guides	სახაზავები, ბადე და დამხმარე ხაზები
 	Run Command…	ბრძანების გაშვება…
 	Run a saved command (a .json file)	შენახული ბრძანების გაშვება (.json ფაილი)
@@ -2008,7 +2004,6 @@ button state	Over	კურსორის ქვეშ
 @plural	a stream looping over its {n}-frame span|a stream looping over its {n}-frame span	ნაკადი, რომელიც ციკლურად ჟღერს თავის {n}-კადრიან მონაკვეთზე|ნაკადი, რომელიც ციკლურად ჟღერს თავის {n}-კადრიან მონაკვეთზე
 @plural	a stream, within its {n}-frame span|a stream, within its {n}-frame span	ნაკადი, თავისი {n}-კადრიანი მონაკვეთის ფარგლებში|ნაკადი, თავისი {n}-კადრიანი მონაკვეთის ფარგლებში
 	About AniCraft	AniCraft-ის შესახებ
-	Actions	მოქმედებები
 	Actions Panel	მოქმედებების პანელი
 	ActionScript 1.0 & 2.0	ActionScript 1.0 და 2.0
 	ActionScript 3.0	ActionScript 3.0
@@ -2403,7 +2398,6 @@ button state	Over	კურსორის ქვეშ
 	Ease out (quad)	შენელებული დასასრული (კვადრატული)
 	Easing	შენელება
 	Easing mode	შენელების რეჟიმი
-	Edit	რედაქტირება
 	Edit actions	მოქმედებების რედაქტირება
 	Edit Document	დოკუმენტის რედაქტირება
 	Edit Envelope — {name}	გარსის რედაქტირება — {name}
@@ -3181,7 +3175,6 @@ right channel	R	R
 	Same for all	ყველასთვის ერთნაირი
 	Saturation	გაჯერება
 	Save	შენახვა
-	Save As…	შენახვა როგორც…
 	Save changes to “{name}” before closing?	შეინახოს ცვლილებები „{name}“-ში დახურვამდე?
 	Save document as	დოკუმენტის შენახვა როგორც
 	Saved documents and exports go where you type in the save box; a plain name lands in the folder AniCraft was started from.	შენახული დოკუმენტები და ექსპორტი იქ ინახება, რასაც შენახვის ველში აკრეფთ; მხოლოდ სახელის შემთხვევაში ფაილი იმ საქაღალდეში მოხვდება, საიდანაც AniCraft გაეშვა.
@@ -3500,7 +3493,6 @@ right channel	R	R
 	White text on black, a yellow focus and selection colour, outlined controls.	თეთრი ტექსტი შავზე, ყვითელი ფოკუსისა და მონიშვნის ფერი, კონტურიანი მართვის ელემენტები.
 	Whole layer	მთელი შრე
 	Whole Sound	მთელი ხმა
-	Width	სიგანე
 	Width at Point	სიგანე წერტილში
 	Width Profile	სიგანის პროფილი
 	Window	ფანჯარა

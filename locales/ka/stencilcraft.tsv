@@ -13,7 +13,6 @@
 
 	About StencilCraft	StencilCraft-ის შესახებ
 	Action	მოქმედება
-	Actions	მოქმედებები
 	Actual Size	რეალური ზომა
 	Add	დამატება
 	Add Anchor Points	საყრდენი წერტილების დამატება
@@ -95,7 +94,6 @@
 	Documentation	დოკუმენტაცია
 	Done	მზადაა
 	Duplicate	დუბლირება
-	Edit	რედაქტირება
 	Edit Clipping Path	მომჭრელი ტრაექტორიის რედაქტირება
 	Edit Contents	შიგთავსის რედაქტირება
 	Edit Custom Dictionary…	მომხმარებლის ლექსიკონის რედაქტირება…
@@ -147,13 +145,11 @@
 	Graphic Styles	გრაფიკული სტილები
 	Greek	ბერძნული
 	Greyscale	ნაცრისფერი ტონები
-	Grid	ბადე
 	Grid spacing	ბადის ბიჯი
 	Group	დაჯგუფება
 	Group name	ჯგუფის სახელი
 	Guides	დამხმარე ხაზები
 	Hand	ხელი
-	Height	სიმაღლე
 	Help	დახმარება
 	Hide	დამალვა
 	High Pass	მაღალსიხშირული ფილტრი
@@ -309,11 +305,9 @@
 	Rotate…	შემობრუნება…
 	Rounded Rectangle	მომრგვალებული მართკუთხედი
 	Row	მწკრივად
-	Rulers	სახაზავები
 	Same	იგივე
 	Saturation	გაჯერება
 	Save	შენახვა
-	Save As…	შენახვა როგორც…
 	Save Selection…	მონიშნულის შენახვა…
 	Save a Copy…	ასლის შენახვა…
 	Save as PDF…	PDF-ად შენახვა…
@@ -355,7 +349,6 @@
 	Star	ვარსკვლავი
 	Start Recording	ჩაწერის დაწყება
 	Start angle	საწყისი კუთხე
-	Status	სტატუსი
 	Stray Points	მიმოფანტული წერტილები
 	Stroke	კონტური
 	Stroke Color	კონტურის ფერი
@@ -402,7 +395,6 @@
 	View	ხედი
 	Visibility	ხილვადობა
 	Warp	გაღუნვა
-	Width	სიგანე
 	Window	ფანჯარა
 	Zoom	მასშტაბი
 	Zoom In	გადიდება

@@ -60,3 +60,5 @@
 	{styles}, {size}
 	{what}, {percent}% of {size}
 	{what}: {error}
+	Level
+	Percent

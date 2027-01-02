@@ -431,7 +431,6 @@
 	Dot Node	წერტილის კვანძი
 	Dot node	წერტილის კვანძი
 	Dot product	სკალარული ნამრავლი
-	Download	ჩამოტვირთვა
 	Downloaded	ჩამოიტვირთა
 	Downloads the SBS and resources together in a ZIP.	ჩამოტვირთავს SBS-სა და რესურსებს ერთად, ერთ ZIP არქივში.
 	Draw the UV layout of the 3D view's mesh over the image	3D ხედის ბადის UV განლაგების დახატვა გამოსახულებაზე
@@ -445,7 +444,6 @@
 	Duplicate selection	მონიშნულის დუბლირება
 	Duplicate selection without link	მონიშნულის დუბლირება კავშირების გარეშე
 	Easings	შერბილების ფუნქციები
-	Edit	რედაქტირება
 	Edit exposed input	გატანილი შემავლის რედაქტირება
 	Edit function	ფუნქციის რედაქტირება
 	Edit function graph...	ფუნქციის გრაფის რედაქტირება...
@@ -540,7 +538,6 @@
 	Field	ველი
 	File	ფაილი
 	File:	ფაილი:
-	Filter	ფილტრი
 	Filter by type...	ტიპით გაფილტვრა...
 	Filtering	ფილტრაცია
 	Filters	ფილტრები
@@ -637,7 +634,6 @@
 	Greater or equal	მეტია ან ტოლია
 	Green	მწვანე
 	Green weight	მწვანის წილი
-	Grid	ბადე
 	Grid snap size	ბადეზე მიბმის ბიჯი
 	Ground	მიწა
 	Ground plane	მიწის სიბრტყე
@@ -650,7 +646,6 @@
 	Half bell	ნახევარზარი
 	Half the size	ზომის განახევრება
 	Hard light	მკვეთრი სინათლე
-	Height	სიმაღლე
 	Height (%)	სიმაღლე (%)
 	Height in alpha	სიმაღლე ალფაში
 	Height level	სიმაღლის დონე
@@ -1606,7 +1601,6 @@
 	Wheel	ბორბალი
 	When enabled, nodes that would overlap when aligned will neatly stack.	ჩართვისას კვანძები, რომლებიც სწორებისას ერთმანეთს გადაფარავდა, მოწესრიგებულად ერთმანეთის მიყოლებით განლაგდება.
 	While loop	While ციკლი
-	Width	სიგანე
 	Width (%)	სიგანე (%)
 	Window	ფანჯარა
 	Windows	ფანჯრები

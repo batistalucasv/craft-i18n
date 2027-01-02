@@ -579,7 +579,6 @@
 	Start queue automatically when idle for	הפעלת התור אוטומטית בעת חוסר פעילות למשך
 	Start the queue knowing these outputs will overwrite each other	הפעלת התור בידיעה שפלטים אלה ידרסו זה את זה
 	Start Timecode:	קוד זמן התחלה:
-	Status	מצב
 	Stereo (2 Channels)	סטריאו (2 ערוצים)
 	Stereo (2.0)	סטריאו (2.0)
 	Stereo Channel Pairs (_Stems_Ch1-2.wav)	זוגות ערוצי סטריאו (_Stems_Ch1-2.wav)

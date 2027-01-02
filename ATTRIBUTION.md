@@ -2505,3 +2505,19 @@ which a draft list cannot name.
 
 36 rows in `locales/ko/texturecraft.tsv`, written from the plain meaning of
 the English by Claude Code (Opus 5.6). AI-written, not reviewed by a native speaker; the rows are listed as Drafts.
+
+## Shared `common.tsv`: 13 WordCraft-used keys filled across missing locales (2027-01-02)
+
+- Filled `Actions`, `Edit`, `Height`, `Width`, `Download`, `Status`, `Rulers`, `Filter`, `Grid`, `Save As…`,
+  `Value:`, `Percent` and `Level` across the 57 non-Easter-egg `locales/<locale>/common.tsv` catalogs that were
+  missing them (206 rows total; #1198).
+- 122 rows reuse existing translations from app catalogs in the same locale, and 247 now-redundant identical app
+  overrides were removed. The 10 distinct app overrides were kept (`fi/photocraft.tsv` `Level`,
+  `he/cadcraft.tsv` `Filter`, `he/photocraft.tsv` `Save As…`, `ka/pdfcraft.tsv` `Actions`,
+  `lo/vectorcraft.tsv` `Actions`, `lo/filmcraft.tsv` `Height`, `lo/pdfcraft.tsv` `Width`,
+  `lo/filmcraft.tsv` `Grid`, `pa/gridcraft.tsv` `Save As…`, `ur/photocraft.tsv` `Actions`).
+- 84 newly written rows across 14 locales (`az`: 3, `bg`: 2, `ca`: 5, `ckb`: 5, `dv`: 6, `et`: 13, `hr`: 13,
+  `kk`: 5, `lo`: 1, `lt`: 5, `sl`: 5, `sq`: 5, `sr`: 13, `sr-latn`: 3) were written from the plain meaning of
+  the English in ordinary computing vocabulary (AI-assisted by batistalucasv with Antigravity; `sr` mirrors
+  `sr-latn/common.tsv`). None of the 84 newly written rows have been reviewed by a native speaker. Separately,
+  all 84 are listed as Drafts in `drafts/<locale>/common.tsv` awaiting reviewer acceptance.

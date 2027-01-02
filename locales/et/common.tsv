@@ -16,6 +16,7 @@
 	(none)	(puudub)
 	About	Teave
 	Accessibility	Ligipääsetavus
+	Actions	Tegevused
 	Add	Lisa
 	Add a comment	Lisa kommentaar
 	Add to Dictionary	Lisa sõnastikku
@@ -128,9 +129,11 @@
 	Don't Save	Ära salvesta
 	Dotted	Punktiir
 	Down	Alla
+	Download	Laadi alla
 	Draft	Mustand
 	Draw	Joonista
 	Dutch	Hollandi
+	Edit	Muuda
 	Editing	Redigeerimine
 	Edit…	Muuda…
 	Effects	Efektid
@@ -155,6 +158,7 @@
 	Fields:	Väljad:
 	File	Fail
 	Fill	Täide
+	Filter	Filter
 	Find	Otsi
 	Find and Replace	Otsi ja asenda
 	Find Next	Otsi järgmine
@@ -177,9 +181,11 @@
 	Glow	Kuma
 	Graphic	Pilt
 	Grayscale	Halltoonid
+	Grid	Ruudustik
 	Group	Rühmita
 	Headings	Pealkirjad
 	Heart	Süda
+	Height	Kõrgus
 	Height:	Kõrgus:
 	Help	Abi
 	Hidden	Peidetud
@@ -218,6 +224,7 @@
 	Left	Vasak
 	Left:	Vasakul:
 	Letter	Kiri
+	Level	Tase
 	Light	Hele
 	Line	Joon
 	Line delta	Ridade muutus
@@ -288,6 +295,7 @@
 	Pause	Peata
 	Pen	Pliiats
 	Pencil	Grafiitpliiats
+	Percent	Protsent
 	Picas	Piikad
 	Play	Esita
 	Points	Punktid
@@ -336,10 +344,12 @@
 	Rotation:	Pööre:
 	Rounded Rectangle	Ümarnurkadega ristkülik
 	Ruler	Joonlaud
+	Rulers	Joonlauad
 	Russian	Vene
 	Save	Salvesta
 	Save As	Salvesta nimega
 	Save as Template	Salvesta mallina
+	Save As…	Salvesta nimega…
 	Saved	Salvestatud
 	Scale	Mõõtkava
 	Search	Otsi
@@ -376,6 +386,7 @@
 	Star	Täht
 	Start at:	Alusta kohalt:
 	Statistics	Statistika
+	Status	Olek
 	Status Bar	Olekuriba
 	Stop	Lõpeta
 	Strikethrough	Läbikriipsutus
@@ -420,6 +431,7 @@
 	UPPERCASE	SUURTÄHED
 	Username	Kasutajanimi
 	Value	Väärtus
+	Value:	Väärtus:
 	Version	Versioon
 	Vertical	Püstine
 	Vertical Alignment	Püstjoondus
@@ -430,6 +442,7 @@
 	Wave	Laineline
 	Website	Veebisait
 	Weight	Jämedus
+	Width	Laius
 	Width:	Laius:
 	Window	Aken
 	Words	Sõnad

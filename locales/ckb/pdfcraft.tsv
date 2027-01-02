@@ -93,7 +93,6 @@
 	Action name:	ناوی کردار:
 	Action Wizard	ڕێبەری کردارەکان
 	Action Wizard…	ڕێبەری کردارەکان…
-	Actions	کردارەکان
 	Actions list	پێڕستی کردارەکان
 	Active	چالاک
 	Actual Size	قەبارەی ڕاستەقینە
@@ -870,7 +869,6 @@ key	Delete	Delete
 	Done adding text	تەواوبوونی زیادکردنی دەق
 	Dot	خاڵ
 	Double-click	دوو کرتە
-	Download	داگرتن
 	Download historical OCR add-on (13 MB)	داگرتنی پاشکۆی OCRی مێژوویی (١٣ مێگابایت)
 	Downloaded {name}	{name} داگیرا
 @plural	Downloaded {n} PDF|Downloaded {n} PDFs	{n} PDF دابەزێنرا|{n} PDF دابەزێنرا
@@ -930,7 +928,6 @@ key	Delete	Delete
 	Each image once, named after the document and page. JPEG images are saved unchanged; others as PNG.	هەر وێنەیەک جارێک، بە ناوی بەڵگەنامە و پەڕەکەوە ناونراوە. وێنەکانی JPEG بێ گۆڕان پاشەکەوت دەکرێن؛ ئەوانی تر وەک PNG.
 	Earlier in tab order	پێشتر لە ڕیزبەندی بازدەردا
 	earlier saves are still waiting for the website	پاشەکەوتکردنەکانی پێشوو هێشتا چاوەڕێی ماڵپەڕەکەن
-	Edit	دەستکاریکردن
 comment menu	Edit	دەستکاریکردن
 	Edit a PDF	دەستکاریکردنی PDFێک
 	Edit Action	دەستکاریکردنی کردار
@@ -1249,7 +1246,6 @@ calendar weekday	Fr	هەینی
 	Headers	سەردێڕەکان
 	Heading levels shouldn't skip (an H1 followed by an H3). Retag the headings.	ئاستەکانی سەردێڕ نابێت ئاستێک تێپەڕێنن (H1 و پاشان H3). سەردێڕەکان دووبارە تاگ بکەرەوە.
 	Headings	سەردێڕەکان
-	Height	بەرزی
 	Height:	بەرزی:
 	Help	یارمەتی
 	Help…	یارمەتی…
@@ -2296,7 +2292,6 @@ certificate	Public key	کلیلی گشتی
 	Rows	ڕیزەکان
 	rows have between {min} and {max} columns	ڕیزەکان لە نێوان {min} و {max} ستوونیان هەیە
 	Rule Name	ناوی یاسا
-	Rulers	پێوەرەکان
 	Run	بەڕێکردن
 	Run a JavaScript	جێبەجێکردنی JavaScript
 	Run form script	جێبەجێکردنی سکریپتی فۆڕم
@@ -2626,7 +2621,6 @@ key	Space	بۆشایی
 action wizard	Start	دەستپێکردن
 	Start Checking	دەستپێکردنی پشکنین
 	Start page number	ژمارەی پەڕەی دەستپێک
-	Status	دۆخ
 	Steps	هەنگاوەکان
 	Sticky note	تێبینی لکاو
 	Still rendering — this page is unusually complex…	هێشتا لە وێنەکێشاندایە — ئەم پەڕەیە بە شێوەیەکی نائاسایی ئاڵۆزە…
@@ -3116,7 +3110,6 @@ certificate	Validity starts	دەستپێکی دروستی
 	Validity unknown	دروستیی واژووەکە نەناسراوە
 	Value is not calculated	بەهاکە ژمێرکاری نەکراوە
 	Value is the	بەهاکە بریتییە لە
-	Value:	بەها:
 	Verify	سەلماندن
 	Verify to see what the document needs.	پشتڕاستی بکەرەوە بۆ بینینی ئەوەی بەڵگەنامەکە پێویستی پێیەتی.
 	Version	وەشان
@@ -3155,7 +3148,6 @@ calendar weekday	We	چوارشەممە
 	What word or phrase would you like to search for?	دەتەوێت بەدوای چ وشە یان دەستەواژەیەکدا بگەڕێیت؟
 	White on black	سپی لەسەر ڕەش
 	Whole words only	تەنیا وشە تەواوەکان
-	Width	پانی
 	Width:	پانی:
 	Will use the bed.	Will use the bed.
 	Will use the feeder.	Will use the feeder.

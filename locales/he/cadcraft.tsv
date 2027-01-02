@@ -1451,7 +1451,6 @@ menu	View	תצוגה
 	Diameter	קוטר
 	Distance	מרחק
 	Divide	חלוקה
-	Edit	עריכה
 	Elevation	גובה (Elevation)
 	Ellipse	אליפסה
 	Endpoint	נקודת קצה
@@ -1460,7 +1459,6 @@ menu	View	תצוגה
 	From	מתוך
 	Global	גלובלי
 	Green	ירוק
-	Height	גובה
 	Hide All	הסתרת הכול
 	Hide Others	הסתרת אחרים
 	Import	ייבוא
@@ -1485,7 +1483,6 @@ menu	View	תצוגה
 	No selection	אין בחירה
 	Not available	לא זמין
 	Offset	הסטה
-	Percent	אחוז
 	Point	נקודה
 	Polygon	מצולע
 	Polyline	פוליליין
@@ -1498,14 +1495,12 @@ menu	View	תצוגה
 	Send to Back	שליחה לאחור
 	Services	שירותים
 	Show All	הצגת הכול
-	Status	מצב
 	Stretch	מתיחה
 	Subtract	חיסור (Subtract)
 	Text color	צבע טקסט
 	Time	זמן
 	Update	עדכון
 	User	משתמש
-	Value:	ערך:
 	Version {version}	גרסה {version}
 	White	לבן
 	Yellow	צהוב

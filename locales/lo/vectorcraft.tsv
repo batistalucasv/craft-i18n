@@ -1093,7 +1093,6 @@ page-box	Crop	ການຕັດຂອບ
 	Double-click to insert	ກົດສອງບາດເພື່ອແຊກ
 	Double-click to rename	ກົດສອງບາດເພື່ອປ່ຽນຊື່
 	Double-click to target the contents	ກົດສອງບາດເພື່ອກຳນົດເປົ້າໝາຍເນື້ອຫາ
-	Download	ດາວໂຫຼດ
 	Download from {source}?	ດາວໂຫຼດຈາກ {source} ບໍ?
 	Download:	ດາວໂຫຼດ:
 	Downloaded {what}	ດາວໂຫຼດ {what} ສຳເລັດແລ້ວ
@@ -1158,7 +1157,6 @@ page-box	Crop	ການຕັດຂອບ
 	Edge	ຂອບ
 	Edge Brightness	ຄວາມສະຫວ່າງຂອບ
 	Edge Width	ຄວາມກວ້າງຂອບ
-	Edit	ແກ້ໄຂ
 	Edit Artboards	ແກ້ໄຂອາດບອດ
 	Edit Clipping Path	ແກ້ໄຂເສັ້ນພາທຄລິບປິງ
 	Edit Color Group	ແກ້ໄຂກຸ່ມສີ
@@ -1592,7 +1590,6 @@ page-box	Crop	ການຕັດຂອບ
 	Grayscale images	ຮູບພາບລະດັບສີເທົາ
 	Greek & Cyrillic	ພາສາກຣີກ ແລະ ຊີຣິລິກ
 	Green	ສີຂຽວ
-	Grid	ຕາຕະລາງ
 	Grid by Column	ຕາໜ່າງຕາມຖັນຕັ້ງ
 	Grid by Row	ຕາໜ່າງຕາມແຖວນອນ
 	Grid Color & Opacity	ສີ ແລະ ຄວາມໂປ່ງແສງຂອງຕາໜ່າງ
@@ -1622,7 +1619,6 @@ page-box	Crop	ການຕັດຂອບ
 	Hard Light	ແສງແຂງ (Hard Light)
 	Harmony Rules:	ກົດເກນຄວາມກົມກຽວຂອງສີ:
 	Harmony Sets	ຊຸດສີກົມກືນ
-	Height	ລວງສູງ
 	Height:	ລວງສູງ:
 	Help	ຊ່ວຍເຫຼືອ
 	Help › Search Commands…	ຊ່ວຍເຫຼືອ › ຄົ້ນຫາຄຳສັ່ງ…
@@ -3219,7 +3215,6 @@ imageTrace	Outline	ເສັ້ນໂຄງຮ່າງ
 	Rows:	ແຖວ:
 	Rule:	ກົດເກນ:
 	Ruler Origin	ຈຸດເລີ່ມຕົ້ນໄມ້ບັນທັດ
-	Rulers	ໄມ້ບັນທັດ
 	Rulers & Grids	ໄມ້ບັນທັດ ແລະ ຕາໜ່າງ
 	Run Plug-in	ເອີ້ນໃຊ້ປລັກອິນ
 	Runs code the checker can't read	ດຳເນີນການໂຄ້ດທີ່ຕົວຕິດຕາມກວດສອບບໍ່ສາມາດອ່ານໄດ້
@@ -3245,7 +3240,6 @@ imageTrace	Outline	ເສັ້ນໂຄງຮ່າງ
 	Save as preset:	ບັນທຶກເປັນຄ່າທີ່ກຳນົດໄວ້:
 	Save as Template	ບັນທຶກເປັນແມ່ແບບ
 	Save as Template…	ບັນທຶກເປັນແມ່ແບບ…
-	Save As…	ບັນທຶກເປັນ…
 	Save changes to {name}	ບັນທຶກການປ່ຽນແປງໃນ {name}
 	Save color group to Swatch panel	ບັນທຶກກຸ່ມສີລົງໃນແຜງຕົວຢ່າງສີ
 	Save Colors as Swatches	ບັນທຶກສີເປັນຕົວຢ່າງສີ
@@ -3748,7 +3742,6 @@ effect	Soft	ນຸ່ມນວນ
 	Start Lists From Typed Markers	ເລີ່ມລາຍການຈາກເຄື່ອງໝາຍທີ່ພິມ
 	Start Tile	ແຜ່ນລວດລາຍເລີ່ມຕົ້ນ
 	Start:	ເລີ່ມຕົ້ນ:
-	Status	ສະຖານະ
 	Step	ຂັ້ນໄດ
 	Step Type	ຂະໜາດຕົວອັກສອນຕາມຂັ້ນ
 	Steps:	ຂັ້ນຕອນ:
@@ -4330,7 +4323,6 @@ effect	Vertical	ລວງຕັ້ງ
 	White	ຂາວ
 	White Intensity	ຄວາມເຂັ້ມສີຂາວ
 	Widget Position:	ຕຳແໜ່ງວິດເຈັດ:
-	Width	ຄວາມກວ້າງ
 	Width and Height	ຄວາມກວ້າງ ແລະ ຄວາມສູງ
 @msg	width and height are at least 1 pixel	ຄວາມກວ້າງ ແລະ ຄວາມສູງຕ້ອງມີຢ່າງໜ້ອຍ 1 ພິກເຊວ
 	Width Point	ຈຸດຄວາມກວ້າງ

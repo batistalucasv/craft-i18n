@@ -17,6 +17,7 @@
 	A newer font list couldn't be used in full, so the list in use stays.	შრიფტების უფრო ახალი სიის სრულად გამოყენება ვერ მოხერხდა, ამიტომ მიმდინარე სია რჩება.
 	A newer font list failed its check, so it wasn't used.	შრიფტების უფრო ახალმა სიამ შემოწმება ვერ გაიარა, ამიტომ არ იქნა გამოყენებული.
 	A newer font list needs an app update.	შრიფტების უფრო ახალ სიას აპლიკაციის განახლება სჭირდება.
+	Actions	მოქმედებები
 	Allow Downloads	ჩამოტვირთვების დაშვება
 	Allow font downloads?	დაუშვებთ შრიფტების ჩამოტვირთვას?
 	Answer the question about downloads first.	ჯერ უპასუხეთ შეკითხვას ჩამოტვირთვების შესახებ.
@@ -31,29 +32,39 @@
 	Couldn't remove copies from your system's fonts folder: {error}	სისტემის შრიფტების საქაღალდიდან ასლების მოცილება ვერ მოხერხდა: {error}
 	Couldn't save where this family should be available: {error}	ვერ შეინახა, სად უნდა იყოს ხელმისაწვდომი ეს ოჯახი: {error}
 	Craft apps stop using this font. Documents that use it show another font in its place.	Craft აპლიკაციები ამ შრიფტს აღარ გამოიყენებს. დოკუმენტებში, რომლებიც მას იყენებს, მის ნაცვლად სხვა შრიფტი გამოჩნდება.
+	Download	ჩამოტვირთვა
 	Download canceled.	ჩამოტვირთვა გაუქმდა.
+	Edit	რედაქტირება
+	Filter	ფილტრი
 	Filters are narrowing the list. Clear them to search every font.	ფილტრები სიას ავიწროებს. გაასუფთავეთ ისინი, რომ ყველა შრიფტში მოძებნოთ.
 @plural	Filters: {n} on|Filters: {n} on	ფილტრები: ჩართულია {n}|ფილტრები: ჩართულია {n}
 	Font list from {date}	შრიფტების სიის თარიღი: {date}
+	Grid	ბადე
+	Height	სიმაღლე
 	Hide installed fonts	დაინსტალირებული შრიფტების დამალვა
 	Install All	ყველას ინსტალაცია
 @id	language.name	ქართული
 	Left in your system's fonts folder because the copies changed: {files}	დარჩა სისტემის შრიფტების საქაღალდეში, რადგან ასლები შეიცვალა: {files}
+	Level	დონე
 	License text	ლიცენზიის ტექსტი
 	More Install All options	ყველას ინსტალაცია: მეტი პარამეტრი
 	More options for {family}	მეტი პარამეტრი: {family}
 	No fonts match “{text}”	„{text}“: შესაბამისი შრიფტი არ არის
 	Only you can make this change, with your own click or key press. An automation client can't.	ამ ცვლილების შეტანა მხოლოდ თქვენ შეგიძლიათ, საკუთარი დაწკაპებით ან კლავიშის დაჭერით. ავტომატიზაციის კლიენტს ეს არ შეუძლია.
+	Percent	პროცენტი
 	Preview of {family} unavailable	{family}-ის წინასწარი ნახვა მიუწვდომელია
 	Remove {family}?	მოსცილდეს {family}?
 	Replace {family}?	ჩანაცვლდეს {family}?
+	Rulers	სახაზავები
 	Same name installed	ამავე სახელით უკვე დაინსტალირებულია
 	Samples load when you reconnect.	ნიმუშები ჩაიტვირთება, როცა კავშირი აღდგება.
+	Save As…	შენახვა როგორც…
 	Select a font to see its styles.	აირჩიეთ შრიფტი მისი სტილების სანახავად.
 	Show Installed	დაინსტალირებულის ჩვენება
 	Show License Text	ლიცენზიის ტექსტის ჩვენება
 	Show Notice	იურიდიული შენიშვნის ჩვენება
 	Some styles haven't been copied to your system's fonts folder yet	ზოგიერთი სტილი ჯერ არ დაკოპირებულა სისტემის შრიფტების საქაღალდეში
+	Status	სტატუსი
 	The font list offered is older than the one in use, so it wasn't used.	შემოთავაზებული შრიფტების სია მიმდინარეზე ძველია, ამიტომ არ იქნა გამოყენებული.
 	The fonts for {families} couldn't be updated in your system's fonts folder. Open a family to see why.	სისტემის შრიფტების საქაღალდეში ვერ განახლდა ამ ოჯახების შრიფტები: {families}. მიზეზის სანახავად გახსენით ოჯახი.
 	The list on this computer is damaged. Your installed fonts still work.	ამ კომპიუტერზე არსებული სია დაზიანებულია. თქვენი დაინსტალირებული შრიფტები კვლავ მუშაობს.
@@ -61,6 +72,8 @@
 	There are no font files to remove.	მოსაცილებელი შრიფტის ფაილები არ არის.
 	This family comes from a source you added ({url}). Craft doesn't review its fonts or their licenses.	ეს ოჯახი თქვენ მიერ დამატებული წყაროდანაა ({url}). Craft არ განიხილავს მის შრიფტებს და მათ ლიცენზიებს.
 	Try {family} again	ხელახლა ცდა: {family}
+	Value:	მნიშვნელობა:
+	Width	სიგანე
 	You're offline	ინტერნეტთან კავშირი არ არის
 	{family} can't be installed	{family}-ის ინსტალაცია შეუძლებელია
 	{family} couldn't be removed: {error}	{family}-ის მოცილება ვერ მოხერხდა: {error}

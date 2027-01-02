@@ -92,7 +92,6 @@ month	Dec	დეკ
 	Disk image (.dmg)	დისკის იმიჯი (.dmg)
 	Dismiss	უგულებელყოფა
 	Done	მზადაა
-	Download	ჩამოტვირთვა
 	Download again	ხელახლა ჩამოტვირთვა
 	Download cancelled	ჩამოტვირთვა გაუქმდა
 @msg	Download cancelled	ჩამოტვირთვა გაუქმდა
@@ -118,7 +117,6 @@ month	Feb	თებ
 	GitHub limit hit; back in {min} min	GitHub-ის ლიმიტი ამოიწურა; {min} წუთში დაბრუნდება
 	GitHub repository	GitHub-ის რეპოზიტორია
 	GitHub's hourly limit was reached; full details return in {min} min	GitHub-ის საათობრივი ლიმიტი ამოიწურა; სრული ინფორმაცია {min} წუთში დაბრუნდება
-	Grid	ბადე
 @id	help.discord	Discord
 @id	help.github	GitHub
 @id	help.website	ვებსაიტი
@@ -266,7 +264,6 @@ month	Sep	სექ
 @id	sort.suite	ნაკრების რიგით
 gridcraft	Spreadsheets and data	ელცხრილები და მონაცემები
 	Start ArtCraft Launcher when I log in	ArtCraft Launcher-ის გაშვება სისტემაში შესვლისას
-	Status	სტატუსი
 	Stop waiting; the update can be started again later	ლოდინის შეწყვეტა; განახლების დაწყება მოგვიანებითაც შეიძლება
 	Suite order	ნაკრების რიგით
 	System default	სისტემის ნაგულისხმევი

@@ -145,6 +145,7 @@ theme	Appearance	Išvaizda
 	File	Failas
 	File Name	Failo pavadinimas
 	Fill	Pildyti
+	Filter	Filtras
 	Find…	Ieškoti…
 	First	Pirmas
 	First commit	Pirmas pakeitimų įrašas
@@ -166,6 +167,7 @@ theme	Appearance	Išvaizda
 	Graphic	Grafika
 	Gray	Pilka
 	Green	Žalia
+	Grid	Tinklelis
 	Grid view	Tinklelio rodinys
 	Headings	Antraštės
 	Height	Aukštis
@@ -205,6 +207,7 @@ theme	Appearance	Išvaizda
 	Layers	Sluoksniai
 	Left	Kairė
 	Left:	Kairėje:
+	Level	Lygis
 	Light	Šviesi
 	Light gray	Šviesiai pilka
 	Line	Linija
@@ -276,6 +279,7 @@ theme	Appearance	Išvaizda
 	Path	Kelias
 	Paths	Keliai
 	Pattern	Šablonas
+	Percent	Procentas
 	Percentage	Procentai
 	Perimeter	Perimetras
 	Photo	Nuotrauka
@@ -328,8 +332,10 @@ theme	Appearance	Išvaizda
 	Rotation	Pasukimas
 	Rotation:	Pasukimas:
 	Rows	Eilutės
+	Rulers	Liniuotės
 	Save	Įrašyti
 	Save as PDF	Įrašyti kaip PDF
+	Save As…	Įrašyti kaip…
 	Scripts	Scenarijai
 	Search	Ieškoti
 	Security	Sauga

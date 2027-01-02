@@ -17,6 +17,7 @@
 	A newer font list couldn't be used in full, so the list in use stays.	ບໍ່ສາມາດໃຊ້ລາຍການຟອນທີ່ໃໝ່ກວ່າໄດ້ຄົບຖ້ວນ, ສະນັ້ນຈຶ່ງໃຊ້ລາຍການປັດຈຸບັນຕໍ່ໄປ.
 	A newer font list failed its check, so it wasn't used.	ລາຍການຟອນທີ່ໃໝ່ກວ່າບໍ່ຜ່ານການກວດສອບ, ສະນັ້ນຈຶ່ງບໍ່ໄດ້ນຳໃຊ້.
 	A newer font list needs an app update.	ຕ້ອງອັບເດດແອັບກ່ອນ ຈຶ່ງຈະໃຊ້ລາຍການຟອນທີ່ໃໝ່ກວ່າໄດ້.
+	Actions	ການກະທຳ
 	Allow Downloads	ອະນຸຍາດການດາວໂຫຼດ
 	Allow font downloads?	ອະນຸຍາດໃຫ້ດາວໂຫຼດຟອນບໍ?
 	Answer the question about downloads first.	ກະລຸນາຕອບຄຳຖາມກ່ຽວກັບການດາວໂຫຼດກ່ອນ.
@@ -31,29 +32,39 @@
 	Couldn't remove copies from your system's fonts folder: {error}	ບໍ່ສາມາດລຶບໄຟລ໌ສຳເນົາອອກຈາກໂຟນເດີຟອນຂອງລະບົບໄດ້: {error}
 	Couldn't save where this family should be available: {error}	ບໍ່ສາມາດບັນທຶກບ່ອນທີ່ໃຫ້ໃຊ້ຕະກູນຟອນນີ້ໄດ້: {error}
 	Craft apps stop using this font. Documents that use it show another font in its place.	ແອັບ Craft ຈະຢຸດໃຊ້ຟອນນີ້. ເອກະສານທີ່ໃຊ້ຟອນນີ້ຈະສະແດງດ້ວຍຟອນອື່ນແທນ.
+	Download	ດາວໂຫຼດ
 	Download canceled.	ຍົກເລີກການດາວໂຫຼດແລ້ວ.
+	Edit	ແກ້ໄຂ
+	Filter	ຕົວກອງ
 	Filters are narrowing the list. Clear them to search every font.	ຕົວກັ່ນຕອງກຳລັງຈຳກັດລາຍການ. ລຶບລ້າງຕົວກັ່ນຕອງເພື່ອຄົ້ນຫາທຸກຟອນ.
 @plural	Filters: {n} on|Filters: {n} on	ຕົວກັ່ນຕອງ: ເປີດຢູ່ {n} ອັນ
 	Font list from {date}	ລາຍການຟອນວັນທີ {date}
+	Grid	ຕາຕະລາງ
+	Height	ລວງສູງ
 	Hide installed fonts	ເຊື່ອງຟອນທີ່ຕິດຕັ້ງແລ້ວ
 	Install All	ຕິດຕັ້ງທັງໝົດ
 @id	language.name	ພາສາລາວ
 	Left in your system's fonts folder because the copies changed: {files}	ປະໄວ້ໃນໂຟນເດີຟອນຂອງລະບົບ ເພາະໄຟລ໌ສຳເນົາມີການປ່ຽນແປງ: {files}
+	Level	ລະດັບ
 	License text	ເນື້ອໃນໃບອະນຸຍາດ
 	More Install All options	ຕົວເລືອກເພີ່ມເຕີມຂອງ “ຕິດຕັ້ງທັງໝົດ”
 	More options for {family}	ຕົວເລືອກເພີ່ມເຕີມສຳລັບ {family}
 	No fonts match “{text}”	ບໍ່ມີຟອນທີ່ກົງກັບ “{text}”
 	Only you can make this change, with your own click or key press. An automation client can't.	ມີແຕ່ທ່ານເທົ່ານັ້ນທີ່ສາມາດປ່ຽນແປງສິ່ງນີ້ໄດ້ ດ້ວຍການຄລິກ ຫຼື ກົດປຸ່ມດ້ວຍຕົນເອງ. ໂປຣແກຣມອັດຕະໂນມັດບໍ່ສາມາດເຮັດໄດ້.
+	Percent	ເປີເຊັນ
 	Preview of {family} unavailable	ບໍ່ສາມາດສະແດງຕົວຢ່າງຂອງ {family} ໄດ້
 	Remove {family}?	ລຶບ {family} ອອກບໍ?
 	Replace {family}?	ປ່ຽນແທນ {family} ບໍ?
+	Rulers	ໄມ້ບັນທັດ
 	Same name installed	ມີຟອນຊື່ດຽວກັນຕິດຕັ້ງຢູ່ແລ້ວ
 	Samples load when you reconnect.	ຕົວຢ່າງຈະໂຫຼດເມື່ອທ່ານເຊື່ອມຕໍ່ອີກຄັ້ງ.
+	Save As…	ບັນທຶກເປັນ…
 	Select a font to see its styles.	ເລືອກຟອນເພື່ອເບິ່ງຮູບແບບຂອງມັນ.
 	Show Installed	ສະແດງຟອນທີ່ຕິດຕັ້ງແລ້ວ
 	Show License Text	ສະແດງເນື້ອໃນໃບອະນຸຍາດ
 	Show Notice	ສະແດງຂໍ້ຄວາມແຈ້ງທາງກົດໝາຍ
 	Some styles haven't been copied to your system's fonts folder yet	ບາງຮູບແບບຍັງບໍ່ທັນຖືກສຳເນົາໄປໂຟນເດີຟອນຂອງລະບົບ
+	Status	ສະຖານະ
 	The font list offered is older than the one in use, so it wasn't used.	ລາຍການຟອນທີ່ໄດ້ຮັບເກົ່າກວ່າລາຍການທີ່ໃຊ້ຢູ່, ສະນັ້ນຈຶ່ງບໍ່ໄດ້ນຳໃຊ້.
 	The fonts for {families} couldn't be updated in your system's fonts folder. Open a family to see why.	ບໍ່ສາມາດອັບເດດຟອນຂອງ {families} ໃນໂຟນເດີຟອນຂອງລະບົບໄດ້. ເປີດຕະກູນຟອນເພື່ອເບິ່ງສາເຫດ.
 	The list on this computer is damaged. Your installed fonts still work.	ລາຍການໃນຄອມພິວເຕີນີ້ເສຍຫາຍ. ຟອນທີ່ທ່ານຕິດຕັ້ງແລ້ວຍັງໃຊ້ໄດ້ຢູ່.
@@ -61,6 +72,8 @@
 	There are no font files to remove.	ບໍ່ມີໄຟລ໌ຟອນໃຫ້ລຶບອອກ.
 	This family comes from a source you added ({url}). Craft doesn't review its fonts or their licenses.	ຕະກູນຟອນນີ້ມາຈາກແຫຼ່ງທີ່ທ່ານເພີ່ມ ({url}). Craft ບໍ່ໄດ້ກວດທານຟອນ ຫຼື ໃບອະນຸຍາດຂອງແຫຼ່ງນີ້.
 	Try {family} again	ລອງ {family} ອີກຄັ້ງ
+	Value:	ຄ່າ:
+	Width	ຄວາມກວ້າງ
 	You're offline	ທ່ານກຳລັງອອບລາຍ
 	{family} can't be installed	ບໍ່ສາມາດຕິດຕັ້ງ {family} ໄດ້
 	{family} couldn't be removed: {error}	ບໍ່ສາມາດລຶບ {family} ອອກໄດ້: {error}

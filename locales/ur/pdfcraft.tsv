@@ -83,7 +83,6 @@
 	Action name:	عمل کا نام:
 	Action Wizard	کام کا مددگار
 	Action Wizard…	کام کا مددگار…
-	Actions	کارروائیاں
 	Actions list	کارروائیوں کی فہرست
 	Active	فعال
 	Actual Size	اصل سائز
@@ -776,7 +775,6 @@ key	Delete	Delete
 	Done adding text	متن شامل کرنا مکمل
 	Dot	نقطہ
 	Double-click	ڈبل کلک
-	Download	ڈاؤن لوڈ کریں
 	Downloaded {name}	{name} ڈاؤن لوڈ ہوا
 @plural	Downloaded {n} PDF|Downloaded {n} PDFs	{n} PDF ڈاؤن لوڈ ہوئی|{n} PDF ڈاؤن لوڈ ہوئیں
 	Downloading attachments on the web arrives with M3.10 ({n} bytes ready)	ویب پر منسلکات کا ڈاؤن لوڈ M3.10 میں آئے گا ({n} بائٹ تیار)
@@ -826,7 +824,6 @@ key	Delete	Delete
 	Each image once, named after the document and page. JPEG images are saved unchanged; others as PNG.	ہر تصویر ایک بار، دستاویز اور صفحے کے نام سے۔ JPEG تصاویر بغیر تبدیلی محفوظ ہوتی ہیں؛ دیگر PNG کے طور پر۔
 	Earlier in calculation order	حساب کی ترتیب میں پہلے
 	Earlier in tab order	ٹیب کی ترتیب میں پہلے
-	Edit	ترمیم
 comment menu	Edit	ترمیم کریں
 	Edit a PDF	PDF میں ترمیم کریں
 	Edit Action	عمل میں ترمیم کریں
@@ -1127,7 +1124,6 @@ calendar weekday	Fr	جم
 	Headers	سرنامے
 	Heading levels shouldn't skip (an H1 followed by an H3). Retag the headings.	سرخی کی سطحیں نہیں چھوٹنی چاہییں (جیسے H1 کے بعد H3)۔ سرخیوں کو دوبارہ ٹیگ کریں۔
 	Headings	سرخیاں
-	Height	اونچائی
 	Height:	اونچائی:
 	Help	مدد
 	Help…	مدد…
@@ -2322,7 +2318,6 @@ key	Space	اسپیس
 action wizard	Start	شروع کریں
 	Start Checking	جانچ شروع کریں
 	Start page number	ابتدائی صفحہ نمبر
-	Status	حالت
 	Steps	مراحل
 	Stick to a side:	ایک جانب چپکائیں:
 	Sticky note	چسپاں نوٹ
@@ -2727,7 +2722,6 @@ certificate	Validity ends	درستی کا اختتام
 certificate	Validity starts	درستی کا آغاز
 	Value is not calculated	قدر کا حساب نہیں کیا جاتا
 	Value is the	قدر ہے
-	Value:	قدر:
 	Verify	تصدیق کریں
 	Verify to see what the document needs.	دستاویز کو کیا درکار ہے، جاننے کے لیے تصدیق کریں۔
 	Version	نسخہ
@@ -2760,7 +2754,6 @@ calendar weekday	We	بد
 	What word or phrase would you like to search for?	آپ کون سا لفظ یا فقرہ تلاش کرنا چاہتے ہیں؟
 	White on black	سیاہ پر سفید
 	Whole words only	صرف مکمل الفاظ
-	Width	چوڑائی
 	Width:	چوڑائی:
 	Window	ونڈو
 	Window Options	ونڈو کے اختیارات

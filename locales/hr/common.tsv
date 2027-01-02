@@ -16,6 +16,7 @@
 	(none)	(ništa)
 	About	O programu
 	Accessibility	Pristupačnost
+	Actions	Radnje
 	Add	Dodaj
 	Add a comment	Dodaj komentar
 	Add to Dictionary	Dodaj u rječnik
@@ -130,9 +131,11 @@
 	Dots	Točke
 	Dotted	Točkasto
 	Down	Dolje
+	Download	Preuzmi
 	Draft	Nacrt
 	Draw	Crtanje
 	Dutch	Nizozemski
+	Edit	Uredi
 	Editing	Uređivanje
 	Edit…	Uredi…
 	Effects	Efekti
@@ -157,6 +160,7 @@
 	Fields:	Polja:
 	File	Datoteka
 	Fill	Ispuna
+	Filter	Filtar
 	Find	Traži
 	Find and Replace	Traženje i zamjena
 	Find Next	Traži sljedeće
@@ -181,9 +185,11 @@
 	Glow	Sjaj
 	Graphic	Grafika
 	Grayscale	Sivi tonovi
+	Grid	Mreža
 	Group	Grupiraj
 	Headings	Naslovi
 	Heart	Srce
+	Height	Visina
 	Height:	Visina:
 	Help	Pomoć
 	Hidden	Skriveno
@@ -224,6 +230,7 @@
 	Left	Lijevo
 	Left:	Lijevo:
 	Letter	Letter
+	Level	Razina
 	Level 1	Razina 1
 	Level 2	Razina 2
 	Level 3	Razina 3
@@ -301,6 +308,7 @@
 	Pause	Pauziraj
 	Pen	Olovka
 	Pencil	Grafitna olovka
+	Percent	Postotak
 	Picas	Pike
 	Play	Reproduciraj
 	Points	Točke
@@ -349,10 +357,12 @@
 	Rotation:	Rotacija:
 	Rounded Rectangle	Zaobljeni pravokutnik
 	Ruler	Ravnalo
+	Rulers	Ravnala
 	Russian	Ruski
 	Save	Spremi
 	Save As	Spremi kao
 	Save as Template	Spremi kao predložak
+	Save As…	Spremi kao…
 	Saved	Spremljeno
 	Scale	Mjerilo
 	Scripts	Rukopisna slova
@@ -390,6 +400,7 @@
 	Star	Zvijezda
 	Start at:	Počni od:
 	Statistics	Statistika
+	Status	Status
 	Status Bar	Statusna traka
 	Stop	Zaustavi
 	Strikethrough	Precrtano
@@ -437,6 +448,7 @@
 	UPPERCASE	VELIKA SLOVA
 	Username	Korisničko ime
 	Value	Vrijednost
+	Value:	Vrijednost:
 	Version	Verzija
 	Vertical	Okomito
 	Vertical Alignment	Okomito poravnanje
@@ -447,6 +459,7 @@
 	Wave	Val
 	Website	Web-mjesto
 	Weight	Težina
+	Width	Širina
 	Width:	Širina:
 	Window	Prozor
 	Words	Riječi

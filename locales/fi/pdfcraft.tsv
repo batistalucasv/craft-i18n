@@ -3608,7 +3608,6 @@ certificate	Validity starts	Voimassaolo alkaa
 	Validity unknown	Kelpoisuus tuntematon
 	Value is not calculated	Arvoa ei lasketa
 	Value is the	Arvo on
-	Value:	Arvo:
 	Verifies the file against the standard, without changing it	Tarkistaa tiedoston standardia vasten muuttamatta sitä
 	Verify	Tarkista
 	Verify PDF/UA	Tarkista PDF/UA

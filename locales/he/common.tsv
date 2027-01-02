@@ -53,6 +53,7 @@
 #	Active	
 #	Actual Size	
 #	Adaptive	
+	Actions	פעולות
 	Add	הוספה
 	Add a comment	הוספת הערה
 #	Add Guide	
@@ -393,6 +394,7 @@
 #	Double-click	
 	Down	למטה
 #	Download	
+	Download	הורדה
 	Download canceled.	ההורדה בוטלה.
 	Draft	טיוטה
 	Draw	ציור
@@ -417,6 +419,7 @@
 #	Edit Contents	
 #	Edit Original	
 #	Edit Toolbar	
+	Edit	עריכה
 	Editing	עריכה
 	Edit…	עריכה…
 #	Effect	
@@ -482,6 +485,7 @@
 	Fill	מילוי
 #	Fill:	
 #	Filter	
+	Filter	סינון
 	Filters are narrowing the list. Clear them to search every font.	המסננים מצמצמים את הרשימה. יש לנקות אותם כדי לחפש בכל הגופנים.
 @plural	Filters: {n} on|Filters: {n} on	מסננים פעילים: {n}|מסננים פעילים: {n}|מסננים פעילים: {n}
 	Find	חיפוש
@@ -559,6 +563,7 @@
 #	Grid Size:	
 #	Grid view	
 #	Gridline every	
+	Grid	רשת
 	Group	קיבוץ
 #	Group with	
 #	Groups	
@@ -573,6 +578,7 @@
 	Headings	כותרות
 	Heart	לב
 #	Height	
+	Height	גובה
 	Height:	גובה:
 	Help	עזרה
 #	Hexagon	
@@ -682,6 +688,7 @@
 #	Less	
 	Letter	מכתב
 #	Level	
+	Level	רמה
 	Level 1	רמה 1
 	Level 2	רמה 2
 	Level 3	רמה 3
@@ -906,6 +913,7 @@
 #	Perspective	
 #	Photo	
 #	Photocopy	
+	Percent	אחוז
 	Picas	פיקות
 #	Pin Light	
 #	Pink	
@@ -1046,6 +1054,7 @@
 	Ruler	סרגל
 #	Rulers	
 #	Rulers & Grids	
+	Rulers	סרגלים
 	Russian	רוסית
 #	Sample Size	
 #	Sandstone	
@@ -1063,6 +1072,7 @@
 #	Save Preset…	
 #	Save Selection	
 #	Save Selection…	
+	Save As…	שמירה בשם…
 	Saved	נשמר
 #	Save…	
 	Scale	קנה מידה
@@ -1178,6 +1188,7 @@
 	Start at:	התחלה ב:
 	Statistics	סטטיסטיקה
 #	Status	
+	Status	מצב
 	Status Bar	שורת המצב
 #	Stippled	
 	Stop	עצירה
@@ -1295,6 +1306,7 @@
 	Value	ערך
 #	Value:	
 #	Variables	
+	Value:	ערך:
 	Version	גרסה
 #	Version {version}	
 	Vertical	אנכי
@@ -1326,6 +1338,7 @@
 #	Whites	
 #	Width	
 #	Width and Height	
+	Width	רוחב
 	Width:	רוחב:
 	Window	חלון
 #	Windows	

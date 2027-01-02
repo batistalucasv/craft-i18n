@@ -149,7 +149,6 @@ Page Layout	Orientation	ਪੰਨੇ ਦੀ ਦਿਸ਼ਾ
 	Sort A to Z	A ਤੋਂ Z ਛਾਂਟੋ
 	Sort Z to A	Z ਤੋਂ A ਛਾਂਟੋ
 	Custom Sort…	ਕਸਟਮ ਛਾਂਟੀ…
-	Filter	ਫਿਲਟਰ
 	Reapply	ਮੁੜ ਲਾਗੂ ਕਰੋ
 	Get Data\n(Text/CSV)	ਡਾਟਾ ਪ੍ਰਾਪਤ ਕਰੋ\n(ਟੈਕਸਟ/CSV)
 	Remove\nDuplicates	ਡੁਪਲੀਕੇਟ\nਹਟਾਓ
@@ -1047,7 +1046,6 @@ Options	Editing	ਸੰਪਾਦਨ
 	Outside Borders	ਬਾਹਰਲੇ ਬਾਰਡਰ
 	Page Break Preview	ਪੰਨਾ ਵਿਰਾਮ ਝਲਕ
 	Paste formulas that refer to the copied cells	ਕਾਪੀ ਕੀਤੇ ਸੈੱਲਾਂ ਦਾ ਹਵਾਲਾ ਦੇਣ ਵਾਲੇ ਫਾਰਮੂਲੇ ਪੇਸਟ ਕਰੋ
-	Percent	ਪ੍ਰਤੀਸ਼ਤ
 	Place in Cell	ਸੈੱਲ ਵਿੱਚ ਰੱਖੋ
 	Place over Cells	ਸੈੱਲਾਂ ਦੇ ਉੱਪਰ ਰੱਖੋ
 	Platform	ਪਲੇਟਫਾਰਮ

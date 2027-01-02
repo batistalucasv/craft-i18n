@@ -293,7 +293,6 @@
 	About {app}	{app}-ის შესახებ
 	About {option}	ინფორმაცია: {option}
 	Absolute	აბსოლუტური
-	Actions	მოქმედებები
 	Add	დამატება
 	Add bitmap mask	ბიტმაპის ნიღბის დამატება
 	Add color selection	ფერით მონიშვნის დამატება
@@ -916,7 +915,6 @@
 	Edges and cavities	წიბოები და ღრმულები
 	Edges Intensity	წიბოების ინტენსივობა
 	Edges Smoothness	წიბოების სიგლუვე
-	Edit	რედაქტირება
 	Edit Description	აღწერის რედაქტირება
 	Edit keyboard shortcuts...	კლავიატურის მალსახმობების რედაქტირება...
 	Edit Name	სახელის რედაქტირება
@@ -1029,7 +1027,6 @@
 	Fill only polygons the camera sees (3D view)	მხოლოდ კამერისთვის ხილული პოლიგონების შევსება (3D ხედი)
 	Fill the closed path (lasso)	შეკრული ტრაექტორიის შევსება (ლასო)
 	Fill the path (close it first)	ტრაექტორიის შევსება (ჯერ შეკარით)
-	Filter	ფილტრი
 	Filter by path	საქაღალდით გაფილტვრა
 	Filter by type	ტიპით გაფილტვრა
 	Filter by usage	დანიშნულებით გაფილტვრა
@@ -1192,7 +1189,6 @@
 	Hardware support acceleration	აპარატული აჩქარების მხარდაჭერა
 	HDR environments	HDR გარემოები
 	height	სიმაღლე
-	Height	სიმაღლე
 	Height Adjust	სიმაღლის კორექცია
 	Height Depth (cm)	სიმაღლის სიღრმე (სმ)
 	Height Details Intensity	სიმაღლის დეტალების ინტენსივობა
@@ -1380,7 +1376,6 @@
 	Leather grain	ტყავის ფაქტურა
 	Lens size: how quickly things blur away from the focus distance	ობიექტივის ზომა: რამდენად სწრაფად ბუნდოვანდება საგნები ფოკუსური მანძილიდან მოშორებით
 	Let AI agents use this window	AI აგენტებისთვის ამ ფანჯრის გამოყენების ნებართვა
-	Level	დონე
 	Levels	დონეები
 	LIBRARY LOCATIONS	ბიბლიოთეკების მდებარეობები
 	Large	დიდი
@@ -2408,7 +2403,6 @@
 	Start window	საწყისი ფანჯარა
 	Starter assets	საწყისი რესურსები
 	Starting render...	რენდერის დაწყება...
-	Status	სტატუსი
 	Status:	მდგომარეობა:
 	Stencil	ტრაფარეტი
 	Stencil placement	ტრაფარეტის განთავსება
@@ -2872,7 +2866,6 @@
 	Wheel speed	ბორბლის სიჩქარე
 	Which part of {map}?	{map}-ის რომელი ნაწილი?
 	White	თეთრი
-	Width	სიგანე
 	Width (texels at 2K)	სიგანე (ტექსელი, 2K-ზე)
 	Window	ფანჯარა
 	Wireframe color	კარკასის ფერი

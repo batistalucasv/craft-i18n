@@ -16,6 +16,7 @@
 	(none)	(нема)
 	About	О програму
 	Accessibility	Приступачност
+	Actions	Радње
 	Add	Додај
 	Add a comment	Додај коментар
 	Add to Dictionary	Додај у речник
@@ -126,9 +127,11 @@
 	Don't Save	Не чувај
 	Dotted	Тачкасто
 	Down	Доле
+	Download	Преузми
 	Draft	Нацрт
 	Draw	Цртање
 	Dutch	Холандски
+	Edit	Уређивање
 	Editing	Уређивање
 	Edit…	Уреди…
 	Effects	Ефекти
@@ -153,6 +156,7 @@
 	Fields:	Поља:
 	File	Фајл
 	Fill	Испуна
+	Filter	Филтер
 	Find	Пронађи
 	Find and Replace	Пронађи и замени
 	Find Next	Пронађи следеће
@@ -175,9 +179,11 @@
 	Glow	Сјај
 	Graphic	Графика
 	Grayscale	Сиви тонови
+	Grid	Мрежа
 	Group	Груписање
 	Headings	Наслови
 	Heart	Срце
+	Height	Висина
 	Height:	Висина:
 	Help	Помоћ
 	Hidden	Скривено
@@ -215,6 +221,7 @@
 	Left	Лево
 	Left:	Лево:
 	Letter	Писмо
+	Level	Ниво
 	Light	Светла
 	Line	Линија
 	Line delta	Промена броја редова
@@ -284,6 +291,7 @@
 	Pause	Паузирај
 	Pen	Перо
 	Pencil	Оловка
+	Percent	Проценат
 	Picas	Пике
 	Play	Пусти
 	Points	Тачке
@@ -332,10 +340,12 @@
 	Rotation:	Ротација:
 	Rounded Rectangle	Заокружен правоугаоник
 	Ruler	Лењир
+	Rulers	Лењири
 	Russian	Руски
 	Save	Сачувај
 	Save As	Сачувај као
 	Save as Template	Сачувај као шаблон
+	Save As…	Сачувај као…
 	Saved	Сачувано
 	Scale	Размера
 	Search	Претрага
@@ -372,6 +382,7 @@
 	Star	Звезда
 	Start at:	Почни од:
 	Statistics	Статистика
+	Status	Статус
 	Status Bar	Статусна трака
 	Stop	Заустави
 	Strikethrough	Прецртано
@@ -414,6 +425,7 @@
 	UPPERCASE	ВЕЛИКА СЛОВА
 	Username	Корисничко име
 	Value	Вредност
+	Value:	Вредност:
 	Version	Верзија
 	Vertical	Усправно
 	Vertical Alignment	Усправно поравнање
@@ -424,6 +436,7 @@
 	Wave	Таласасто
 	Website	Веб-сајт
 	Weight	Дебљина
+	Width	Ширина
 	Width:	Ширина:
 	Window	Прозор
 	Words	Речи

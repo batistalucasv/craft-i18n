@@ -79,7 +79,6 @@
 	Action name:	שם הפעולה:
 	Action Wizard	אשף פעולות
 	Action Wizard…	אשף הפעולות…
-	Actions	פעולות
 	Actions list	רשימת פעולות
 	Active	פעיל
 	Actual Size	גודל מקורי
@@ -719,7 +718,6 @@ key	Delete	Delete
 	Done	סיום
 	Done adding text	הוספת הטקסט הסתיימה
 	Double-click	לחיצה כפולה
-	Download	הורדה
 	Downloaded {name}	הורד {name}
 @plural	Downloaded {n} PDF|Downloaded {n} PDFs	הורד {n} קובץ PDF|הורדו {n} קובצי PDF|הורדו {n} קובצי PDF
 	Downloading attachments on the web arrives with M3.10 ({n} bytes ready)	הורדת קבצים מצורפים בגרסת האינטרנט תגיע באבן הדרך M3.10 ({n} בתים מוכנים)
@@ -768,7 +766,6 @@ key	Delete	Delete
 	Each image once, named after the document and page. JPEG images are saved unchanged; others as PNG.	כל תמונה מיוצאת פעם אחת, בשם המסמך והעמוד. תמונות JPEG נשמרות ללא שינוי; אחרות נשמרות כ־PNG.
 	Earlier in calculation order	מוקדם יותר בסדר החישוב
 	Earlier in tab order	מוקדם יותר בסדר המעבר
-	Edit	עריכה
 comment menu	Edit	עריכה
 	Edit a PDF	עריכת PDF
 	Edit Action	עריכת פעולה
@@ -1047,7 +1044,6 @@ calendar weekday	Fr	ו׳
 	Headers	כותרות
 	Heading levels shouldn't skip (an H1 followed by an H3). Retag the headings.	אין לדלג על רמות כותרת (למשל H1 ולאחריו H3). יש לתייג מחדש את הכותרות.
 	Hebrew	עברית
-	Height	גובה
 	Help…	עזרה…
 	Hidden layers	שכבות מוסתרות
 	Hide a field	הסתרת שדה
@@ -2159,7 +2155,6 @@ key	Space	רווח
 action wizard	Start	התחלה
 	Start Checking	התחלת הבדיקה
 	Start page number	מספר העמוד ההתחלתי
-	Status	מצב
 	Steps	שלבים
 	Stick to a side:	הצמד לצד:
 	Sticky note	פתקית
@@ -2546,7 +2541,6 @@ certificate	Validity ends	סיום התוקף
 certificate	Validity starts	תחילת התוקף
 	Value is not calculated	הערך אינו מחושב
 	Value is the	הערך הוא
-	Value:	ערך:
 	Verify	אימות
 	Verify to see what the document needs.	יש לבדוק כדי לראות מה המסמך צריך.
 certificate	Version	גרסה
@@ -2575,7 +2569,6 @@ calendar weekday	We	ד׳
 	What word or phrase would you like to search for?	איזו מילה או איזו סדרת מילים לחפש?
 	White on black	לבן על שחור
 	Whole words only	מילים שלמות בלבד
-	Width	רוחב
 	Window Options	אפשרויות חלון
 	Windows store  ·  	מאגר Windows  ·  
 	Word count	ספירת מילים

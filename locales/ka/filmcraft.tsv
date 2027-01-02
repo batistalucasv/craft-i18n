@@ -1003,7 +1003,6 @@
 	Edge Threshold	კიდის ზღვარი
 	Edge Type	კიდის ტიპი
 	Edge Width	კიდის სიგანე
-	Edit	რედაქტირება
 	Edit Cameras	კამერების რედაქტირება
 	Edit Cameras…	კამერების რედაქტირება…
 	Edit Caption Text	სუბტიტრის ტექსტის რედაქტირება
@@ -1182,7 +1181,6 @@
 	FilmCraft Project	FilmCraft-ის პროექტი
 	FilmCraft quit unexpectedly while “{name}” had unsaved changes.	FilmCraft მოულოდნელად დაიხურა, როცა „{name}“ შეუნახავ ცვლილებებს შეიცავდა.
 	FilmCraft was closed while “{name}” had unsaved changes.	FilmCraft დაიხურა, როცა „{name}“ შეუნახავ ცვლილებებს შეიცავდა.
-	Filter	ფილტრი
 	Filter and EQ	ფილტრი და ეკვალაიზერი
 	Filter Frequency	ფილტრის სიხშირე
 	Filter Resonance	ფილტრის რეზონანსი
@@ -1379,7 +1377,6 @@
 	Green-Const	მწვანე-მუდმივა
 	Green-Green	მწვანე-მწვანე
 	Green-Red	მწვანე-წითელი
-	Grid	ბადე
 	Grid spacing:	ბადის ბიჯი:
 	Group	დაჯგუფება
 	Grow	ზრდა
@@ -1427,7 +1424,6 @@
 	Head Size	თავის ზომა
 	Heading	სათაური
 	Heart	გული
-	Height	სიმაღლე
 	Height:	სიმაღლე:
 	Help	დახმარება
 	Hexagon	ექვსკუთხედი
@@ -1657,7 +1653,6 @@
 	Lens Distortion	ლინზის დეფორმაცია
 	Lens Flare	ობიექტივის ანარეკლი
 	Lens Type	ობიექტივის ტიპი
-	Level	დონე
 	Level 1	დონე 1
 	Level 2	დონე 2
 	Level 3	დონე 3
@@ -2671,7 +2666,6 @@
 	Save as New Workspace…	ახალ სამუშაო სივრცედ შენახვა…
 	Save as Template	შაბლონად შენახვა
 	Save as Template…	შაბლონად შენახვა…
-	Save As…	შენახვა როგორც…
 	Save Changes to this Workspace	ამ სამუშაო სივრცეში ცვლილებების შენახვა
 	Save changes to “{project_name}” before closing?	შევინახო ცვლილებები „{project_name}“-ში დახურვამდე?
 	Save current settings as:	მიმდინარე პარამეტრების შენახვა სახელით:
@@ -3037,7 +3031,6 @@
 	Start: {tc}	დასაწყისი: {tc}
 	Starting Intensity	საწყისი ინტენსივობა
 	Static Plates	სტატიკური ფირფიტები
-	Status	სტატუსი
 	Steel Blue	ფოლადისფერი ლურჯი
 	Step Back 1 Frame	ერთი კადრით უკან
 	Step Back 1 Frame (Left)	ერთი კადრით უკან (Left)
@@ -3529,7 +3522,6 @@
 	Wide gamut color (composite in BT.2020)	ფართო გამის ფერი (კომპოზიტი BT.2020-ში)
 	Wide Outdoor	ფართო ღია სივრცე
 	Widener	გამაფართოებელი
-	Width	სიგანე
 	Width:	სიგანე:
 	Wiggle	რხევა
 	Window	ფანჯარა

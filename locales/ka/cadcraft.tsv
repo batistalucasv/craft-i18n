@@ -327,7 +327,6 @@ menu	Draw	ხატვა
 	Dynamic Input	დინამიკური შეყვანა
 	Dynamic Input (F12)	დინამიკური შეყვანა (F12)
 	E	E
-	Edit	რედაქტირება
 	Edit Array	მასივის რედაქტირება
 	Edit Attributes...	ატრიბუტების რედაქტირება...
 	Edit Block Definition	ბლოკის განსაზღვრების რედაქტირება
@@ -412,7 +411,6 @@ menu	Draw	ხატვა
 	File	ფაილი
 	File Tab	ფაილის ჩანართი
 	Fillet	მომრგვალება
-	Filter	ფილტრი
 	Filters	ფილტრები
 	Find and Replace	ძებნა და ჩანაცვლება
 	Find...	ძებნა...
@@ -474,7 +472,6 @@ menu	Draw	ხატვა
 	Hatch Pick	დაშტრიხვის არჩევა
 	Hatch...	დაშტრიხვა...
 	Hatches	დაშტრიხვები
-	Height	სიმაღლე
 	Height: {height}	სიმაღლე: {height}
 	Helix	სპირალი
 	Help	დახმარება
@@ -766,7 +763,6 @@ menu	Modify	შეცვლა
 	Paste to Original Coordinates	საწყის კოორდინატებზე ჩასმა
 	Path Array	ტრაექტორიული მასივი
 	Pattern	ნიმუში
-	Percent	პროცენტი
 	Perpendicular	მართობი
 	Pickbox size	არჩევის კვადრატის ზომა
 	Plot	დაბეჭდვა
@@ -1173,7 +1169,6 @@ menu	Modify	შეცვლა
 	Start, End, Angle	დასაწყისი, ბოლო, კუთხე
 	Start, End, Direction	დასაწყისი, ბოლო, მიმართულება
 	Start, End, Radius	დასაწყისი, ბოლო, რადიუსი
-	Status	სტატუსი
 	Status Bar	სტატუსის ზოლი
 	Stretch	გაწელვა
 	Stretch Vertex	წვეროს გაწელვა
@@ -1273,7 +1268,6 @@ menu	Modify	შეცვლა
 	User Preferences	მომხმარებლის პარამეტრები
 	Username	მომხმარებლის სახელი
 	Value	მნიშვნელობა
-	Value:	მნიშვნელობა:
 	Variables	ცვლადები
 	Version	ვერსია
 	Version 2000	ვერსია 2000

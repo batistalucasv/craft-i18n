@@ -178,7 +178,6 @@
 	Action	פעולה
 	Action playback failed: {error}	הפעלת הפעולה נכשלה: {error}
 	Action playback stopped	הפעלת הפעולה נעצרה
-	Actions	פעולות
 	Activate Panel	הפעל פאנל
 	Active	פעיל
 	Actual Color	צבע ממשי
@@ -1398,7 +1397,6 @@ cameraData	Date Taken	תאריך צילום
 	Edge Simplicity	פשטות קצוות
 	Edge Thickness	עובי קצה
 	Edge Width	רוחב קצה
-	Edit	עריכה
 	Edit Contents	ערוך תוכן
 	Edit in Quick Mask Mode	ערוך במצב מסכה מהירה
 	Edit in Quick Mask Mode  (Q)	ערוך במצב מסכה מהירה  (Q)
@@ -1604,7 +1602,6 @@ cameraData	F-Stop	צמצם (F-Stop)
 	Fill…	מילוי…
 	Film & Video	סרט ווידאו
 	Film Grain	גרגיריות סרט
-	Filter	סינון
 	Filter for adjustment layers	סנן שכבות התאמה
 	Filter for embedded smart objects	סנן אובייקטים חכמים מוטבעים
 	Filter for linked smart objects that are missing	סנן אובייקטים חכמים מקושרים שחסרים
@@ -1846,7 +1843,6 @@ cameraRaw	Global	גלובלי
 cameraRaw	Green	ירוק
 	Green Primary	ראשי ירוק
 	Greens	ירוקים
-	Grid	רשת
 	Grid  (⌘')	רשת  (⌘')
 	Grid color	צבע רשת
 	Grid colors	צבעי רשת
@@ -1904,7 +1900,6 @@ cameraRaw	Green	ירוק
 	Healing Brush	מברשת ריפוי
 	Healing Brush Tool	כלי מברשת ריפוי
 	Hearts	לבבות
-	Height	גובה
 	Heptagon	שבעון (Heptagon)
 	Hexagon	משושה
 	Hidden Layers	שכבות מוסתרות
@@ -2238,7 +2233,6 @@ cameraData	Lens	עדשה
 	Less	פחות
 	Letter	Letter
 	Letter Spacing	ריווח אותיות
-	Level	רמה
 	Level Based	מבוסס רמה
 	Level:	רמה:
 	Levels	רמות
@@ -2907,7 +2901,6 @@ cameraRaw	Orange	כתום
 	Pencil Width	רוחב עיפרון
 	Pentagon	מחומש
 	Per-document RAM limit (MB)	מגבלת RAM למסמך (MB)
-	Percent	אחוז
 	Percentage	אחוז
 	Percentile:	אחוזון:
 	Perceptual	תפיסתי (Perceptual)
@@ -3396,7 +3389,6 @@ cameraRaw	Roughness	גסות
 	Rule of Thirds	חלוקה לשלישים
 	Ruler Tool	כלי סרגל
 	Ruler Units	יחידות סרגל
-	Rulers	סרגלים
 	Rulers  (⌘R)	סרגלים  (⌘R)
 	Rulers & Grids	סרגלים ורשתות
 	Same folder	אותה תיקייה
@@ -4361,7 +4353,6 @@ cameraRaw	Whites	לבנים
 	Wide Blurry	רחב וטשטוש
 	Wide Gamut RGB	Wide Gamut RGB
 	Wide Sharp	רחב וחד
-	Width	רוחב
 	Width and Height	רוחב וגובה
 	Wind	רוח
 	Window renderer: {renderer}	מעבד חלון: {renderer}

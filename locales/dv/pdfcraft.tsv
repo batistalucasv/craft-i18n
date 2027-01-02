@@ -77,7 +77,6 @@
 	Action name:	އެކްޝަންގެ ނަން:
 	Action Wizard	އެކްޝަން ވިޒާޑް
 	Action Wizard…	އެކްޝަން ވިޒާޑް…
-	Actions	އެކްޝަންތައް
 	Actions list	އެކްޝަންތަކުގެ ލިސްޓް
 	Active	އެކްޓިވް
 	Actual Size	އަސްލު ސައިޒު
@@ -734,7 +733,6 @@ key	Delete	Delete
 	Done adding text	ލިޔުން އިތުރުކޮށް ނިމުނީ
 	Dot	ތިކި
 	Double-click	ޑަބަލް ކްލިކް
-	Download	ޑައުންލޯޑްކުރޭ
 	Downloaded {name}	{name} ޑައުންލޯޑްކުރެވިއްޖެ
 @plural	Downloaded {n} PDF|Downloaded {n} PDFs	PDF {n} ޑައުންލޯޑްކުރެވިއްޖެ|PDF {n} ޑައުންލޯޑްކުރެވިއްޖެ
 	Downloading attachments on the web arrives with M3.10 ({n} bytes ready)	ވެބްގައި އެޓޭޗްމަންޓް ޑައުންލޯޑްކުރުން ލިބޭނީ M3.10 ގައި ({n} ބައިޓް ތައްޔާރު)
@@ -781,7 +779,6 @@ key	Delete	Delete
 	Each image is measured where pages draw it; an image is replaced only if the result is smaller.	ކޮންމެ ފޮޓޯއެއް މިނެނީ ޞަފްޙާތަކުގައި އެ ދައްކާ ތަނުގައި؛ ފޮޓޯއެއް ބަދަލުކުރެވެނީ ނަތީޖާ ކުޑަވާނަމަ އެކަނި.
 	Each image once, named after the document and page. JPEG images are saved unchanged; others as PNG.	ކޮންމެ ފޮޓޯއެއް އެއްފަހަރު، ޑޮކިއުމަންޓާއި ޞަފްޙާގެ ނަމުގައި. JPEG ފޮޓޯތައް ބަދަލުނުކޮށް ރައްކާކުރެވޭ؛ އެހެންތައް PNG ގޮތުގައި.
 	Earlier in tab order	ޓެބް ތަރުތީބުގައި ކުރިއަށް
-	Edit	އެޑިޓް
 comment menu	Edit	އެޑިޓްކުރޭ
 	Edit a PDF	PDF އެއް އެޑިޓްކުރޭ
 	Edit Action	އެކްޝަން އެޑިޓްކުރޭ
@@ -1059,7 +1056,6 @@ calendar weekday	Fr	ހުކު
 	Headers	ހެޑަރތައް
 	Heading levels shouldn't skip (an H1 followed by an H3). Retag the headings.	ހެޑިންގ ލެވެލްތައް ފަހަނައަޅައިގެން ނުދާން ވާނެ (H1 ގެ ފަހުން H3). ހެޑިންގތައް އަލުން ޓެގްކުރޭ.
 	Headings	ހެޑިންގތައް
-	Height	އުސްމިން
 	Height:	އުސްމިން:
 	Help	އެހީ
 	Help…	އެހީ…
@@ -2156,7 +2152,6 @@ key	Space	ސްޕޭސް
 action wizard	Start	ފައްޓާ
 	Start Checking	ޗެކްކުރަން ފަށާ
 	Start page number	ފަށާ ޞަފްޙާގެ ނަންބަރު
-	Status	ހާލަތު
 	Steps	ފިޔަވަޅުތައް
 	Sticky note	ސްޓިކީ ނޯޓް
 	Still rendering — this page is unusually complex…	އަދިވެސް ރެންޑަރކުރަނީ — މި ޞަފްޙާ އާދަޔާ ޚިލާފަށް ކޮމްޕްލެކްސް…
@@ -2525,7 +2520,6 @@ certificate	Validity ends	ޞައްޙަކަން ނިމޭ
 certificate	Validity starts	ޞައްޙަކަން ފެށޭ
 	Value is not calculated	އަގު ހިސާބު ނުކުރެވޭ
 	Value is the	އަގަކީ
-	Value:	އަގު:
 	Verify	ވެރިފައިކުރޭ
 	Verify to see what the document needs.	ޑޮކިއުމަންޓަށް ބޭނުންވާ އެއްޗެހި ބެލުމަށް ވެރިފައިކުރޭ.
 	Version	ވަރޝަން
@@ -2557,7 +2551,6 @@ calendar weekday	We	ބުދަ
 	What word or phrase would you like to search for?	ހޯދަން ބޭނުންވަނީ ކޮން ބަހެއް ނުވަތަ ޖުމްލައެއް؟
 	White on black	ކަޅުމަތީ ހުދު
 	Whole words only	ފުރިހަމަ ބަސްތައް އެކަނި
-	Width	ފުޅާމިން
 	Width:	ފުޅާމިން:
 	Window Options	ވިންޑޯގެ އޮޕްޝަންތައް
 	Windows store  ·  	Windows ސްޓޯރ  ·  

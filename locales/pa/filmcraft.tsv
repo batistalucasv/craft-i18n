@@ -1133,7 +1133,6 @@
 	FilmCraft on getartcraft.com	getartcraft.com ਉੱਤੇ FilmCraft
 	FilmCraft quit unexpectedly while “{name}” had unsaved changes.	FilmCraft ਅਚਾਨਕ ਬੰਦ ਹੋਇਆ ਜਦੋਂ “{name}” ਦੀਆਂ ਤਬਦੀਲੀਆਂ ਅਣਸੰਭਾਲੀਆਂ ਸਨ.
 	FilmCraft was closed while “{name}” had unsaved changes.	FilmCraft ਬੰਦ ਕੀਤਾ ਗਿਆ ਜਦੋਂ “{name}” ਦੀਆਂ ਤਬਦੀਲੀਆਂ ਅਣਸੰਭਾਲੀਆਂ ਸਨ.
-	Filter	ਫਿਲਟਰ
 	Filter Frequency	ਫਿਲਟਰ ਫ੍ਰੀਕਵੈਂਸੀ
 	Filter Resonance	ਫਿਲਟਰ ਰੈਜ਼ੋਨੈਂਸ
 	Filter and EQ	ਫਿਲਟਰ ਅਤੇ EQ
@@ -1306,7 +1305,6 @@
 	Green-Const	ਹਰਾ-ਸਥਿਰ
 	Green-Green	ਹਰਾ-ਹਰਾ
 	Green-Red	ਹਰਾ-ਲਾਲ
-	Grid	ਗ੍ਰਿਡ
 	Grid spacing:	ਗ੍ਰਿੱਡ ਫ਼ਾਸਲਾ:
 	Group	ਸਮੂਹ
 	Grow	ਵਧਾਓ
@@ -1562,7 +1560,6 @@
 	Lens Distortion	ਲੈਂਜ਼ ਵਿਗਾੜ
 	Lens Flare	ਲੈਂਜ਼ ਫਲੇਅਰ
 	Lens Type	ਲੈਂਜ਼ ਕਿਸਮ
-	Level	ਪੱਧਰ
 	Level 1	ਪੱਧਰ 1
 	Level 2	ਪੱਧਰ 2
 	Level 3	ਪੱਧਰ 3
@@ -2496,7 +2493,6 @@
 	Save Arrangement…	ਤਰਤੀਬ ਸੰਭਾਲੋ…
 	Save As	ਹੋਰ ਨਾਮ ਨਾਲ ਸੰਭਾਲੋ
 	Save As New View Preset	ਨਵੇਂ ਦ੍ਰਿਸ਼ ਪ੍ਰੀਸੈੱਟ ਵਜੋਂ ਸੰਭਾਲੋ
-	Save As…	ਹੋਰ ਨਾਮ ਨਾਲ ਸੰਭਾਲੋ…
 	Save Changes to this Workspace	ਇਸ ਵਰਕਸਪੇਸ ਦੀਆਂ ਤਬਦੀਲੀਆਂ ਸੰਭਾਲੋ
 	Save Current View Preset	ਮੌਜੂਦਾ ਦ੍ਰਿਸ਼ ਪ੍ਰੀਸੈੱਟ ਸੰਭਾਲੋ
 	Save Guides as Template	ਗਾਈਡਾਂ ਟੈਂਪਲੇਟ ਵਜੋਂ ਸੰਭਾਲੋ

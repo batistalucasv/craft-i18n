@@ -1366,7 +1366,6 @@ cameraData	Date Taken	تصویر لینے کی تاریخ
 	Edge Simplicity	کنارے کی سادگی
 	Edge Thickness	کنارے کی موٹائی
 	Edge Width	کنارے کی چوڑائی
-	Edit	ترمیم
 	Edit Contents	مواد میں ترمیم کریں
 	Edit in Quick Mask Mode	کوئیک ماسک موڈ میں ترمیم کریں
 	Edit in Quick Mask Mode  (Q)	کوئیک ماسک موڈ میں ترمیم کریں (Q)
@@ -1579,7 +1578,6 @@ cameraData	F-Stop	F-اسٹاپ
 	Fill…	بھریں…
 	Film & Video	فلم اور ویڈیو
 	Film Grain	فلم کا دانا
-	Filter	فلٹر
 	Filter for adjustment layers	ایڈجسٹمنٹ تہوں کے لیے فلٹر
 	Filter for embedded smart objects	ایمبیڈڈ سمارٹ آبجیکٹس کے لیے فلٹر کریں
 	Filter for linked smart objects that are missing	غائب لنک شدہ سمارٹ آبجیکٹس کے لیے فلٹر کریں
@@ -1831,7 +1829,6 @@ cameraRaw	Global	عالمی
 cameraRaw	Green	سبز
 	Green Primary	سبز بنیادی
 	Greens	سبز رنگ
-	Grid	گرڈ
 	Grid  (⌘')	گرڈ  (⌘')
 	Grid color	گرڈ کا رنگ
 	Grid colors	گرڈ رنگ
@@ -1890,7 +1887,6 @@ cameraRaw	Green	سبز
 	Healing Brush Tool	ہیلنگ برش ٹول
 	Heart	دل
 	Hearts	دل
-	Height	اونچائی
 	Height:	اونچائی:
 	Help	مدد
 	Heptagon	ہیپٹاگون
@@ -2245,7 +2241,6 @@ cameraData	Lens	لینز
 	Less	کم
 	Letter	لیٹر
 	Letter Spacing	حرف کا وقفہ
-	Level	لیول
 	Level Based	سطح پر مبنی
 	Level:	سطح:
 	Levels	لیولز
@@ -2947,7 +2942,6 @@ cameraRaw	Orange	نارنجی
 	Pencil Width	پنسل کی چوڑائی
 	Pentagon	پینٹاگون
 	Per-document RAM limit (MB)	فی دستاویز RAM حد (MB)
-	Percent	فیصد
 	Percentage	فیصد
 	Percentile:	پرسنٹائل:
 	Perceptual	ادراکی
@@ -3454,7 +3448,6 @@ cameraRaw	Roughness	کھردرا پن
 	Ruler	رولر
 	Ruler Tool	رولر ٹول
 	Ruler Units	رولر اکائیاں
-	Rulers	رولرز
 	Rulers  (⌘R)	رولرز  (⌘R)
 	Rulers & Grids	رولرز اور گرڈز
 	Same folder	وہی فولڈر
@@ -3490,7 +3483,6 @@ cameraRaw	Roughness	کھردرا پن
 	Save As	بطور محفوظ کریں
 	Save as PDF	PDF کے طور پر محفوظ کریں
 	Save As Preset	پری سیٹ کے طور پر محفوظ کریں
-	Save As…	محفوظ کریں بطور…
 	Save before closing?	بند کرنے سے پہلے محفوظ کریں؟
 	Save cancelled	محفوظ کرنا منسوخ ہوا
 	Save Changes	تبدیلیاں محفوظ کریں
@@ -4459,7 +4451,6 @@ cameraRaw	Whites	سفیدیاں
 	Wide Blurry	وسیع دھندلا
 	Wide Gamut RGB	Wide Gamut RGB
 	Wide Sharp	وسیع تیز
-	Width	چوڑائی
 	Width and Height	چوڑائی اور اونچائی
 	Width:	چوڑائی:
 	Wind	ہوا

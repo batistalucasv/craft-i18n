@@ -209,7 +209,6 @@
 	Each app builds its font list again the next time it starts.	כל יישום בונה מחדש את רשימת הגופנים שלו בהפעלה הבאה.
 	Each family's own sample	דוגמה מותאמת לכל משפחה
 	East Asian text that calls for these forms. Tick it and compare Without and With to see what it changes.	טקסט מזרח-אסייתי המצריך צורות אלה. ניתן לסמן ולהשוות בין "ללא" ל"עם" כדי לראות את השינוי.
-	Edit	עריכה
 	Edit Rules…	עריכת כללים…
 	Edit Smart Filter	עריכת מסנן חכם
 	Emoji	אמוג׳י
@@ -288,7 +287,6 @@
 	Google Fonts	Google Fonts
 	Google Fonts and Noto	Google Fonts ו-Noto
 	Greek	יווני
-	Grid	רשת
 	Group styles into families	קיבוץ סגנונות למשפחות
 	Guides	קווי עזר
 	Gujarati	גוג׳ראטי
@@ -640,7 +638,6 @@
 	Start at sign-in couldn't be changed: {error}	לא ניתן היה לשנות את ההפעלה בכניסה למערכת: {error}
 	Start Over	התחלה מחדש
 	Start-up	הפעלה
-	Status	מצב
 	Stop Using as Standard Folder	ביטול שימוש כתיקייה הרגילה
 	Style of {family}	סגנון של {family}
 	Stylistic alternates	חלופות סגנוניות
@@ -799,7 +796,6 @@
 	Wide	רחב
 	Widen	הרחבה
 	Widen Details	הרחבת פרטים
-	Width	רוחב
 	Windows Font Cache service	שירות מטמון הגופנים של Windows
 	With {tag}	עם {tag}
 	Without {tag}	ללא {tag}

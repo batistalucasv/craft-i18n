@@ -137,6 +137,7 @@
 	File	Datoteka
 	File Name	Ime datoteke
 	Fill	Izpolni
+	Filter	Filter
 	Find…	Poišči…
 	First	Prva
 	First commit	Prvi commit
@@ -156,6 +157,7 @@
 	Graphic	Grafika
 	Gray	Siva
 	Green	Zelena
+	Grid	Mreža
 	Grid view	Pogled mreže
 	Headings	Naslovi
 	Height	Višina
@@ -194,6 +196,7 @@
 	Layers	Plasti
 	Left	Levo
 	Left:	Levo:
+	Level	Raven
 	Light	Svetlo
 	Light gray	Svetlo siva
 	Line	Črta
@@ -259,6 +262,7 @@
 	Path	Pot
 	Paths	Poti
 	Pattern	Vzorec
+	Percent	Odstotek
 	Percentage	Odstotek
 	Perimeter	Obseg
 	Photo	Fotografija
@@ -309,8 +313,10 @@
 	Rotation	Rotacija
 	Rotation:	Rotacija:
 	Rows	Vrstice
+	Rulers	Ravnila
 	Save	Shrani
 	Save as PDF	Shrani kot PDF
+	Save As…	Shrani kot…
 	Scripts	Skripti
 	Search	Iskanje
 	Security	Varnost

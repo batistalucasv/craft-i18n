@@ -799,7 +799,6 @@ key	Delete	Delete
 	Done adding text	ტექსტის დამატება დასრულდა
 	Dot	წერტილი
 	Double-click	ორმაგი დაწკაპუნება
-	Download	ჩამოტვირთვა
 	Downloaded {name}	ჩამოიტვირთა {name}
 @plural	Downloaded {n} PDF|Downloaded {n} PDFs	ჩამოიტვირთა PDF: {n}|ჩამოიტვირთა PDF: {n}
 	Downloading attachments on the web arrives with M3.10 ({n} bytes ready)	დანართების ჩამოტვირთვა ვებში M3.10-ით გამოჩნდება (მზადაა {n} ბაიტი)
@@ -851,7 +850,6 @@ key	Delete	Delete
 	Each image once, named after the document and page. JPEG images are saved unchanged; others as PNG.	თითოეული გამოსახულება ერთხელ, დოკუმენტისა და გვერდის სახელით. JPEG გამოსახულებები უცვლელად ინახება, დანარჩენი — PNG-ად.
 	Earlier in calculation order	გამოთვლის რიგში უფრო ადრე
 	Earlier in tab order	ტაბულაციის რიგში უფრო ადრე
-	Edit	რედაქტირება
 comment menu	Edit	რედაქტირება
 	Edit a PDF	PDF-ის რედაქტირება
 	Edit Action	ქმედების რედაქტირება
@@ -1164,7 +1162,6 @@ calendar weekday	Fr	პარ
 	Headers	სათაურები
 	Heading levels shouldn't skip (an H1 followed by an H3). Retag the headings.	სათაურის დონეები არ უნდა გამოიტოვოს (H1-ს შემდეგ H3). თავიდან დაატეგეთ სათაურები.
 	Headings	სათაურები
-	Height	სიმაღლე
 	Height:	სიმაღლე:
 	Help	დახმარება
 	Help…	დახმარება…
@@ -2418,7 +2415,6 @@ document scrollbar width	Standard	სტანდარტული
 action wizard	Start	დაწყება
 	Start Checking	შემოწმების დაწყება
 	Start page number	საწყისი გვერდის ნომერი
-	Status	სტატუსი
 	Steps	ნაბიჯები
 	Stick to a side:	მხარეზე მიმაგრება:
 	Sticky note	შენიშვნა
@@ -2837,7 +2833,6 @@ certificate	Validity ends	მოქმედების დასასრუ�
 certificate	Validity starts	მოქმედების დასაწყისი
 	Value is not calculated	მნიშვნელობა არ გამოითვლება
 	Value is the	მნიშვნელობა არის
-	Value:	მნიშვნელობა:
 	Verify	შემოწმება
 	Verify PDF/UA	PDF/UA-ის შემოწმება
 	Verify PDF/X	PDF/X-ის შემოწმება
@@ -2874,7 +2869,6 @@ calendar weekday	We	ოთხ
 	White on black	თეთრი შავზე
 	Whole words only	მხოლოდ მთლიანი სიტყვები
 document scrollbar width	Wide	ფართო
-	Width	სიგანე
 	Width:	სიგანე:
 	Window	ფანჯარა
 	Window Options	ფანჯრის პარამეტრები

@@ -17,6 +17,7 @@
 	A newer font list couldn't be used in full, so the list in use stays.	No s’ha pogut utilitzar sencera una llista de tipus de lletra més recent; per això es manté la llista en ús.
 	A newer font list failed its check, so it wasn't used.	Una llista de tipus de lletra més recent no ha superat la comprovació; per això no s’ha utilitzat.
 	A newer font list needs an app update.	Una llista de tipus de lletra més recent requereix actualitzar l’aplicació.
+	Actions	Accions
 	Allow Downloads	Permet les baixades
 	Allow font downloads?	Vols permetre la baixada de tipus de lletra?
 	Answer the question about downloads first.	Respon primer a la pregunta sobre les baixades.
@@ -31,29 +32,39 @@
 	Couldn't remove copies from your system's fonts folder: {error}	No s’han pogut eliminar les còpies de la carpeta de tipus de lletra del sistema: {error}
 	Couldn't save where this family should be available: {error}	No s’ha pogut desar on ha d’estar disponible aquesta família: {error}
 	Craft apps stop using this font. Documents that use it show another font in its place.	Les aplicacions de Craft deixaran d’utilitzar aquest tipus de lletra. Els documents que l’utilitzen mostraran un altre tipus de lletra al seu lloc.
+	Download	Baixa
 	Download canceled.	S’ha cancel·lat la baixada.
+	Edit	Edita
+	Filter	Filtre
 	Filters are narrowing the list. Clear them to search every font.	Els filtres estan limitant la llista. Esborra’ls per cercar entre tots els tipus de lletra.
 @plural	Filters: {n} on|Filters: {n} on	Filtres: {n} activat|Filtres: {n} activats
 	Font list from {date}	Llista de tipus de lletra del {date}
+	Grid	Graella
+	Height	Alçada
 	Hide installed fonts	Amaga els tipus de lletra instal·lats
 	Install All	Instal·la-ho tot
 @id	language.name	Català
 	Left in your system's fonts folder because the copies changed: {files}	S’han deixat a la carpeta de tipus de lletra del sistema perquè les còpies han canviat: {files}
+	Level	Nivell
 	License text	Text de la llicència
 	More Install All options	Més opcions d’Instal·la-ho tot
 	More options for {family}	Més opcions per a {family}
 	No fonts match “{text}”	Cap tipus de lletra no coincideix amb «{text}»
 	Only you can make this change, with your own click or key press. An automation client can't.	Només tu pots fer aquest canvi, amb un clic o prement una tecla. Un client d’automatització no pot fer-lo.
+	Percent	Percentatge
 	Preview of {family} unavailable	La previsualització de {family} no està disponible
 	Remove {family}?	Vols eliminar {family}?
 	Replace {family}?	Vols substituir {family}?
+	Rulers	Regles
 	Same name installed	Mateix nom ja instal·lat
 	Samples load when you reconnect.	Les mostres es carregaran quan et tornis a connectar.
+	Save As…	Desa com a…
 	Select a font to see its styles.	Selecciona un tipus de lletra per veure’n els estils.
 	Show Installed	Mostra els instal·lats
 	Show License Text	Mostra el text de la llicència
 	Show Notice	Mostra l’avís legal
 	Some styles haven't been copied to your system's fonts folder yet	Alguns estils encara no s’han copiat a la carpeta de tipus de lletra del sistema
+	Status	Estat
 	The font list offered is older than the one in use, so it wasn't used.	La llista de tipus de lletra oferta és més antiga que la que està en ús; per això no s’ha utilitzat.
 	The fonts for {families} couldn't be updated in your system's fonts folder. Open a family to see why.	No s’han pogut actualitzar els tipus de lletra de {families} a la carpeta de tipus de lletra del sistema. Obre una família per veure’n el motiu.
 	The list on this computer is damaged. Your installed fonts still work.	La llista d’aquest ordinador està malmesa. Els tipus de lletra instal·lats continuen funcionant.
@@ -61,6 +72,8 @@
 	There are no font files to remove.	No hi ha cap fitxer de tipus de lletra per eliminar.
 	This family comes from a source you added ({url}). Craft doesn't review its fonts or their licenses.	Aquesta família prové d’un origen que has afegit ({url}). Craft no en revisa els tipus de lletra ni les llicències.
 	Try {family} again	Torna-ho a provar amb {family}
+	Value:	Valor:
+	Width	Amplada
 	You're offline	No tens connexió
 	{family} can't be installed	No es pot instal·lar {family}
 	{family} couldn't be removed: {error}	No s’ha pogut eliminar {family}: {error}

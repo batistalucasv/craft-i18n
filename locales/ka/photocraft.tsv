@@ -98,7 +98,6 @@
 	Action	მოქმედება
 	Action playback failed: {error}	მოქმედების შესრულება ვერ მოხერხდა: {error}
 	Action playback stopped	მოქმედების შესრულება შეწყდა
-	Actions	მოქმედებები
 	Activate Panel	პანელის გააქტიურება
 	Active	აქტიური
 	Actual Color	ფაქტობრივი ფერი
@@ -1395,7 +1394,6 @@ cameraRaw	Developing {name}	მუშავდება {name}
 	Edge Simplicity	კიდის სიმარტივე
 	Edge Thickness	კიდის სისქე
 	Edge Width	კიდის სიგანე
-	Edit	რედაქტირება
 	Edit Brush…	ფუნჯის რედაქტირება…
 	Edit Contents	შიგთავსის რედაქტირება
 	Edit in Quick Mask Mode	სწრაფი ნიღბის რეჟიმში რედაქტირება
@@ -1618,7 +1616,6 @@ layers	Fill:	შევსება:
 	Fill…	შევსება…
 	Film & Video	კინო და ვიდეო
 	Film Grain	ფირის მარცვლოვნება
-	Filter	ფილტრი
 	Filter for adjustment layers	მაკორექტირებელი შრეების ფილტრი
 	Filter for pixel layers	პიქსელური შრეების ფილტრი
 	Filter for shape layers	ფიგურის შრეების ფილტრი
@@ -1878,7 +1875,6 @@ cameraRaw	Green	მწვანე
 	green	მწვანე
 	Green Primary	მწვანე ძირითადი
 	Greens	მწვანეები
-	Grid	ბადე
 	Grid  (⌘')	ბადე  (⌘')
 	Grid color	ბადის ფერი
 	Grid colors	ბადის ფერები
@@ -1937,7 +1933,6 @@ cameraRaw	Green	მწვანე
 	Healing Brush Tool	აღმდგენი ფუნჯის ხელსაწყო
 	Heart	გული
 	Hearts	გულები
-	Height	სიმაღლე
 	Height:	სიმაღლე:
 	Help	დახმარება
 	Heptagon	შვიდკუთხედი
@@ -2302,7 +2297,6 @@ cameraData	Lens	ობიექტივი
 	Less	ნაკლები
 	Letter	Letter
 	Letter Spacing	ასოებს შორის ინტერვალი
-	Level	დონე
 	Level Based	დონეზე დაფუძნებული
 	Level:	დონე:
 	Levels	დონეები
@@ -3015,7 +3009,6 @@ cameraRaw	Paint Overlay	საღებავით გადაფარვა
 	Pencil Width	ფანქრის სისქე
 	Pentagon	ხუთკუთხედი
 	Per-document RAM limit (MB)	RAM-ის ლიმიტი თითო დოკუმენტზე (მბ)
-	Percent	პროცენტი
 	Percentage	პროცენტული
 	Percentile:	პროცენტილი:
 	Perceptual	აღქმითი
@@ -3542,7 +3535,6 @@ cameraRaw	Roundness	სიმრგვალე
 	Ruler	სახაზავი
 	Ruler Tool	სახაზავის ხელსაწყო
 	Ruler Units	სახაზავის ერთეულები
-	Rulers	სახაზავები
 	Rulers  (⌘R)	სახაზავები  (⌘R)
 	Rulers & Grids	სახაზავები და ბადეები
 	Same folder	იგივე საქაღალდე
@@ -3579,7 +3571,6 @@ cameraRaw	Saturation	გაჯერება
 	Save As	შენახვა როგორც
 	Save as PDF	PDF-ად შენახვა
 	Save As Preset	პრესეტად შენახვა
-	Save As…	შენახვა როგორც…
 	Save before closing?	შევინახო დახურვამდე?
 	Save cancelled	შენახვა გაუქმდა
 	Save Changes	ცვლილებების შენახვა
@@ -4547,7 +4538,6 @@ cameraRaw	Whites	თეთრები
 	Wide Blurry	ფართო ბუნდოვანი
 	Wide Gamut RGB	Wide Gamut RGB
 	Wide Sharp	ფართო მკვეთრი
-	Width	სიგანე
 	Width and Height	სიგანე და სიმაღლე
 	Width:	სიგანე:
 	Wind	ქარი

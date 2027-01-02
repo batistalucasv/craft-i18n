@@ -471,6 +471,7 @@ theme	Appearance	Ulkoasu
 	Length:	Pituus:
 	Less	Vähemmän
 	Letter	Letter
+	Level	Taso
 	Levels	Tasot
 	Levels…	Tasot…
 	Libraries	Kirjastot
@@ -633,6 +634,7 @@ theme	Appearance	Ulkoasu
 	Pen Tool	Kynätyökalu
 	Pencil	Lyijykynä
 	Pencil Tool	Lyijykynätyökalu
+	Percent	Prosentti
 	Performance	Suorituskyky
 	Perspective	Perspektiivi
 	Picas	Picat
@@ -919,6 +921,7 @@ theme	Appearance	Ulkoasu
 	UPPERCASE	ISOT KIRJAIMET
 	Use Default	Käytä oletusta
 	Username	Käyttäjätunnus
+	Value:	Arvo:
 	Variables	Muuttujat
 	Version	Versio
 	Vertical	Pystysuora

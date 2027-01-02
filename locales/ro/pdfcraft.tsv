@@ -141,7 +141,6 @@
 	Action name:	Nume acțiune:
 	Action Wizard	Asistent acțiuni
 	Action Wizard…	Asistent acțiuni…
-	Actions	Acțiuni
 	Actions list	Listă acțiuni
 	Active	Activ
 	Actual Size	Dimensiune reală
@@ -1027,7 +1026,6 @@ key	Delete	Delete
 	Done adding text	Terminare adăugare text
 	Dot	Punct
 	Double-click	Dublu clic
-	Download	Descărcare
 	Download historical OCR add-on (13 MB)	Descarcă suplimentul OCR istoric (13 MB)
 	Downloaded {name}	S-a descărcat {name}
 @plural	Downloaded {n} PDF|Downloaded {n} PDFs	S-a descărcat {n} PDF|S-au descărcat {n} PDF-uri|S-au descărcat {n} de PDF-uri
@@ -1094,7 +1092,6 @@ key	Delete	Delete
 	Earlier in calculation order	Earlier in calculation order
 	Earlier in tab order	Mai devreme în ordinea de tabulare
 	earlier saves are still waiting for the website	salvările anterioare încă așteaptă site-ul
-	Edit	Editare
 comment menu	Edit	Editare
 	Edit a PDF	Editare PDF
 	Edit Action	Editare acțiune
@@ -1485,7 +1482,6 @@ calendar weekday	Fr	Vi
 	Headers	Anteturi
 	Heading levels shouldn't skip (an H1 followed by an H3). Retag the headings.	Nivelurile de titlu nu ar trebui să sară (un H1 urmat de un H3). Reetichetați titlurile.
 	Headings	Titluri
-	Height	Înălțime
 	Height:	Înălțime:
 	Held by the printer	Reținută de imprimantă
 	Help	Ajutor
@@ -2734,7 +2730,6 @@ review-suggestion	Replacement text	Text de înlocuire
 	rows have between {min} and {max} columns	rândurile au între {min} și {max} coloane
 	Rule	Regulă
 	Rule Name	Nume regulă
-	Rulers	Rigle
 	Run	Rulare
 	Run a JavaScript	Rulare JavaScript
 	Run form script	Rulare script formular
@@ -3122,7 +3117,6 @@ key	Space	Spațiu
 action wizard	Start	Pornire
 	Start Checking	Pornire verificare
 	Start page number	Număr pagină de început
-	Status	Stare
 	Steps	Pași
 	Sticky note	Notă
 	Still printing; the job continues on the printer	Încă se tipărește; lucrarea continuă pe imprimantă
@@ -3794,7 +3788,6 @@ certificate	Validity starts	Începutul valabilității
 	Validity unknown	Valabilitate necunoscută
 	Value is not calculated	Valoarea nu se calculează
 	Value is the	Valoarea este
-	Value:	Valoare:
 	Verifies the file against the standard, without changing it	Verifică fișierul față de standard, fără a-l modifica
 	Verify	Verificare
 	Verify PDF/UA	Verificare PDF/UA
@@ -3840,7 +3833,6 @@ calendar weekday	We	Mi
 	White on black	Alb pe negru
 	Whole words only	Doar cuvinte întregi
 	Widen the page to make room	Lărgiți pagina pentru a face loc
-	Width	Lățime
 	Width:	Lățime:
 	Will use the bed.	Will use the bed.
 	Will use the feeder.	Will use the feeder.

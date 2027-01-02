@@ -2757,7 +2757,6 @@ review-suggestion	Replacement text	Pakaitinis tekstas
 	rows have between {min} and {max} columns	eilutėse yra nuo {min} iki {max} stulpelių
 	Rule	Taisyklė
 	Rule Name	Taisyklės pavadinimas
-	Rulers	Liniuotės
 	Run	Vykdyti
 	Run a JavaScript	Vykdyti „JavaScript“ scenarijų
 	Run form script	Vykdyti formos scenarijų

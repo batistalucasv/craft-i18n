@@ -97,7 +97,6 @@
 	Action name:	Emri i veprimit:
 	Action Wizard	Asistenti i veprimeve
 	Action Wizard…	Asistenti i veprimeve…
-	Actions	Veprimet
 	Actions list	Lista e veprimeve
 	Active	Aktive
 	Actual Size	Madhësia aktuale
@@ -912,7 +911,6 @@ key	Delete	Fshi
 	Done adding text	Përfundoi shtimi i tekstit
 	Dot	Pikë
 	Double-click	Klikim i dyfishtë
-	Download	Shkarko
 	Download historical OCR add-on (13 MB)	Shkarko shtojcën OCR historike (13 MB)
 	Downloaded {name}	U shkarkua {name}
 @plural	Downloaded {n} PDF|Downloaded {n} PDFs	U shkarkua {n} PDF|U shkarkuan {n} PDF
@@ -978,7 +976,6 @@ key	Delete	Fshi
 	Earlier in calculation order	Earlier in calculation order
 	Earlier in tab order	Më herët në rendin e tabit
 	earlier saves are still waiting for the website	ruajtjet e mëparshme ende presin faqen e internetit
-	Edit	Redakto
 comment menu	Edit	Redakto
 	Edit a PDF	Redakto një PDF
 	Edit Action	Ndrysho veprimin
@@ -1304,7 +1301,6 @@ scroll speed	Fast	Shpejt
 	Headers	Kokat
 	Heading levels shouldn't skip (an H1 followed by an H3). Retag the headings.	Nivelet e titujve nuk duhet të anashkalohen (një H1 i ndjekur nga një H3). Rietiketo titujt.
 	Headings	Titujt
-	Height	Lartësia
 	Height:	Lartësia:
 	Held by the printer	Mbajtur nga printeri
 	Help	Ndihma
@@ -2429,7 +2425,6 @@ animation effects	On	Aktiv
 	Rotation:	Rrotullimi:
 	Row spacing	Hapësira mes rreshtave
 	Rows	Rreshtat
-	Rulers	Vizore
 	Run	Ekzekuto
 	Run a JavaScript	Ekzekuto një JavaScript
 	Run form script	Ekzekuto skriptin e formularit
@@ -2788,7 +2783,6 @@ key	Space	Hapësirë
 action wizard	Start	Fillo
 	Start Checking	Fillo kontrollin
 	Start page number	Numri i faqes fillestare
-	Status	Statusi
 	Steps	Hapat
 	Sticky note	Shënim ngjitës
 	Still printing; the job continues on the printer	Ende po printohet; puna vazhdon në printer
@@ -3289,7 +3283,6 @@ signature pad	Type	Shkruaj
 	Validity unknown	Vlefshmëri e panjohur
 	Value is not calculated	Vlera nuk llogaritet
 	Value is the	Vlera është
-	Value:	Vlera:
 	Verify	Verifiko
 	Verify PDF/UA	Verifiko PDF/UA
 	Verify PDF/X	Verifiko PDF/X
@@ -3331,7 +3324,6 @@ signature pad	Type	Shkruaj
 	White on black	E bardhë mbi të zezë
 	Whole words only	Vetëm fjalë të plota
 	Widen the page to make room	Zgjero faqen për të krijuar hapësirë
-	Width	Gjerësia
 	Width:	Gjerësia:
 	Will use the bed.	Will use the bed.
 	Will use the feeder.	Will use the feeder.

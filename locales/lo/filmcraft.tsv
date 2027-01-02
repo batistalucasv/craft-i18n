@@ -1001,7 +1001,6 @@
 	Edge Threshold	ຂອບເຂດກຳນົດຂອງຂອບ
 	Edge Type	ປະເພດຂອບ
 	Edge Width	ຄວາມກວ້າງຂອງຂອບ
-	Edit	ແກ້ໄຂ
 	Edit Cameras	ແກ້ໄຂກ້ອງ
 	Edit Cameras…	ແກ້ໄຂກ້ອງ…
 	Edit Caption Text	ແກ້ໄຂຂໍ້ຄວາມຄຳບັນຍາຍ
@@ -1179,7 +1178,6 @@
 	FilmCraft Project	ໂຄງການ FilmCraft
 	FilmCraft quit unexpectedly while “{name}” had unsaved changes.	FilmCraft ປິດລົງຢ່າງບໍ່ຄາດຄິດ ໃນຂະນະທີ່ “{name}” ມີການປ່ຽນແປງທີ່ຍັງບໍ່ໄດ້ບັນທຶກ.
 	FilmCraft was closed while “{name}” had unsaved changes.	FilmCraft ຖືກປິດ ໃນຂະນະທີ່ “{name}” ມີການປ່ຽນແປງທີ່ຍັງບໍ່ໄດ້ບັນທຶກ.
-	Filter	ຕົວກອງ
 	Filter and EQ	ຕົວກອງ ແລະ EQ
 	Filter Frequency	ຄວາມຖີ່ຕົວກອງ
 	Filter Resonance	ການກັງວານຂອງຕົວກອງ
@@ -1651,7 +1649,6 @@
 	Lens Distortion	ຄວາມບິດບຽວຂອງເລນສ໌
 	Lens Flare	ແສງສະທ້ອນເລນສ໌
 	Lens Type	ປະເພດເລນສ໌
-	Level	ລະດັບ
 	Level 1	ລະດັບ 1
 	Level 2	ລະດັບ 2
 	Level 3	ລະດັບ 3
@@ -2656,7 +2653,6 @@
 	Save as New Workspace…	ບັນທຶກເປັນພື້ນທີ່ເຮັດວຽກໃໝ່…
 	Save as Template	ບັນທຶກເປັນແມ່ແບບ
 	Save as Template…	ບັນທຶກເປັນແມ່ແບບ…
-	Save As…	ບັນທຶກເປັນ…
 	Save Changes to this Workspace	ບັນທຶກການປ່ຽນແປງໃສ່ພື້ນທີ່ເຮັດວຽກນີ້
 	Save changes to “{project_name}” before closing?	ບັນທຶກການປ່ຽນແປງໃສ່ “{project_name}” ກ່ອນປິດຕໍ່ບໍ່?
 	Save current settings as:	ບັນທຶກການຕັ້ງຄ່າປັດຈຸບັນເປັນ:
@@ -3020,7 +3016,6 @@
 	Start:	ເລີ່ມຕົ້ນ:
 	Starting Intensity	ຄວາມເຂັ້ມເລີ່ມຕົ້ນ
 	Static Plates	ແຜ່ນພາບນິ້ງ
-	Status	ສະຖານະ
 	Steel Blue	ສີຟ້າເຫຼັກ
 	Step Back 1 Frame	ຖອຍຫຼັງ 1 ເຟຣມ
 	Step Back 1 Frame (Left)	ຖອຍຫຼັງ 1 ເຟຣມ (ຊ້າຍ)
@@ -3511,7 +3506,6 @@
 	Wide gamut color (composite in BT.2020)	ສີຂອບເຂດກວ້າງ (ຄອມໂພສິດໃນ BT.2020)
 	Wide Outdoor	ກາງແຈ້ງກວ້າງ
 	Widener	ຕົວຂະຫຍາຍມິຕິກວ້າງ (Widener)
-	Width	ຄວາມກວ້າງ
 	Width:	ຄວາມກວ້າງ:
 	Wiggle	ສັ່ນໄຫວ
 	Window	ໜ້າຕ່າງ

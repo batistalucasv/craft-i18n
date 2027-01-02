@@ -86,7 +86,6 @@
 	Action name:	ຊື່ການກະທຳ:
 	Action Wizard	ຕົວຊ່ວຍສ້າງການກະທຳ
 	Action Wizard…	ຕົວຊ່ວຍສ້າງການກະທຳ…
-	Actions	ການກະທຳ
 	Actions list	ລາຍການການກະທຳ
 	Active	ກຳລັງໃຊ້ງານ
 	Actual Size	ຂະໜາດຈິງ
@@ -823,7 +822,6 @@ key	Delete	Delete
 	Done adding text	ເພີ່ມຂໍ້ຄວາມສຳເລັດແລ້ວ
 	Dot	ຈຸດ
 	Double-click	ດັບເບິລຄລິກ
-	Download	ດາວໂຫຼດ
 	Download historical OCR add-on (13 MB)	ດາວໂຫຼດສ່ວນເສີມ OCR ປະຫວັດສາດ (13 MB)
 	Downloaded {name}	ດາວໂຫຼດ {name} ແລ້ວ
 @plural	Downloaded {n} PDF|Downloaded {n} PDFs	ດາວໂຫຼດແລ້ວ {n} PDF
@@ -881,7 +879,6 @@ key	Delete	Delete
 	Each image once, named after the document and page. JPEG images are saved unchanged; others as PNG.	ແຕ່ລະຮູບພາບໜຶ່ງຄັ້ງ, ຕັ້ງຊື່ຕາມເອກະສານ ແລະ ໜ້າ. ຮູບພາບ JPEG ຈະຖືກບັນທຶກໂດຍບໍ່ປ່ຽນແປງ; ຮູບພາບອື່ນໆ ບັນທຶກເປັນ PNG.
 	Earlier in tab order	ລຳດັບແທັບກ່ອນໜ້າ
 	earlier saves are still waiting for the website	ການບັນທຶກກ່ອນໜ້ານີ້ຍັງລໍຖ້າເວັບໄຊຕ໌ຢູ່
-	Edit	ແກ້ໄຂ
 	Edit a PDF	ແກ້ໄຂ PDF
 	Edit Action	ແກ້ໄຂການກະທຳ
 	Edit comment	ແກ້ໄຂຄວາມເຫັນ
@@ -1178,7 +1175,6 @@ scroll speed	Fast	ໄວ
 	Headers	ຫົວຕາຕະລາງ
 	Heading levels shouldn't skip (an H1 followed by an H3). Retag the headings.	ລະດັບຫົວຂໍ້ບໍ່ຄວນຂ້າມຂັ້ນ (ເຊັ່ນ H1 ແລ້ວໄປ H3). ໃສ່ແທັກຫົວຂໍ້ຄືນໃໝ່.
 	Headings	ຫົວຂໍ້
-	Height	ລວງສູງ
 	Height:	ລວງສູງ:
 	Help	ຊ່ວຍເຫຼືອ
 	Hidden layers	ຊັ້ນທີ່ເຊື່ອງໄວ້
@@ -2148,7 +2144,6 @@ animation effects	On	ເປີດ
 	Rotation	ການໝູນ
 	Rotation:	ການໝູນ:
 	Rows	ແຖວ
-	Rulers	ໄມ້ບັນທັດ
 	Run	ເອີ້ນໃຊ້
 	Run a JavaScript	ເອີ້ນໃຊ້ JavaScript
 	Run form script	ດຳເນີນການສະຄຣິບຟອມ
@@ -2461,7 +2456,6 @@ key	Space	Space
 	Start	ເລີ່ມຕົ້ນ
 	Start Checking	ເລີ່ມການກວດສອບ
 	Start page number	ໝາຍເລກໜ້າເລີ່ມຕົ້ນ
-	Status	ສະຖານະ
 	Steps	ຂັ້ນຕອນ
 	Sticky note	ໂນ້ດຕິດ
 	Stop	Stop
@@ -2869,7 +2863,6 @@ signature pad	Type	ພິມ
 	Validity unknown	ຄວາມຖືກຕ້ອງຂອງລາຍເຊັນ: ບໍ່ຮູ້ຈັກ
 	Value is not calculated	ຄ່າບໍ່ໄດ້ຖືກຄຳນວນ
 	Value is the	ຄ່າແມ່ນ
-	Value:	ຄ່າ:
 	Verify	ກວດສອບຄວາມຖືກຕ້ອງ
 	Verify to see what the document needs.	ກວດສອບເບິ່ງວ່າເອກະສານຕ້ອງການສິ່ງໃດ.
 	Version	ເວີຊັນ

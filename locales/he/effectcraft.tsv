@@ -649,7 +649,6 @@ view.res.custom	Custom...	מותאמת אישית...
 	Dolly Towards Cursor Tool	כלי התקרבות (Dolly) אל הסמן
 	Double-click a layer to open it in the Layer panel	לחיצה כפולה על שכבה פותחת אותה בחלונית השכבה
 	Double-click footage in the Project panel to open it here	לחיצה כפולה על חומר גלם בחלונית הפרויקט פותחת אותו כאן
-	Download	הורדה
 	Drag to change	גרירה לשינוי
 	Drop {} files to import	יש לשחרר {} קבצים לייבוא
 	Drop file to import	יש לשחרר קובץ לייבוא
@@ -675,7 +674,6 @@ view.res.custom	Custom...	מותאמת אישית...
 	Echo	הד חזותי (Echo)
 	Edge Blend	מיזוג קצוות
 	Edge Tile Repeat	חזרת אריחי קצה
-	Edit	עריכה
 	Edit Gradient…	עריכת מעבר צבע…
 	Edit Label Colors...	עריכת צבעי תוויות...
 	Edit Original...	עריכת מקור...
@@ -831,7 +829,6 @@ window.panel	Effects & Presets	אפקטים ותבניות
 	Gradient Ramp	מדרג מעבר צבע
 	Gradient Wipe	מעבר הדרגתי
 	Green	ירוק
-	Grid	רשת
 	Grid Wipe	ניגוב רשת
 	Gridline Every	קו רשת כל
 	Grids & Guides...	רשתות וקווי עזר...
@@ -847,7 +844,6 @@ window.panel	Effects & Presets	אפקטים ותבניות
 	HDR Compander	דוחס/מרחיב HDR
 	HDR Highlight Compression	דחיסת הבהקים ב-HDR
 	HDTV (Rec. 709)	HDTV (Rec. 709)
-	Height	גובה
 	Hexagonal Tiles	אריחים משושים
 	Hide EffectCraft	הסתרת EffectCraft
 	Hide Locked Masks	הסתרת מסכות נעולות
@@ -1393,7 +1389,6 @@ window.panel	Render Queue	תור העיבוד
 	RPF Camera Import	ייבוא מצלמת RPF
 	Ruler zero point	נקודת אפס של הסרגל
 	Ruler zero point (drag to move, double-click to reset)	נקודת האפס של הסרגל (גרירה להזזה, לחיצה כפולה לאיפוס)
-	Rulers	סרגלים
 	Run	הרצה
 	Run Script File...	הרצת קובץ סקריפט...
 	Safe Margins	שוליים בטוחים
@@ -1750,7 +1745,6 @@ menu	Track Matte	מסכה משכבה
 	used {} times	בשימוש {} פעמים
 	User Presets	ערכות משתמש
 	Utility	כלי עזר
-	Value:	ערך:
 	Vanishing Point (.vpe)...	נקודת מגוז (.vpe)...
 	Variable Radial Blur	טשטוש מעגלי משתנה
 	Vector Blur	טשטוש וקטורי
@@ -1807,7 +1801,6 @@ ec.distort.warpstabilizer	Warp Stabilizer	מייצב עיוות (Warp Stabilizer
 	Wave World	עולם הגלים
 	Waveform	צורת גל
 	White	לבן
-	Width	רוחב
 	Wiggler	מחולל תנודות
 	Wiggly	תנודתי
 	Window Graphics	גרפיקת חלון

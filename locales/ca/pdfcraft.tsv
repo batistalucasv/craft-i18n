@@ -141,7 +141,6 @@
 	Action name:	Nom de l'acció:
 	Action Wizard	Assistent d'accions
 	Action Wizard…	Assistent d'accions…
-	Actions	Accions
 	Actions list	Llista d'accions
 	Active	Actiu
 	Actual Size	Mida real
@@ -1027,7 +1026,6 @@ key	Delete	Supr
 	Done adding text	Acaba d'afegir text
 	Dot	Punt
 	Double-click	Doble clic
-	Download	Baixa
 	Download historical OCR add-on (13 MB)	Baixa el complement d'OCR històric (13 MB)
 	Downloaded {name}	S'ha baixat {name}
 @plural	Downloaded {n} PDF|Downloaded {n} PDFs	S'ha baixat {n} PDF|S'han baixat {n} PDF
@@ -1094,7 +1092,6 @@ key	Delete	Supr
 	Earlier in calculation order	Earlier in calculation order
 	Earlier in tab order	Abans en l'ordre de tabulació
 	earlier saves are still waiting for the website	els desaments anteriors encara esperen el lloc web
-	Edit	Edita
 comment menu	Edit	Edita
 	Edit a PDF	Edita un PDF
 	Edit Action	Edita l'acció
@@ -1485,7 +1482,6 @@ calendar weekday	Fr	dv.
 	Headers	Capçaleres
 	Heading levels shouldn't skip (an H1 followed by an H3). Retag the headings.	Els nivells d'encapçalament no s'haurien de saltar (un H1 seguit d'un H3). Torna a etiquetar els encapçalaments.
 	Headings	Encapçalaments
-	Height	Alçada
 	Height:	Alçada:
 	Held by the printer	Retinguda per la impressora
 	Help	Ajuda
@@ -2734,7 +2730,6 @@ review-suggestion	Replacement text	Text de substitució
 	rows have between {min} and {max} columns	les files tenen entre {min} i {max} columnes
 	Rule	Regla
 	Rule Name	Nom de la regla
-	Rulers	Regles
 	Run	Executa
 	Run a JavaScript	Executa un JavaScript
 	Run form script	Executa l'script del formulari
@@ -3122,7 +3117,6 @@ key	Space	Espai
 action wizard	Start	Inicia
 	Start Checking	Inicia la comprovació
 	Start page number	Número de pàgina inicial
-	Status	Estat
 	Steps	Passos
 	Sticky note	Nota adhesiva
 	Still printing; the job continues on the printer	Encara s'imprimeix; la feina continua a la impressora
@@ -3794,7 +3788,6 @@ certificate	Validity starts	La validesa comença
 	Validity unknown	Validesa desconeguda
 	Value is not calculated	El valor no es calcula
 	Value is the	El valor és
-	Value:	Valor:
 	Verifies the file against the standard, without changing it	Verifica el fitxer respecte de l'estàndard, sense canviar-lo
 	Verify	Verifica
 	Verify PDF/UA	Verifica PDF/UA
@@ -3840,7 +3833,6 @@ calendar weekday	We	dc.
 	White on black	Blanc sobre negre
 	Whole words only	Només paraules senceres
 	Widen the page to make room	Amplia la pàgina per fer-hi lloc
-	Width	Amplada
 	Width:	Amplada:
 	Will use the bed.	Will use the bed.
 	Will use the feeder.	Will use the feeder.

@@ -256,7 +256,6 @@
 	Accurate	ზუსტი
 @msg	action is required	action აუცილებელია
 	Action {n}	მოქმედება {n}
-	Actions	მოქმედებები
 	Activate Document	დოკუმენტის გააქტიურება
 	Activate Panel	პანელის გააქტიურება
 	Active Perspective Plane	აქტიური პერსპექტივის სიბრტყე
@@ -1386,7 +1385,6 @@ page-box	Crop	ჩამოჭრა
 	Double-click to rename	ორჯერ დაწკაპეთ სახელის გადასარქმევად
 	Double-click to target the contents	ორჯერ დაწკაპეთ შიგთავსის ასარჩევად
 	Down (right reading)	ქვემოთ (სწორად წასაკითხი)
-	Download	ჩამოტვირთვა
 	Download from {source}?	ჩამოიტვირთოს წყაროდან {source}?
 	Download:	ჩამოტვირთვა:
 @msg	Downloaded {_1} file(s)	ჩამოტვირთულია ფაილი ({_1})
@@ -1479,7 +1477,6 @@ page-box	Crop	ჩამოჭრა
 	Edge Simplicity	კიდის სიმარტივე
 	Edge Thickness	კიდის სისქე
 	Edge Width	კიდის სიგანე
-	Edit	რედაქტირება
 	Edit Artboards	სამუშაო დაფების რედაქტირება
 	Edit Clipping Path	მომჭრელი ტრაექტორიის რედაქტირება
 	Edit Color Group	ფერების ჯგუფის რედაქტირება
@@ -1750,7 +1747,6 @@ page-box	Crop	ჩამოჭრა
 	Fills	შევსებები
 	Film & Video	კინო და ვიდეო
 	Film Grain…	ფირის მარცვლოვნება…
-	Filter	ფილტრი
 	Filter Layers Panel Rows	შრეების პანელის სტრიქონების გაფილტვრა
 	Filters	ფილტრები
 	Find	ძებნა
@@ -1988,7 +1984,6 @@ file-filter	Flattener presets	გაბრტყელების პრეს�
 	Green	მწვანე
 	Greeting Card	მისალოცი ბარათი
 	Grey	ნაცრისფერი
-	Grid	ბადე
 	Grid by Column	ბადე სვეტების მიხედვით
 	Grid by Row	ბადე სტრიქონების მიხედვით
 	Grid Color & Opacity	ბადის ფერი და გაუმჭვირვალობა
@@ -2034,7 +2029,6 @@ file-filter	Flattener presets	გაბრტყელების პრეს�
 	HDTV 1080p	HDTV 1080p
 	HDTV 720p	HDTV 720p
 	Heavy Ink	სქელი საღებავი
-	Height	სიმაღლე
 	Height:	სიმაღლე:
 	Help	დახმარება
 	Help › Search Commands…	დახმარება › ბრძანებების ძიება…
@@ -3954,7 +3948,6 @@ diagnostics	render	რენდერი
 	Ruby…	რუბი…
 	Rule:	წესი:
 	Ruler Origin	სახაზავების სათავე
-	Rulers	სახაზავები
 	Rulers & Grids	სახაზავები და ბადეები
 	Run Length	Run Length
 	Run Plug-in	პლაგინის გაშვება
@@ -3982,7 +3975,6 @@ diagnostics	render	რენდერი
 	Save as preset:	პრესეტად შენახვა:
 	Save as Template	შაბლონად შენახვა
 	Save as Template…	შაბლონად შენახვა…
-	Save As…	შენახვა როგორც…
 	Save changes to {name}	ცვლილებების შენახვა: {name}
 	Save color group to Swatch panel	ფერთა ჯგუფის შენახვა ფერის ნიმუშების პანელში
 	Save Colors as Swatches	ფერების შენახვა ფერის ნიმუშებად
@@ -4571,7 +4563,6 @@ effect	Soft	რბილი
 	Start Global Edit	გლობალური რედაქტირების დაწყება
 	Start Tile	საწყისი ფილა
 	Start:	დასაწყისი:
-	Status	სტატუსი
 	Step	საფეხური
 	Step Backward	ნაბიჯით უკან
 	Step Forward	ნაბიჯით წინ
@@ -5310,7 +5301,6 @@ effect	Vertical	ვერტიკალური
 	Wide Blurry	ფართო ბუნდოვანი
 	Wide Sharp	ფართო მკვეთრი
 	Widget Position:	ვიჯეტის პოზიცია:
-	Width	სიგანე
 	Width and Height	სიგანე და სიმაღლე
 @msg	width and height are at least 1 pixel	სიგანე და სიმაღლე არანაკლებ 1 პიქსელია
 	Width Point	სიგანის წერტილი

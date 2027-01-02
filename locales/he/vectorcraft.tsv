@@ -3685,7 +3685,6 @@ digits	Devanagari	דוונאגרי
 	Double-click to target the contents	לחיצה כפולה למיקוד בתוכן
 	Double-clicking a group, path or image with the Selection tool opens it in isolation mode.	לחיצה כפולה על קבוצה, נתיב או תמונה באמצעות כלי הבחירה פותחת אותם במצב בידוד.
 	Down (right reading)	למטה (קריאה תקינה)
-	Download	הורדה
 	Download from {source}?	להוריד מ-{source}?
 	Download:	הורדה:
 @msg	Downloaded {_1} file(s)	הורדו {_1} קבצים
@@ -4325,7 +4324,6 @@ arrowhead	Feather	נוצה
 	Fills	מילויים
 	Film & Video	קולנוע ווידאו
 	Film Grain…	גרעיניות סרט צילום…
-	Filter	סינון
 	Filter Layers Panel Rows	סינון שורות בחלונית השכבות
 	Filters	מסננים
 @msg	finally table {t} out of range	טבלת finally {t} מחוץ לטווח
@@ -9914,7 +9912,6 @@ effect	Soft	רך
 	Start With:	התחלה עם:
 	Start:	התחלה:
 	Static Symbol	סמל סטטי
-	Status	מצב
 @msg	status `{s}`: linked, embedded, missing or modified	status `{s}`: linked, embedded, missing או modified
 	Status Bar Show	הצגה בשורת המצב
 	Status Effects	אפקטי מצב
@@ -12883,7 +12880,6 @@ variable-list-two	{0}, {1}	{0} ו{1}
 	Selected: {n}, Total number of files to export: {m}	נבחרו: {n}, מספר הקבצים הכולל לייצוא: {m}
 	Include Artboard Fill	הכללת מילוי משטח היצירה
 	Accurate	מדויק
-	Actions	פעולות
 	Actual Size	גודל בפועל
 	Add Guide	הוספת קו עזר
 	Add to Swatches	הוספה לדוגמיות צבע
@@ -12969,7 +12965,6 @@ page-box	Crop	חיתוך
 	Edge Brightness	בהירות הקצוות
 	Edge Only	קצוות בלבד
 	Edge Width	רוחב הקצוות
-	Edit	עריכה
 	Edit Contents	עריכת תוכן
 	Edit Original	עריכת המקור
 	Edit selected paths	עריכת נתיבים נבחרים
@@ -13014,12 +13009,10 @@ page-box	Crop	חיתוך
 	Gradient	מעבר צבע
 	Gradient Tool	כלי מעבר צבע
 	Gradients	מעברי צבע
-	Grid	רשת
 	Group Overlapping Objects	קיבוץ אובייקטים חופפים
 	Group with	קיבוץ עם
 	Groups	קבוצות
 	Guides	קווי עזר
-	Height	גובה
 	Hide	הסתרה
 	Hide Grid	הסתרת רשת
 	Hide Video Rulers	הסתרת סרגלי וידאו
@@ -13122,10 +13115,8 @@ page-box	Crop	חיתוך
 	Revert	חזרה לגרסה השמורה
 	Revolve	סיבוב סביב ציר
 	Rotate:	סיבוב:
-	Rulers	סרגלים
 	Rulers & Grids	סרגלים ורשתות
 	Save As Preset…	שמירה כהגדרה קבועה…
-	Save As…	שמירה בשם…
 	Save Changes	שמירת שינויים
 	Save Document Preset	שמירת הגדרה קבועה למסמך
 	Save Preset…	שמירת הגדרה קבועה…
@@ -13201,7 +13192,6 @@ page-box	Crop	חיתוך
 	Unsharp Mask	מסכת חידוד
 	VectorCraft {release} and later (version {n})	VectorCraft {release} ומעלה (גרסה {n})
 	White	לבן
-	Width	רוחב
 	Width and Height	רוחב וגובה
 	Within:	בטווח של:
 	Zoom Tool	כלי שינוי תקריב
