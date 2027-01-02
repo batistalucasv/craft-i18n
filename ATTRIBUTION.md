@@ -2505,3 +2505,13 @@ which a draft list cannot name.
 
 36 rows in `locales/ko/texturecraft.tsv`, written from the plain meaning of
 the English by Claude Code (Opus 5.6). AI-written, not reviewed by a native speaker; the rows are listed as Drafts.
+
+## WordCraft: 23 remaining `pt-br` rows (2027-01-02)
+
+- 23 plain rows added to `locales/pt-br/wordcraft.tsv`, completing the remaining untranslated Brazilian
+  Portuguese WordCraft interface strings found after #1195 and #1200 (excluding format/field literals
+  `Markdown`, `PDF`, and `PAGE · NUMPAGES · DATE \@ "MMMM d, yyyy" · AUTHOR · TITLE · SEQ Figure`).
+- Written from the plain meaning of the English in ordinary Brazilian Portuguese computing vocabulary
+  (AI-assisted by batistalucasv with Antigravity). None of the 23 rows have been reviewed by a native
+  speaker. Separately, all 23 are listed as Drafts in `drafts/pt-br/wordcraft.tsv` awaiting reviewer
+  acceptance.
