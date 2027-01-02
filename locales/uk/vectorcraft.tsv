@@ -3112,7 +3112,7 @@ diagnostics	render	відмальовування
 @msg	Scale ratio must be between 1:1000000 and 1000000:1	Співвідношення масштабу має бути від 1:1000000 до 1000000:1
 	Scale Strokes & Effects	Масштабувати обведення та ефекти
 	Scale to Fit Artboard	Масштабувати по монтажній області
-	Scale Tool	Інструмент «Масштаб»
+	Scale Tool	Інструмент «Масштабування»
 	Scale…	Масштабувати…
 	Scaling:	Масштабування:
 	Scallop	Фестон

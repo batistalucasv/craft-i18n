@@ -2485,3 +2485,18 @@ older ones. They had not seen them in the running app. @dotCooCoo ported the row
 plural message of the app is two `@msg` rows here, since the catalog format has no `@msgplural` context. The 105 rows
 that are new here and come from the older rows of that pull request are listed as Drafts. So is the row `Revoke`, which
 @dotCooCoo added, AI-assisted, with the word that the help text beside that button uses.
+
+## VectorCraft, PhotoCraft and StencilCraft: tools that shared a name (2027-01-02)
+
+14 corrected rows by @dotCooCoo, AI-assisted, written from the plain meaning of the English:
+
+- `bs`, VectorCraft: `Wrinkle Tool` had the name of the Pucker tool.
+- `fr`, VectorCraft: `Shear Tool` had the name of the Warp tool. `Shear`, `Shear:` and `Shear…` get the same new
+  word, and so do `Shear` and `Shear…` in StencilCraft. PhotoCraft's French catalog already uses it.
+- `pa`, VectorCraft: `Measure Tool` had the name of the Dimension tool.
+- `ru` and `uk`, VectorCraft: `Scale Tool` had the name of the Zoom tool.
+- `ru`, PhotoCraft: `Crop Tool` had the name of the Frame tool. `Crop`, `Perspective Crop` and the help text that
+  names the Crop tool change with it.
+
+No native speaker has reviewed the rows. All are listed as Drafts except `Crop`, an override of a shared string,
+which a draft list cannot name.
