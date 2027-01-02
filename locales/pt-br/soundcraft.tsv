@@ -1504,7 +1504,7 @@
 	Return to Zero (Home)	Voltar ao zero (Home)
 	Reverb	Reverberação
 	Reverse Notes	Reverter notas
-	Reverse the selected notes (or the whole clip). Controller data, such as the sustain pedal, is not affected.	Reverte as notas selecionadas (ou o clipe inteiro). Dados de controlador, como o pedal de sustentação, não são afetados.
+	Reverse the selected notes (or the whole clip). Polyphonic aftertouch moves with its note. The sustain pedal and other controllers stay where they are.	Reverte as notas selecionadas (ou o clipe inteiro). O aftertouch polifônico acompanha a nota correspondente. O pedal de sustentação e os outros controladores permanecem onde estão.
 	Revert Session to Saved...	Reverter sessão para a versão salva...
 	Revert to Saved	Reverter para salvo
 	Revert “{name}” to its last saved version?	Reverter “{name}” para a última versão salva?
